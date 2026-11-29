@@ -1,12 +1,12 @@
 {
   "period": "2026-11",
-  "generated_at": "2026-11-29T09:50:06.027716",
+  "generated_at": "2026-11-29T18:29:56.854304",
   "party_counts_7d": {
     "Gerindra": 11,
     "PDI-P": 17,
     "Golkar": 3,
     "NasDem": 1,
-    "PKB": 21,
+    "PKB": 20,
     "PKS": 4,
     "PAN": 3,
     "Demokrat": 1
@@ -14,7 +14,7 @@
   "party_counts_30d": {
     "Gerindra": 50,
     "PDI-P": 71,
-    "Golkar": 55,
+    "Golkar": 54,
     "NasDem": 13,
     "PKB": 72,
     "PKS": 32,
@@ -35,13 +35,13 @@
   },
   "topic_counts_30d": {
     "danantara": 41,
-    "bumn": 54,
+    "bumn": 56,
     "umkm": 26,
     "investasi": 34,
+    "perdagangan": 13,
     "ekspor": 7,
-    "perdagangan": 12,
-    "koperasi": 44,
-    "dividen": 1,
+    "koperasi": 41,
+    "dividen": 2,
     "kartel-monopoli": 6,
     "merger-akuisisi": 9
   },
@@ -68,7 +68,7 @@
     "Sarifah Suraidah": 1,
     "Doni Akbar": 1,
     "Firnando Hadityo Ganinduto": 8,
-    "Rizki Faisal": 12,
+    "Rizki Faisal": 11,
     "Muhammad Sarmuji": 4,
     "Rachmat Gobel": 1,
     "Asep Wahyuwijaya": 3,
@@ -90,13 +90,76 @@
     "Herman Khaeron": 17
   },
   "early_warning_counts": {
-    "Kinerja BUMN": 27,
-    "Koperasi/UMKM": 68,
-    "Perdagangan": 44,
-    "Hukum/Audit": 15,
-    "Konflik Publik": 8
+    "Kinerja BUMN": 28,
+    "Koperasi/UMKM": 66,
+    "Perdagangan": 43,
+    "Hukum/Audit": 16,
+    "Konflik Publik": 7
   },
   "top_headlines": [
+    {
+      "title": "Pengurus Dekopinda Kota Cilegon Periode 2026–2031 Resmi Dilantik - Berita Cilegon",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 17:48:49 GMT",
+      "link": "https://berita.cilegon.go.id/baca/Pengurus-Dekopinda-Kota-Cilegon-Periode-2026%E2%80%932031-Resmi-Dilantik/20261130/Mjk5MTUy"
+    },
+    {
+      "title": "Kementerian Perindustrian dan Perdagangan telah mengeluarkan rencana untuk menyelenggarakan Hari E-commerce Nasional pada tanggal 12 Desember dan Jumat Online 2026. - Vietnam.vn",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 13:41:58 GMT",
+      "link": "https://www.vietnam.vn/id/bo-cong-thuong-ban-hanh-ke-hoach-to-chuc-ngay-thuong-mai-dien-tu-quoc-gia-12-12-va-online-friday-2026"
+    },
+    {
+      "title": "Laba Danantara Rp 203 Triliun Ditopang Himbara, Beban Dividen Membayangi Modal Bank - kontan.co.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 13:24:56 GMT",
+      "link": "https://keuangan.kontan.co.id/news/laba-danantara-rp-203-triliun-ditopang-himbara-beban-dividen-membayangi-modal-bank"
+    },
+    {
+      "title": "BPK Kerahkan 200 Auditor Periksa Lapkeu Danantara - CNBC Indonesia",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 11:40:25 GMT",
+      "link": "https://www.cnbcindonesia.com/market/20261129162224-17-789494/bpk-kerahkan-200-auditor-periksa-lapkeu-danantara"
+    },
+    {
+      "title": "Menko Airlangga Kini Bawahi 5 Kementerian - Tempo.co",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 11:39:00 GMT",
+      "link": "https://www.tempo.co/ekonomi/airlangga-hartarto-bawahi-5-kementerian-2307152"
+    },
+    {
+      "title": "KPPU Kanwil I Ajak Mahasiswa UINSU Cerdas Finansial dan Kritis Hadapi Persaingan Digital - edisimedan.com",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 11:04:03 GMT",
+      "link": "https://edisimedan.com/kppu-kanwil-i-ajak-mahasiswa-uinsu-cerdas-finansial-dan-kritis-hadapi-persaingan-digital/"
+    },
+    {
+      "title": "Kemenkop buka akses pembiayaan dan pendampingan bagi KDKMP potensial - ANTARA News",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 10:42:35 GMT",
+      "link": "https://www.antaranews.com/berita/5886555/kemenkop-buka-akses-pembiayaan-dan-pendampingan-bagi-kdkmp-potensial"
+    },
+    {
+      "title": "Bukan Sekadar Kenakalan Remaja, Rieke Minta Kematian Siswi SMAN 7 Malang Diusut Menyeluruh - Sekilas Media -",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sun, 29 Nov 2026 10:09:29 GMT",
+      "link": "https://sekilasmedia.com/2026/11/bukan-sekadar-kenakalan-remaja-rieke-minta-kematian-siswi-sman-7-malang-diusut-menyeluruh/"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Soroti Penanganan Kasus Kematian Silva, Dorong Revisi UU Perlindungan Anak - gesuri.id",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sun, 29 Nov 2026 10:06:00 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-soroti-penanganan-kasus-kematian-silva-dorong-revisi-uu-perlindungan-anak-b2qeEZbjM7"
+    },
     {
       "title": "Kemendag Perkuat Logistik dan Perluas Akses Ekspor ke Eropa - شبكة تواصل الإخبارية",
       "entity": "Kementerian Perdagangan",
@@ -138,69 +201,6 @@
       "kind": "lembaga",
       "published": "Sun, 29 Nov 2026 04:07:27 GMT",
       "link": "https://industri.kontan.co.id/news/genjot-daya-saing-hortikultura-kemenkop-dorong-integrasi-usaha-lewat-koperasi"
-    },
-    {
-      "title": "Rawan Sengketa, BPK Minta Aturan Saham BUMN di Danantara Diperjelas - Emitennews.com",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 04:00:00 GMT",
-      "link": "https://www.emitennews.com/news/rawan-sengketa-bpk-minta-aturan-saham-bumn-di-danantara-diperjelas"
-    },
-    {
-      "title": "BPK: Aturan Saham 52 BUMN di Danantara Belum Jelas - feedberry.com",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 04:00:00 GMT",
-      "link": "https://feedberry.com/artikel/bpk-aturan-saham-52-bumn-di-danantara-belum-jelas"
-    },
-    {
-      "title": "Andre Rosiade Beri Beasiswa PIP Rp57,15 Juta ke 138 Siswa Padang Sarai - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sun, 29 Nov 2026 03:41:56 GMT",
-      "link": "https://news.detik.com/berita/d-8774983/andre-rosiade-beri-beasiswa-pip-rp57-15-juta-ke-138-siswa-padang-sarai"
-    },
-    {
-      "title": "Perjuangkan aspirasi masyarakat, Tohed kawal penyaluran TJSL Pegadaian senilai Rp306 juta - ANTARA News Yogyakarta",
-      "entity": "Totok Hedi Santosa",
-      "kind": "anggota",
-      "published": "Sun, 29 Nov 2026 02:06:58 GMT",
-      "link": "https://jogja.antaranews.com/berita/871871/perjuangkan-aspirasi-masyarakat-tohed-kawal-penyaluran-tjsl-pegadaian-senilai-rp306-juta"
-    },
-    {
-      "title": "Daftar Lengkap 24 Kementerian dan Lembaga Buka Seleksi CPNS 2026 - CNN Indonesia",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 01:10:13 GMT",
-      "link": "https://www.cnnindonesia.com/ekonomi/20261129074437-92-1432806/daftar-lengkap-24-kementerian-dan-lembaga-buka-seleksi-cpns-2026"
-    },
-    {
-      "title": "KPPU Literasi Keuangan Mahasiswa UINSU Hadapi Bisnis Digital - Nahdlatul Wathan Online",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 00:38:13 GMT",
-      "link": "https://nwonline.or.id/kppu-literasi-keuangan-mahasiswa-uin/"
-    },
-    {
-      "title": "KPPU Ajak Mahasiswa UINSU Cerdas Finansial dan Kritis Hadapi Persaingan Bisnis Digital - Waspada.id",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 00:28:00 GMT",
-      "link": "https://www.waspada.id/berita/kppu-ajak-mahasiswa-uinsu-cerdas-finansial-dan-kritis-hadapi-persaingan-bisnis-digital"
-    },
-    {
-      "title": "BPK serahkan LHP LK Konsolidasian BPI Danantara Tahun 2025 - ANTARA News",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 00:05:38 GMT",
-      "link": "https://www.antaranews.com/berita/5885747/bpk-serahkan-lhp-lk-konsolidasian-bpi-danantara-tahun-2025"
-    },
-    {
-      "title": "KPPU Literasi Keuangan Mahasiswa UINSU - Nahdlatul Wathan Online",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 00:00:35 GMT",
-      "link": "https://nwonline.or.id/kppu-literasi-keuangan-mahasiswa-uinsu/"
     }
   ]
 }
