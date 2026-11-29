@@ -1,19 +1,19 @@
 {
   "period": "2026-11",
-  "generated_at": "2026-11-28T20:44:08.436142",
+  "generated_at": "2026-11-29T01:51:20.660400",
   "party_counts_7d": {
     "Gerindra": 10,
     "PDI-P": 17,
     "Golkar": 5,
     "NasDem": 1,
-    "PKB": 23,
+    "PKB": 21,
     "PKS": 4,
     "PAN": 3,
     "Demokrat": 1
   },
   "party_counts_30d": {
     "Gerindra": 49,
-    "PDI-P": 70,
+    "PDI-P": 71,
     "Golkar": 57,
     "NasDem": 13,
     "PKB": 73,
@@ -34,16 +34,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "danantara": 39,
+    "danantara": 40,
     "bumn": 53,
     "umkm": 27,
     "investasi": 34,
     "perdagangan": 12,
     "ekspor": 5,
-    "koperasi": 43,
+    "koperasi": 44,
     "dividen": 1,
-    "merger-akuisisi": 11,
-    "kartel-monopoli": 5
+    "kartel-monopoli": 6,
+    "merger-akuisisi": 10
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
@@ -54,7 +54,7 @@
     "Mulyadi": 5,
     "Adisatrya Suryo Sulisto": 10,
     "Mufti Anam": 5,
-    "Darmadi Durianto": 8,
+    "Darmadi Durianto": 9,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 1,
     "Sadarestuwati": 7,
@@ -92,10 +92,66 @@
     "Kinerja BUMN": 27,
     "Koperasi/UMKM": 69,
     "Perdagangan": 43,
-    "Hukum/Audit": 12,
+    "Hukum/Audit": 13,
     "Konflik Publik": 8
   },
   "top_headlines": [
+    {
+      "title": "KPPU Literasi Keuangan Mahasiswa UINSU Hadapi Bisnis Digital - Nahdlatul Wathan Online",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 00:38:13 GMT",
+      "link": "https://nwonline.or.id/kppu-literasi-keuangan-mahasiswa-uin/"
+    },
+    {
+      "title": "KPPU Ajak Mahasiswa UINSU Cerdas Finansial dan Kritis Hadapi Persaingan Bisnis Digital - Waspada.id",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 00:28:00 GMT",
+      "link": "https://www.waspada.id/berita/kppu-ajak-mahasiswa-uinsu-cerdas-finansial-dan-kritis-hadapi-persaingan-bisnis-digital"
+    },
+    {
+      "title": "BPK serahkan LHP LK Konsolidasian BPI Danantara Tahun 2025 - ANTARA News",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 00:05:38 GMT",
+      "link": "https://www.antaranews.com/berita/5885747/bpk-serahkan-lhp-lk-konsolidasian-bpi-danantara-tahun-2025"
+    },
+    {
+      "title": "KPPU Literasi Keuangan Mahasiswa UINSU - Nahdlatul Wathan Online",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 00:00:35 GMT",
+      "link": "https://nwonline.or.id/kppu-literasi-keuangan-mahasiswa-uinsu/"
+    },
+    {
+      "title": "KPPU Ingatkan Mahasiswa UINSU Waspadai Jebakan Finansial dan Persaingan Usaha Tidak Sehat - Mawartanews.com",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Sat, 28 Nov 2026 23:46:31 GMT",
+      "link": "https://mawartanews.com/kppu-ingatkan-mahasiswa-uinsu-waspadai-jebakan-finansial-dan-persaingan-usaha-tidak-sehat/"
+    },
+    {
+      "title": "Kemenkop Buka 986 Formasi CPNS 2026 untuk 33 Jabatan - شبكة تواصل الإخبارية",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sat, 28 Nov 2026 15:53:55 GMT",
+      "link": "https://twaslnews1.twaslnews.com/8445737/"
+    },
+    {
+      "title": "Kementerian Koperasi CPNS 2026: Formasi, Jadwal Seleksi, dan Syaratnya - detikcom",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sat, 28 Nov 2026 15:00:46 GMT",
+      "link": "https://www.detik.com/sulsel/berita/d-8774422/kementerian-koperasi-cpns-2026-formasi-jadwal-seleksi-dan-syaratnya"
+    },
+    {
+      "title": "Danantara, MBG, dan Kopdes Merah Putih: Bom Waktu Ekonomi Indonesia Halaman 1 - Kompasiana.com",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sat, 28 Nov 2026 14:05:36 GMT",
+      "link": "https://www.kompasiana.com/tuhombowo/6b08f68ec925c43b09243b71/danantara-mbg-dan-kopdes-merah-putih-bom-waktu-ekonomi-indonesia"
+    },
     {
       "title": "Demer DPR RI Kawal Ketat Program Danantara agar Berdampak ke Publik - Kompasiana.com",
       "entity": "Danantara",
@@ -144,62 +200,6 @@
       "kind": "lembaga",
       "published": "Sat, 28 Nov 2026 07:48:00 GMT",
       "link": "https://validnews.id/ekonomi/2026/11/28/perpres-982026-terbit-airlangga-koordinasikan-5-kementerian-144800788"
-    },
-    {
-      "title": "Haji Nasim Komisi VI: Promosi Digital Perbankan Jangan Abaikan Perlindungan Data Pribadi - Gempurnews.com",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Sat, 28 Nov 2026 06:36:20 GMT",
-      "link": "https://www.gempurnews.com/2026/11/28/haji-nasim-komisi-vi-promosi-digital-perbankan-jangan-abaikan-perlindungan-data-pribadi/"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Kritik Penanganan Kasus Silva, Desak Revisi UU Perlindungan Anak – Kalimantan Kita - Kaki News",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sat, 28 Nov 2026 06:15:35 GMT",
-      "link": "https://kakinews.id/rieke-diah-pitaloka-kritik-penanganan-kasus-silva-desak-revisi-uu-perlindungan-anak/"
-    },
-    {
-      "title": "Kemenkop Dapat Alokasi 986 Formasi Pengawas Koperasi dalam Seleksi CPNS 2026 - Berita Koperasi",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 06:12:00 GMT",
-      "link": "https://www.beritakoperasi.com/kemenkop-dapat-alokasi-986-formasi-pengawas-koperasi-dalam-seleksi-cpns-2026/"
-    },
-    {
-      "title": "Seluruh Pengurus Koperasi dan Kopdes Merah Putih Ditarget Miliki Perlindungan Jamsos Ketenagakerjaan - BPJS Ketenagakerjaan",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 06:02:49 GMT",
-      "link": "https://www.bpjsketenagakerjaan.go.id/berita/29592/Seluruh-Pengurus-Koperasi-dan-Kopdes-Merah-Putih-Ditarget-Miliki-Perlindungan-Jamsos-Ketenagakerjaan"
-    },
-    {
-      "title": "Kementerian Koperasi Buka 986 Formasi CPNS 2026 - www.suaralandak.co.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 05:21:07 GMT",
-      "link": "https://www.suaralandak.co.id/formasi-cpns-kementerian-koperasi-2026"
-    },
-    {
-      "title": "Daftar Formasi CPNS 2026 Kemenkop, Sebanyak 986 Kuota Terbagi ke 33 Jabatan - eduinsights.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 04:33:24 GMT",
-      "link": "https://eduinsights.id/daftar-formasi-cpns-2026-kemenkop-sebanyak-986-kuota-terbagi-ke-33-jabatan/"
-    },
-    {
-      "title": "Dari Kampus ke Pasar Global, Kemendag-UI Sinergikan Campuspreneur - Industry.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 03:18:00 GMT",
-      "link": "https://www.industry.co.id/read/160027/dari-kampus-ke-pasar-global-kemendag-ui-sinergikan-campuspreneur"
-    },
-    {
-      "title": "CPNS Kementerian Koperasi 2026 Buka 986 Formasi, Pengawas Terbanyak - Cyrustimes.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 03:10:00 GMT",
-      "link": "https://cyrustimes.com/cpns-kemenkop-2026-formasi-syarat/"
     }
   ]
 }
