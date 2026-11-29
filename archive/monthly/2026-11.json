@@ -1,10 +1,10 @@
 {
   "period": "2026-11",
-  "generated_at": "2026-11-29T01:51:20.660400",
+  "generated_at": "2026-11-29T09:50:06.027716",
   "party_counts_7d": {
-    "Gerindra": 10,
+    "Gerindra": 11,
     "PDI-P": 17,
-    "Golkar": 5,
+    "Golkar": 3,
     "NasDem": 1,
     "PKB": 21,
     "PKS": 4,
@@ -12,11 +12,11 @@
     "Demokrat": 1
   },
   "party_counts_30d": {
-    "Gerindra": 49,
+    "Gerindra": 50,
     "PDI-P": 71,
-    "Golkar": 57,
+    "Golkar": 55,
     "NasDem": 13,
-    "PKB": 73,
+    "PKB": 72,
     "PKS": 32,
     "PAN": 13,
     "Demokrat": 20
@@ -34,16 +34,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "danantara": 40,
-    "bumn": 53,
-    "umkm": 27,
+    "danantara": 41,
+    "bumn": 54,
+    "umkm": 26,
     "investasi": 34,
+    "ekspor": 7,
     "perdagangan": 12,
-    "ekspor": 5,
     "koperasi": 44,
     "dividen": 1,
     "kartel-monopoli": 6,
-    "merger-akuisisi": 10
+    "merger-akuisisi": 9
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
@@ -51,21 +51,22 @@
     "Muhammad Husein Fadlulloh": 9,
     "Mulan Jameela": 1,
     "Kawendra Lukistian": 10,
+    "Unru Baso": 1,
     "Mulyadi": 5,
     "Adisatrya Suryo Sulisto": 10,
     "Mufti Anam": 5,
     "Darmadi Durianto": 9,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 1,
-    "Sadarestuwati": 7,
+    "Sadarestuwati": 6,
     "Ida Nurlaela": 6,
     "Budi Sulistyono": 3,
-    "Totok Hedi Santosa": 10,
+    "Totok Hedi Santosa": 11,
     "Nurdin Halid": 6,
     "Gde Sumarjaya Linggih": 16,
     "Ahmad Labib": 7,
     "Sarifah Suraidah": 1,
-    "Doni Akbar": 3,
+    "Doni Akbar": 1,
     "Firnando Hadityo Ganinduto": 8,
     "Rizki Faisal": 12,
     "Muhammad Sarmuji": 4,
@@ -75,7 +76,7 @@
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 5,
     "Anggia Erma Rini": 12,
-    "Rivqy Abdul Halim": 20,
+    "Rivqy Abdul Halim": 19,
     "Nasim Khan": 20,
     "Ida Fauziyah": 16,
     "Imas Aan Ubudiah": 5,
@@ -90,12 +91,89 @@
   },
   "early_warning_counts": {
     "Kinerja BUMN": 27,
-    "Koperasi/UMKM": 69,
-    "Perdagangan": 43,
-    "Hukum/Audit": 13,
+    "Koperasi/UMKM": 68,
+    "Perdagangan": 44,
+    "Hukum/Audit": 15,
     "Konflik Publik": 8
   },
   "top_headlines": [
+    {
+      "title": "Kemendag Perkuat Logistik dan Perluas Akses Ekspor ke Eropa - شبكة تواصل الإخبارية",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 09:13:50 GMT",
+      "link": "https://twaslnews1.twaslnews.com/8475614/"
+    },
+    {
+      "title": "KPPU Dorong Mahasiswa Pahami Literasi Keuangan dan Persaingan Sehat - Seputar Sumut",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 08:24:10 GMT",
+      "link": "https://www.seputarsumut.com/berita/kppu-dorong-mahasiswa-pahami-literasi-keuangan-dan-persaingan-sehat/"
+    },
+    {
+      "title": "Pemerintah Perluas Ekspor ke 24 Negara Uni Eropa Lewat I-EU CEPA - https://www.suaralandak.co.id/",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 07:17:40 GMT",
+      "link": "https://www.suaralandak.co.id/pemerintah-perluas-ekspor-uni-eropa"
+    },
+    {
+      "title": "Unru Baso Dukung Sugiono jadi Wakil Presiden: Sosok Nasionalis Muda Siap Membawa Indonesia Menuju Masa Depan - Koran SeruYA",
+      "entity": "Unru Baso",
+      "kind": "anggota",
+      "published": "Sun, 29 Nov 2026 04:33:52 GMT",
+      "link": "https://koranseruya.com/unru-baso-dukung-sugiono-jadi-wakil-presiden-sosok-nasionalis-muda-siap-membawa-indonesia.html"
+    },
+    {
+      "title": "Kementerian Koperasi Buka 986 Formasi CPNS 2026, Pengawas Koperasi Paling Banyak - Bengkulutoday",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 04:12:53 GMT",
+      "link": "https://www.bengkulutoday.com/kementerian-koperasi-buka-986-formasi-cpns-2026-pengawas-koperasi-paling-banyak"
+    },
+    {
+      "title": "Genjot Daya Saing Hortikultura, Kemenkop Dorong Integrasi Usaha Lewat Koperasi - kontan.co.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 04:07:27 GMT",
+      "link": "https://industri.kontan.co.id/news/genjot-daya-saing-hortikultura-kemenkop-dorong-integrasi-usaha-lewat-koperasi"
+    },
+    {
+      "title": "Rawan Sengketa, BPK Minta Aturan Saham BUMN di Danantara Diperjelas - Emitennews.com",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 04:00:00 GMT",
+      "link": "https://www.emitennews.com/news/rawan-sengketa-bpk-minta-aturan-saham-bumn-di-danantara-diperjelas"
+    },
+    {
+      "title": "BPK: Aturan Saham 52 BUMN di Danantara Belum Jelas - feedberry.com",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 04:00:00 GMT",
+      "link": "https://feedberry.com/artikel/bpk-aturan-saham-52-bumn-di-danantara-belum-jelas"
+    },
+    {
+      "title": "Andre Rosiade Beri Beasiswa PIP Rp57,15 Juta ke 138 Siswa Padang Sarai - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sun, 29 Nov 2026 03:41:56 GMT",
+      "link": "https://news.detik.com/berita/d-8774983/andre-rosiade-beri-beasiswa-pip-rp57-15-juta-ke-138-siswa-padang-sarai"
+    },
+    {
+      "title": "Perjuangkan aspirasi masyarakat, Tohed kawal penyaluran TJSL Pegadaian senilai Rp306 juta - ANTARA News Yogyakarta",
+      "entity": "Totok Hedi Santosa",
+      "kind": "anggota",
+      "published": "Sun, 29 Nov 2026 02:06:58 GMT",
+      "link": "https://jogja.antaranews.com/berita/871871/perjuangkan-aspirasi-masyarakat-tohed-kawal-penyaluran-tjsl-pegadaian-senilai-rp306-juta"
+    },
+    {
+      "title": "Daftar Lengkap 24 Kementerian dan Lembaga Buka Seleksi CPNS 2026 - CNN Indonesia",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 01:10:13 GMT",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261129074437-92-1432806/daftar-lengkap-24-kementerian-dan-lembaga-buka-seleksi-cpns-2026"
+    },
     {
       "title": "KPPU Literasi Keuangan Mahasiswa UINSU Hadapi Bisnis Digital - Nahdlatul Wathan Online",
       "entity": "KPPU",
@@ -123,83 +201,6 @@
       "kind": "lembaga",
       "published": "Sun, 29 Nov 2026 00:00:35 GMT",
       "link": "https://nwonline.or.id/kppu-literasi-keuangan-mahasiswa-uinsu/"
-    },
-    {
-      "title": "KPPU Ingatkan Mahasiswa UINSU Waspadai Jebakan Finansial dan Persaingan Usaha Tidak Sehat - Mawartanews.com",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 23:46:31 GMT",
-      "link": "https://mawartanews.com/kppu-ingatkan-mahasiswa-uinsu-waspadai-jebakan-finansial-dan-persaingan-usaha-tidak-sehat/"
-    },
-    {
-      "title": "Kemenkop Buka 986 Formasi CPNS 2026 untuk 33 Jabatan - شبكة تواصل الإخبارية",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 15:53:55 GMT",
-      "link": "https://twaslnews1.twaslnews.com/8445737/"
-    },
-    {
-      "title": "Kementerian Koperasi CPNS 2026: Formasi, Jadwal Seleksi, dan Syaratnya - detikcom",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 15:00:46 GMT",
-      "link": "https://www.detik.com/sulsel/berita/d-8774422/kementerian-koperasi-cpns-2026-formasi-jadwal-seleksi-dan-syaratnya"
-    },
-    {
-      "title": "Danantara, MBG, dan Kopdes Merah Putih: Bom Waktu Ekonomi Indonesia Halaman 1 - Kompasiana.com",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 14:05:36 GMT",
-      "link": "https://www.kompasiana.com/tuhombowo/6b08f68ec925c43b09243b71/danantara-mbg-dan-kopdes-merah-putih-bom-waktu-ekonomi-indonesia"
-    },
-    {
-      "title": "Demer DPR RI Kawal Ketat Program Danantara agar Berdampak ke Publik - Kompasiana.com",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 12:34:33 GMT",
-      "link": "https://www.kompasiana.com/ehargosatuindonesia0921/6b0aca59c925c407187c39db/demer-dpr-ri-kawal-ketat-program-danantara-agar-berdampak-ke-publik"
-    },
-    {
-      "title": "Demer DPR RI Kawal Ketat Program Danantara agar Berdampak ke Publik - Kompasiana.com",
-      "entity": "Gde Sumarjaya Linggih",
-      "kind": "anggota",
-      "published": "Sat, 28 Nov 2026 12:34:33 GMT",
-      "link": "https://www.kompasiana.com/ehargosatuindonesia0921/6b0aca59c925c407187c39db/demer-dpr-ri-kawal-ketat-program-danantara-agar-berdampak-ke-publik"
-    },
-    {
-      "title": "Dukung Gerakan Koperasi Nasional, Dekopin Matangkan Persiapan Rapimnas 2026 - SigapNews",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 10:54:59 GMT",
-      "link": "https://sumbar.sigapnews.co.id/umum/sn-133814/dukung-gerakan-koperasi-nasional-dekopin-matangkan-persiapan-rapimnas-2026"
-    },
-    {
-      "title": "Amin Ak: Indonesia Jangan Terjebak Diplomasi Tarif, Perkuat Daya Saing Industri Nasional - Fraksi PKS",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Sat, 28 Nov 2026 10:28:05 GMT",
-      "link": "https://fraksi.pks.id/2026/11/28/amin-ak-indonesia-jangan-terjebak-diplomasi-tarif-perkuat-daya-saing-industri-nasional/"
-    },
-    {
-      "title": "Kemendag Targetkan Penyelesaian Perundingan Dagang dengan Tunisia dan Negara Teluk - Bisnis.com - Ekonomi",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 09:02:21 GMT",
-      "link": "https://ekonomi.bisnis.com/read/20261128/12/2025171/kemendag-targetkan-penyelesaian-perundingan-dagang-dengan-tunisia-dan-negara-teluk"
-    },
-    {
-      "title": "Kementerian Koordinator Bidang Perekonomian Republik Indonesia - - Kementerian Koordinator Bidang Perekonomian Republik Indonesia",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 08:33:43 GMT",
-      "link": "https://ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa"
-    },
-    {
-      "title": "Perpres 98/2026 Terbit, Airlangga Koordinasikan 5 Kementerian - Validnews",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 28 Nov 2026 07:48:00 GMT",
-      "link": "https://validnews.id/ekonomi/2026/11/28/perpres-982026-terbit-airlangga-koordinasikan-5-kementerian-144800788"
     }
   ]
 }
