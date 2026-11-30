@@ -1,6 +1,6 @@
 {
   "period": "2026-11",
-  "generated_at": "2026-11-29T18:29:56.854304",
+  "generated_at": "2026-11-30T01:04:55.005041",
   "party_counts_7d": {
     "Gerindra": 11,
     "PDI-P": 17,
@@ -34,16 +34,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "danantara": 41,
+    "danantara": 39,
     "bumn": 56,
     "umkm": 26,
-    "investasi": 34,
-    "perdagangan": 13,
-    "ekspor": 7,
-    "koperasi": 41,
+    "investasi": 37,
+    "perdagangan": 12,
+    "ekspor": 8,
+    "koperasi": 40,
     "dividen": 2,
-    "kartel-monopoli": 6,
-    "merger-akuisisi": 9
+    "kartel-monopoli": 7,
+    "merger-akuisisi": 8
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
@@ -90,13 +90,76 @@
     "Herman Khaeron": 17
   },
   "early_warning_counts": {
-    "Kinerja BUMN": 28,
-    "Koperasi/UMKM": 66,
-    "Perdagangan": 43,
-    "Hukum/Audit": 16,
+    "Kinerja BUMN": 27,
+    "Koperasi/UMKM": 65,
+    "Hukum/Audit": 17,
+    "Perdagangan": 44,
     "Konflik Publik": 7
   },
   "top_headlines": [
+    {
+      "title": "Aksesi OECD dan Pekerjaan Rumah Persaingan Usaha - CNBC Indonesia",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 01:02:00 GMT",
+      "link": "https://www.cnbcindonesia.com/opini/20261130075551-14-789559/aksesi-oecd-dan-pekerjaan-rumah-persaingan-usaha"
+    },
+    {
+      "title": "Danantara Kejar Laba Rp 332,4 Triliun, Modal Himbara Tertekan - Demokratis.co.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 00:31:35 GMT",
+      "link": "https://demokratis.co.id/danantara-target-laba-himbara"
+    },
+    {
+      "title": "Menilik Kinerja Perdana Danantara - Tempo.co",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "link": "https://www.tempo.co/ekonomi/menilik-kinerja-perdana-danantara-2307173"
+    },
+    {
+      "title": "Kemenkop Buka 986 Formasi CPNS 2026 untuk D3 hingga S1 - شبكة تواصل الإخبارية",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 23:38:55 GMT",
+      "link": "https://twaslnews1.twaslnews.com/8511748/"
+    },
+    {
+      "title": "Kemenkop Buka 986 Formasi CPNS 2026 untuk Lulusan D3 hingga S1 - Demokratis.co.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 23:35:00 GMT",
+      "link": "https://demokratis.co.id/formasi-cpns-kemenkop-2026"
+    },
+    {
+      "title": "Ruang Himbara Menambah Modal Bisa Menyempit - KONTAN",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 22:50:57 GMT",
+      "link": "https://insight.kontan.co.id/news/ruang-himbara-menambah-modal-bisa-menyempit"
+    },
+    {
+      "title": "Ruang Himbara Menambah Modal Bisa Menyempit - TradingView",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 22:50:57 GMT",
+      "link": "https://id.tradingview.com/news/kontan:501bb1b0387ea:0/"
+    },
+    {
+      "title": "Satgas PASTI Hentikan Dugaan Investasi Ilegal Budidaya dan Perdagangan Telur Puyuh » Aktual dan Terkini - ampar.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 21:02:56 GMT",
+      "link": "https://ampar.id/satgas-pasti-hentikan-dugaan-investasi-ilegal-budidaya-dan-perdagangan-telur-puyuh/"
+    },
+    {
+      "title": "Kemendag Turunkan Harga Patokan Ekspor Emas November 2026 - شبكة تواصل الإخبارية",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 29 Nov 2026 19:52:54 GMT",
+      "link": "https://twaslnews1.twaslnews.com/8504977/"
+    },
     {
       "title": "Pengurus Dekopinda Kota Cilegon Periode 2026–2031 Resmi Dilantik - Berita Cilegon",
       "entity": "Dekopin",
@@ -138,69 +201,6 @@
       "kind": "lembaga",
       "published": "Sun, 29 Nov 2026 11:04:03 GMT",
       "link": "https://edisimedan.com/kppu-kanwil-i-ajak-mahasiswa-uinsu-cerdas-finansial-dan-kritis-hadapi-persaingan-digital/"
-    },
-    {
-      "title": "Kemenkop buka akses pembiayaan dan pendampingan bagi KDKMP potensial - ANTARA News",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 10:42:35 GMT",
-      "link": "https://www.antaranews.com/berita/5886555/kemenkop-buka-akses-pembiayaan-dan-pendampingan-bagi-kdkmp-potensial"
-    },
-    {
-      "title": "Bukan Sekadar Kenakalan Remaja, Rieke Minta Kematian Siswi SMAN 7 Malang Diusut Menyeluruh - Sekilas Media -",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sun, 29 Nov 2026 10:09:29 GMT",
-      "link": "https://sekilasmedia.com/2026/11/bukan-sekadar-kenakalan-remaja-rieke-minta-kematian-siswi-sman-7-malang-diusut-menyeluruh/"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Soroti Penanganan Kasus Kematian Silva, Dorong Revisi UU Perlindungan Anak - gesuri.id",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sun, 29 Nov 2026 10:06:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-soroti-penanganan-kasus-kematian-silva-dorong-revisi-uu-perlindungan-anak-b2qeEZbjM7"
-    },
-    {
-      "title": "Kemendag Perkuat Logistik dan Perluas Akses Ekspor ke Eropa - شبكة تواصل الإخبارية",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 09:13:50 GMT",
-      "link": "https://twaslnews1.twaslnews.com/8475614/"
-    },
-    {
-      "title": "KPPU Dorong Mahasiswa Pahami Literasi Keuangan dan Persaingan Sehat - Seputar Sumut",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 08:24:10 GMT",
-      "link": "https://www.seputarsumut.com/berita/kppu-dorong-mahasiswa-pahami-literasi-keuangan-dan-persaingan-sehat/"
-    },
-    {
-      "title": "Pemerintah Perluas Ekspor ke 24 Negara Uni Eropa Lewat I-EU CEPA - https://www.suaralandak.co.id/",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 07:17:40 GMT",
-      "link": "https://www.suaralandak.co.id/pemerintah-perluas-ekspor-uni-eropa"
-    },
-    {
-      "title": "Unru Baso Dukung Sugiono jadi Wakil Presiden: Sosok Nasionalis Muda Siap Membawa Indonesia Menuju Masa Depan - Koran SeruYA",
-      "entity": "Unru Baso",
-      "kind": "anggota",
-      "published": "Sun, 29 Nov 2026 04:33:52 GMT",
-      "link": "https://koranseruya.com/unru-baso-dukung-sugiono-jadi-wakil-presiden-sosok-nasionalis-muda-siap-membawa-indonesia.html"
-    },
-    {
-      "title": "Kementerian Koperasi Buka 986 Formasi CPNS 2026, Pengawas Koperasi Paling Banyak - Bengkulutoday",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 04:12:53 GMT",
-      "link": "https://www.bengkulutoday.com/kementerian-koperasi-buka-986-formasi-cpns-2026-pengawas-koperasi-paling-banyak"
-    },
-    {
-      "title": "Genjot Daya Saing Hortikultura, Kemenkop Dorong Integrasi Usaha Lewat Koperasi - kontan.co.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 29 Nov 2026 04:07:27 GMT",
-      "link": "https://industri.kontan.co.id/news/genjot-daya-saing-hortikultura-kemenkop-dorong-integrasi-usaha-lewat-koperasi"
     }
   ]
 }
