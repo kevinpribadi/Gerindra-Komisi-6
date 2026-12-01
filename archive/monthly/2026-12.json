@@ -1,21 +1,21 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-01T00:59:57.239500",
+  "generated_at": "2026-12-01T17:15:27.663528",
   "party_counts_7d": {
     "Gerindra": 11,
-    "PDI-P": 18,
+    "PDI-P": 22,
     "Golkar": 3,
-    "NasDem": 2,
-    "PKB": 20,
+    "NasDem": 3,
+    "PKB": 17,
     "PKS": 4,
     "PAN": 3,
     "Demokrat": 2
   },
   "party_counts_30d": {
     "Gerindra": 51,
-    "PDI-P": 70,
-    "Golkar": 53,
-    "NasDem": 14,
+    "PDI-P": 73,
+    "Golkar": 52,
+    "NasDem": 15,
     "PKB": 69,
     "PKS": 32,
     "PAN": 13,
@@ -34,16 +34,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "danantara": 38,
-    "bumn": 54,
-    "umkm": 30,
-    "investasi": 38,
-    "ekspor": 10,
+    "danantara": 40,
+    "bumn": 51,
+    "umkm": 31,
+    "investasi": 41,
     "perdagangan": 12,
-    "koperasi": 39,
-    "dividen": 2,
-    "kartel-monopoli": 7,
-    "merger-akuisisi": 8
+    "ekspor": 7,
+    "koperasi": 38,
+    "dividen": 1,
+    "merger-akuisisi": 9,
+    "kartel-monopoli": 7
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
@@ -54,16 +54,16 @@
     "Unru Baso": 1,
     "Mulyadi": 5,
     "Adisatrya Suryo Sulisto": 10,
-    "Mufti Anam": 5,
+    "Mufti Anam": 7,
     "Darmadi Durianto": 9,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 1,
     "Sadarestuwati": 5,
-    "Ida Nurlaela": 6,
+    "Ida Nurlaela": 7,
     "Budi Sulistyono": 3,
     "Totok Hedi Santosa": 11,
     "Nurdin Halid": 6,
-    "Gde Sumarjaya Linggih": 16,
+    "Gde Sumarjaya Linggih": 15,
     "Ahmad Labib": 7,
     "Sarifah Suraidah": 1,
     "Doni Akbar": 1,
@@ -75,11 +75,11 @@
     "I Nengah Senantara": 2,
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 5,
-    "Subardi": 1,
+    "Subardi": 2,
     "Anggia Erma Rini": 12,
-    "Rivqy Abdul Halim": 16,
+    "Rivqy Abdul Halim": 15,
     "Nasim Khan": 20,
-    "Ida Fauziyah": 16,
+    "Ida Fauziyah": 17,
     "Imas Aan Ubudiah": 5,
     "Amin Ak.": 20,
     "Ghufran": 6,
@@ -91,117 +91,117 @@
     "Herman Khaeron": 18
   },
   "early_warning_counts": {
-    "Kinerja BUMN": 24,
-    "Koperasi/UMKM": 68,
+    "Kinerja BUMN": 22,
+    "Koperasi/UMKM": 69,
     "Perdagangan": 45,
-    "Hukum/Audit": 18,
+    "Hukum/Audit": 13,
     "Konflik Publik": 7
   },
   "top_headlines": [
     {
-      "title": "Kemendag: Harga referensi CPO Desember turun 2,83 persen - ANTARA News Gorontalo",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 01 Dec 2026 00:42:51 GMT",
-      "link": "https://gorontalo.antaranews.com/berita/439167/kemendag-harga-referensi-cpo-desember-turun-283-persen"
-    },
-    {
-      "title": "Kemendag-BI Bersinergi Perkuat Pengembangan UMKM Ekspor - Pasardana",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 01 Dec 2026 00:40:00 GMT",
-      "link": "https://pasardana.id/news/2026/12/1/kemendag-bi-bersinergi-perkuat-pengembangan-umkm-ekspor"
-    },
-    {
-      "title": "Menkop Ajak Alkhairaat Sinergi Bersama Koperasi sebagai Kunci Berdayakan Ekonomi Umat - indoposco.id",
+      "title": "Mahyeldi Jalani Verifikasi Satyalancana Wira Karya, Paparkan Pengembangan Koperasi Syariah dan KDMP - Padangkita.com",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Tue, 01 Dec 2026 00:00:23 GMT",
-      "link": "https://indoposco.id/2026/12/01/menkop-ajak-alkhairaat-sinergi-bersama-koperasi-sebagai-kunci-berdayakan-ekonomi-umat/"
+      "published": "Tue, 01 Dec 2026 16:27:23 GMT",
+      "link": "https://padangkita.com/mahyeldi-jalani-verifikasi-satyalancana-wira-karya-paparkan-pengembangan-koperasi-syariah-dan-kdmp/"
     },
     {
-      "title": "Anggota Komisi VI DPR RI Subardi - Kosadata",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Mon, 30 Nov 2026 18:10:00 GMT",
-      "link": "https://kosadata.com/gaji-dan-remunerasi-pt-dim-tembus-rp439-2-miliar-dpr-minta-danantara-dievaluasi"
-    },
-    {
-      "title": "Anggota Komisi VI DPR RI Subardi - Kosadata",
-      "entity": "Subardi",
-      "kind": "anggota",
-      "published": "Mon, 30 Nov 2026 18:10:00 GMT",
-      "link": "https://kosadata.com/gaji-dan-remunerasi-pt-dim-tembus-rp439-2-miliar-dpr-minta-danantara-dievaluasi"
-    },
-    {
-      "title": "Kemendag Tetapkan Harga Referensi CPO Desember Turun 2,83 Persen - Majalah HORTUS Archipelago",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 30 Nov 2026 17:12:12 GMT",
-      "link": "https://news.majalahhortus.com/kemendag-tetapkan-harga-referensi-cpo-desember-turun-283-persen/"
-    },
-    {
-      "title": "Kemendag Perkuat Standardisasi K3L bagi UMKM di Surabaya - شبكة تواصل الإخبارية",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 30 Nov 2026 16:58:50 GMT",
-      "link": "https://twaslnews1.twaslnews.com/8558497/"
-    },
-    {
-      "title": "DPR: Buku pedoman restitusi jadi acuan penghitungan yang berkeadilan - ANTARA News",
+      "title": "DPR Percepat Revisi UU Perlindungan Anak dan UU SPPA - Demokratis.co.id",
       "entity": "Rieke Diah Pitaloka",
       "kind": "anggota",
-      "published": "Mon, 30 Nov 2026 16:10:30 GMT",
-      "link": "https://www.antaranews.com/berita/5889403/dpr-buku-pedoman-restitusi-jadi-acuan-penghitungan-yang-berkeadilan"
+      "published": "Tue, 01 Dec 2026 13:38:27 GMT",
+      "link": "https://demokratis.co.id/dpr-revisi-uu-perlindungan-anak"
     },
     {
-      "title": "Legislator NasDem Desak Danantara Evaluasi Remunerasi Pegawai PT DIM - Partai NasDem",
+      "title": "Danantara Didesak Percepat Investasi Strategis pada 2027 - Olenka",
       "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Mon, 30 Nov 2026 16:01:06 GMT",
-      "link": "https://partainasdem.id/2026/11/30/legislator-nasdem-desak-danantara-evaluasi-remunerasi-pegawai-pt-dim/"
+      "published": "Tue, 01 Dec 2026 13:30:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wVkZaMkpjSTJPRFdXR2RHc0tVOWxkbkxOWU9JZnFfZ3l0ckFHWUdST3ZKNzk5MzNlWWhEd0ZRVjNQYkJ0eDhaWEpSYmpHLWRHaW9LVWJfVGNYZ0pxOHJYTW9wV1pLUUVJOXlrUkFKX2VDLXpUcWpmYkVZX1ZrNjjSAYQBQVVfeXFMT1RhZ2xUb1hObEdkMXJBTGNrTEk2eEhBbkI3QjJBeUktV3pvdUZ5SmkwakZPWHc3dGhxQ25TeVFxUmZpc3Z5Vk5ZUk85SThqR2tqODBNbTVMa2lJbkU3REVaYUYyeWtud0dNSFhTUG1GSWhXMlppU2R6RGVSaUtuUE5wUTIt?oc=5"
     },
     {
-      "title": "DSI Usul Imbal Jasa Ekspor Komoditas Ditetapkan BP BUMN, Bukan Kemenkeu - detikFinance",
-      "entity": "Badan Pengaturan BUMN",
+      "title": "ANTARA News Sumatera Barat - Berita Terkini Padang, Sumatera Barat - ANTARA News Sumbar",
+      "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Mon, 30 Nov 2026 14:41:52 GMT",
-      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8777283/dsi-usul-imbal-jasa-ekspor-komoditas-ditetapkan-bp-bumn-bukan-kemenkeu"
+      "published": "Tue, 01 Dec 2026 12:45:00 GMT",
+      "link": "https://sumbar.antaranews.com/video/5891503/kemendag-kucurkan-rp41-miliar-untuk-rehabilitasi-4-pasar-di-pariaman"
     },
     {
-      "title": "BKSAP dan DPR Filipina Perkuat Komitmen Kerja Sama Pasca-Sidang Umum ke-47 AIPA - Suara Investor",
-      "entity": "Muhammad Husein Fadlulloh",
+      "title": "Nasim Khan Minta PLN Tak Hanya Kejar Teknologi, Layanan Publik Harus Meningkat - Liputan Jatim",
+      "entity": "Nasim Khan",
       "kind": "anggota",
-      "published": "Mon, 30 Nov 2026 14:35:58 GMT",
-      "link": "https://www.suarainvestor.com/bksap-dan-dpr-filipina-perkuat-komitmen-kerja-sama-pasca-sidang-umum-ke-47-aipa/"
+      "published": "Tue, 01 Dec 2026 11:56:07 GMT",
+      "link": "https://liputanjatim.com/berita/nasim-khan-minta-pln-tak-hanya-kejar-teknologi-layanan-publik-harus-meningkat"
     },
     {
-      "title": "Logistik Efisien Perkuat Daya Saing Ekspor 2027 - Olenka",
+      "title": "Mufti Anam Soroti Akuntabilitas Investasi Usai Pandu Mundur - bsinews.id",
+      "entity": "Mufti Anam",
+      "kind": "anggota",
+      "published": "Tue, 01 Dec 2026 10:13:44 GMT",
+      "link": "https://bsinews.id/mufti-anam-soroti-investasi-danantara"
+    },
+    {
+      "title": "Pandu Sjahrir Mundur dari Danantara, Anggota Komisi VI: Momentum Perbaikan - detikNews",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Tue, 01 Dec 2026 10:03:42 GMT",
+      "link": "https://news.detik.com/berita/d-8778495/pandu-sjahrir-mundur-dari-danantara-anggota-komisi-vi-momentum-perbaikan/amp"
+    },
+    {
+      "title": "Pandu Sjahrir Mundur dari Danantara, Anggota Komisi VI: Momentum Perbaikan - detikNews",
+      "entity": "Mufti Anam",
+      "kind": "anggota",
+      "published": "Tue, 01 Dec 2026 10:03:42 GMT",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUFd5eGVJck44MlFkSVdoOUNZY3J3V24xV0NDQXZrLXQ4SEd4WUszcnRkLXpmU0dIbnhNaFF2TjRyLUFGQ29SbG5LTnc1MTk0UVJLX0FNelhDNU9WNXU1LUlTb1hDck1USHZjQmF6X3FOS095WGZtYXJTMV9rcHh5d0JXdGE5aEJxQzlyeXljN3ZIaktkQjBXTnFtZ1BQRFZpWkliVHI0dllyT0NseUowVjNB0gG3AUFVX3lxTE5lbG1ES0lhNkxUUG9rQTVUazhRNGF1ODh0SW15c2taY2tHZk9IVC1hOW9mUTJYRnBJcm9MRUt1ZWp4OHF6R3ZqNVdWWU96REhfX0dxXzlrYkRILUhkTkZqMlUyNTFLS01aWGhGUmc1ckl2dk0td0tCTmVEQ2d0TjBEbWYxVXBPRUVlZUhWRHY3cDhDRXk5c3ZqX3FyZElpQ2RMMHB0VEVrMWx1S0htYjhwdzRhbTgwVQ?oc=5"
+    },
+    {
+      "title": "Menolak Sabang Menjadi Museum Regulasi: Mengawal Poros Sabang–Andaman - SigapNews",
+      "entity": "BPK Sabang",
+      "kind": "lembaga",
+      "published": "Tue, 01 Dec 2026 09:55:43 GMT",
+      "link": "https://jakarta.sigapnews.co.id/opini/sn-134017/menolak-sabang-menjadi-museum-regulasi-mengawal-poros-sabangandaman"
+    },
+    {
+      "title": "Danantara Pastikan Agenda Investasi Berlanjut usai Pandu Sjahrir Mundur - MerahPutih",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Tue, 01 Dec 2026 09:26:46 GMT",
+      "link": "https://www.merahputih.com/post/amp/rosan-roeslani-pimpin-danantara-investasi-tetap-berjalan"
+    },
+    {
+      "title": "Wamendag Dyah Roro Bertemu OECD, Ini Hal Penting yang Dibahas - CNBC Indonesia",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Mon, 30 Nov 2026 14:15:00 GMT",
-      "link": "https://olenka.id/logistik-efisien-perkuat-daya-saing-ekspor-2027"
+      "published": "Tue, 01 Dec 2026 09:15:00 GMT",
+      "link": "https://www.cnbcindonesia.com/news/20261201143849-4-790138/wamendag-dyah-roro-bertemu-oecd-ini-hal-penting-yang-dibahas"
     },
     {
-      "title": "Kemendag Turunkan Harga Referensi CPO Desember 2026 - cwibc.co.id",
+      "title": "Pandu Sjahrir Mundur dari Danantara, Rosan Roeslani Ambil Alih DIM - Jawa Pos",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Tue, 01 Dec 2026 08:42:17 GMT",
+      "link": "https://batampos.jawapos.com/amp/ekbis/2612010028/pandu-sjahrir-mundur-dari-danantara-rosan-roeslani-ambil-alih-dim"
+    },
+    {
+      "title": "Subsidi BBM Disorot OECD, Ida Nurlaela Minta Pemerintah Lindungi Ekonomi Rakyat - gesuri.id",
+      "entity": "Ida Nurlaela",
+      "kind": "anggota",
+      "published": "Tue, 01 Dec 2026 08:42:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV0x0YnFNZjdDREl3Vm0yWmx5eUNId1Zva19VRDJMSnZTNk9LSHpuNFUybk1tQkozNkFRQ1V1a2tsOXZFWEZoOWZLNUl4My1TdkIwdDhmbFg0NmpkMTAtTTFUT3dyZnRHMmhfQUprcjkyR184cDJWWTZrSUZxMjI5WWtEd2JtUFNIVDBVbWs4ek5oWk1oYXFlUE9uNHk4VEN0ZjJWaDRMQUZrbXBQTERBWFhXWFppSFVkNzFNWTI1RGRPUdIBxwFBVV95cUxQRWZDdFRPYzZsSTd5VFBRSEUza0d1NWNuWUxEeUszN3R0b2ZkSGRFdTVER3RVV1VfSXREX2hXRlpHUWI3dk1wRjVzSWR6MzB3UFJUMFZQWjN4dWJoVXl0UzUtWHNmYjhsYlpXRlBEcWNxcFZGMEN1dDhTVDVwblhHNS1RZEJkVzl4ZEtTaGlZX3FFYUJ0OERWOGF4dTFhbHdBYkhVVlJfRjREMGthNDVNNk5CNXltSER1YjlSQ3NiMXlYQ1E2ZjY0?oc=5"
+    },
+    {
+      "title": "Indonesia Bidik Perdagangan dengan Uni Eropa USD 50 Miliar - Vibizmedia.com",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Mon, 30 Nov 2026 13:28:12 GMT",
-      "link": "https://cwibc.co.id/kemendag-turunkan-harga-referensi-cpo-desember-2026"
+      "published": "Tue, 01 Dec 2026 08:20:57 GMT",
+      "link": "https://www.vibizmedia.com/index.php/2026/12/01/indonesia-bidik-perdagangan-dengan-uni-eropa-usd-50-miliar/"
     },
     {
-      "title": "Zumrotun Pimpin Dekopinda Kampar Periode 2025-2030, Agusman Sikumbang Optimistis Koperasi Berkembang - RiauAktual.com",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Mon, 30 Nov 2026 11:56:00 GMT",
-      "link": "https://riauaktual.com/news/detail/124957/zumrotun-pimpin-dekopinda-kampar-periode-2025-2030-agusman-sikumbang-optimistis-koperasi-berkembang"
-    },
-    {
-      "title": "Ekspor Indonesia Tumbuh 5,58%, Kemendag Percepat Ratifikasi Perjanjian Dagang - Media Asuransi News",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 30 Nov 2026 11:06:00 GMT",
-      "link": "https://mediaasuransinews.co.id/news-in-brief/ekspor-indonesia-tumbuh-558-kemendag-percepat-ratifikasi-perjanjian-dagang/"
+      "title": "Beban SDM Danantara Rp439 Miliar Disorot DPR, Subardi Desak Evaluasi Remunerasi Pegawai DIM - Indopolitika.com",
+      "entity": "Subardi",
+      "kind": "anggota",
+      "published": "Tue, 01 Dec 2026 07:38:00 GMT",
+      "link": "https://indopolitika.com/beban-sdm-danantara-rp439-miliar-disorot-dpr-subardi-desak-evaluasi-remunerasi-pegawai-dim/"
     }
   ]
 }
