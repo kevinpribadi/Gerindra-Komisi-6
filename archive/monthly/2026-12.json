@@ -1,0 +1,207 @@
+{
+  "period": "2026-12",
+  "generated_at": "2026-12-01T00:59:57.239500",
+  "party_counts_7d": {
+    "Gerindra": 11,
+    "PDI-P": 18,
+    "Golkar": 3,
+    "NasDem": 2,
+    "PKB": 20,
+    "PKS": 4,
+    "PAN": 3,
+    "Demokrat": 2
+  },
+  "party_counts_30d": {
+    "Gerindra": 51,
+    "PDI-P": 70,
+    "Golkar": 53,
+    "NasDem": 14,
+    "PKB": 69,
+    "PKS": 32,
+    "PAN": 13,
+    "Demokrat": 21
+  },
+  "agency_counts_30d": {
+    "Kementerian BUMN": 20,
+    "Kementerian Perdagangan": 20,
+    "Kementerian Koperasi": 20,
+    "Danantara": 20,
+    "BPKN": 20,
+    "KPPU": 20,
+    "BP Batam": 20,
+    "BPK Sabang": 20,
+    "Dekopin": 20,
+    "Badan Pengaturan BUMN": 20
+  },
+  "topic_counts_30d": {
+    "danantara": 38,
+    "bumn": 54,
+    "umkm": 30,
+    "investasi": 38,
+    "ekspor": 10,
+    "perdagangan": 12,
+    "koperasi": 39,
+    "dividen": 2,
+    "kartel-monopoli": 7,
+    "merger-akuisisi": 8
+  },
+  "member_counts_30d": {
+    "Andre Rosiade": 20,
+    "Khilmi": 4,
+    "Muhammad Husein Fadlulloh": 10,
+    "Mulan Jameela": 1,
+    "Kawendra Lukistian": 10,
+    "Unru Baso": 1,
+    "Mulyadi": 5,
+    "Adisatrya Suryo Sulisto": 10,
+    "Mufti Anam": 5,
+    "Darmadi Durianto": 9,
+    "Rieke Diah Pitaloka": 20,
+    "I Gusti Ngurah Kesuma Kelakan": 1,
+    "Sadarestuwati": 5,
+    "Ida Nurlaela": 6,
+    "Budi Sulistyono": 3,
+    "Totok Hedi Santosa": 11,
+    "Nurdin Halid": 6,
+    "Gde Sumarjaya Linggih": 16,
+    "Ahmad Labib": 7,
+    "Sarifah Suraidah": 1,
+    "Doni Akbar": 1,
+    "Firnando Hadityo Ganinduto": 7,
+    "Rizki Faisal": 11,
+    "Muhammad Sarmuji": 4,
+    "Rachmat Gobel": 1,
+    "Asep Wahyuwijaya": 3,
+    "I Nengah Senantara": 2,
+    "Randi Zulmariadi": 2,
+    "Rudi Hartono Bangun": 5,
+    "Subardi": 1,
+    "Anggia Erma Rini": 12,
+    "Rivqy Abdul Halim": 16,
+    "Nasim Khan": 20,
+    "Ida Fauziyah": 16,
+    "Imas Aan Ubudiah": 5,
+    "Amin Ak.": 20,
+    "Ghufran": 6,
+    "Ismail": 6,
+    "Eko Patrio": 1,
+    "Abdul Hakim Bafagih": 2,
+    "Iskandar": 10,
+    "Sartono": 3,
+    "Herman Khaeron": 18
+  },
+  "early_warning_counts": {
+    "Kinerja BUMN": 24,
+    "Koperasi/UMKM": 68,
+    "Perdagangan": 45,
+    "Hukum/Audit": 18,
+    "Konflik Publik": 7
+  },
+  "top_headlines": [
+    {
+      "title": "Kemendag: Harga referensi CPO Desember turun 2,83 persen - ANTARA News Gorontalo",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 01 Dec 2026 00:42:51 GMT",
+      "link": "https://gorontalo.antaranews.com/berita/439167/kemendag-harga-referensi-cpo-desember-turun-283-persen"
+    },
+    {
+      "title": "Kemendag-BI Bersinergi Perkuat Pengembangan UMKM Ekspor - Pasardana",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 01 Dec 2026 00:40:00 GMT",
+      "link": "https://pasardana.id/news/2026/12/1/kemendag-bi-bersinergi-perkuat-pengembangan-umkm-ekspor"
+    },
+    {
+      "title": "Menkop Ajak Alkhairaat Sinergi Bersama Koperasi sebagai Kunci Berdayakan Ekonomi Umat - indoposco.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 01 Dec 2026 00:00:23 GMT",
+      "link": "https://indoposco.id/2026/12/01/menkop-ajak-alkhairaat-sinergi-bersama-koperasi-sebagai-kunci-berdayakan-ekonomi-umat/"
+    },
+    {
+      "title": "Anggota Komisi VI DPR RI Subardi - Kosadata",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 18:10:00 GMT",
+      "link": "https://kosadata.com/gaji-dan-remunerasi-pt-dim-tembus-rp439-2-miliar-dpr-minta-danantara-dievaluasi"
+    },
+    {
+      "title": "Anggota Komisi VI DPR RI Subardi - Kosadata",
+      "entity": "Subardi",
+      "kind": "anggota",
+      "published": "Mon, 30 Nov 2026 18:10:00 GMT",
+      "link": "https://kosadata.com/gaji-dan-remunerasi-pt-dim-tembus-rp439-2-miliar-dpr-minta-danantara-dievaluasi"
+    },
+    {
+      "title": "Kemendag Tetapkan Harga Referensi CPO Desember Turun 2,83 Persen - Majalah HORTUS Archipelago",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 17:12:12 GMT",
+      "link": "https://news.majalahhortus.com/kemendag-tetapkan-harga-referensi-cpo-desember-turun-283-persen/"
+    },
+    {
+      "title": "Kemendag Perkuat Standardisasi K3L bagi UMKM di Surabaya - شبكة تواصل الإخبارية",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 16:58:50 GMT",
+      "link": "https://twaslnews1.twaslnews.com/8558497/"
+    },
+    {
+      "title": "DPR: Buku pedoman restitusi jadi acuan penghitungan yang berkeadilan - ANTARA News",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Mon, 30 Nov 2026 16:10:30 GMT",
+      "link": "https://www.antaranews.com/berita/5889403/dpr-buku-pedoman-restitusi-jadi-acuan-penghitungan-yang-berkeadilan"
+    },
+    {
+      "title": "Legislator NasDem Desak Danantara Evaluasi Remunerasi Pegawai PT DIM - Partai NasDem",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 16:01:06 GMT",
+      "link": "https://partainasdem.id/2026/11/30/legislator-nasdem-desak-danantara-evaluasi-remunerasi-pegawai-pt-dim/"
+    },
+    {
+      "title": "DSI Usul Imbal Jasa Ekspor Komoditas Ditetapkan BP BUMN, Bukan Kemenkeu - detikFinance",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 14:41:52 GMT",
+      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8777283/dsi-usul-imbal-jasa-ekspor-komoditas-ditetapkan-bp-bumn-bukan-kemenkeu"
+    },
+    {
+      "title": "BKSAP dan DPR Filipina Perkuat Komitmen Kerja Sama Pasca-Sidang Umum ke-47 AIPA - Suara Investor",
+      "entity": "Muhammad Husein Fadlulloh",
+      "kind": "anggota",
+      "published": "Mon, 30 Nov 2026 14:35:58 GMT",
+      "link": "https://www.suarainvestor.com/bksap-dan-dpr-filipina-perkuat-komitmen-kerja-sama-pasca-sidang-umum-ke-47-aipa/"
+    },
+    {
+      "title": "Logistik Efisien Perkuat Daya Saing Ekspor 2027 - Olenka",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 14:15:00 GMT",
+      "link": "https://olenka.id/logistik-efisien-perkuat-daya-saing-ekspor-2027"
+    },
+    {
+      "title": "Kemendag Turunkan Harga Referensi CPO Desember 2026 - cwibc.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 13:28:12 GMT",
+      "link": "https://cwibc.co.id/kemendag-turunkan-harga-referensi-cpo-desember-2026"
+    },
+    {
+      "title": "Zumrotun Pimpin Dekopinda Kampar Periode 2025-2030, Agusman Sikumbang Optimistis Koperasi Berkembang - RiauAktual.com",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 11:56:00 GMT",
+      "link": "https://riauaktual.com/news/detail/124957/zumrotun-pimpin-dekopinda-kampar-periode-2025-2030-agusman-sikumbang-optimistis-koperasi-berkembang"
+    },
+    {
+      "title": "Ekspor Indonesia Tumbuh 5,58%, Kemendag Percepat Ratifikasi Perjanjian Dagang - Media Asuransi News",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 30 Nov 2026 11:06:00 GMT",
+      "link": "https://mediaasuransinews.co.id/news-in-brief/ekspor-indonesia-tumbuh-558-kemendag-percepat-ratifikasi-perjanjian-dagang/"
+    }
+  ]
+}
