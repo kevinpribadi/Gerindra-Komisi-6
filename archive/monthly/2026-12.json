@@ -1,25 +1,25 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-04T09:27:55.619453",
+  "generated_at": "2026-12-04T18:42:07.610803",
   "party_counts_7d": {
-    "Gerindra": 26,
-    "PDI-P": 22,
-    "Golkar": 15,
+    "Gerindra": 27,
+    "PDI-P": 21,
+    "Golkar": 18,
     "NasDem": 6,
-    "PKB": 11,
-    "PKS": 6,
+    "PKB": 9,
+    "PKS": 8,
     "PAN": 1,
-    "Demokrat": 2
+    "Demokrat": 3
   },
   "party_counts_30d": {
     "Gerindra": 63,
-    "PDI-P": 76,
-    "Golkar": 64,
+    "PDI-P": 77,
+    "Golkar": 67,
     "NasDem": 18,
-    "PKB": 69,
+    "PKB": 72,
     "PKS": 30,
     "PAN": 13,
-    "Demokrat": 20
+    "Demokrat": 21
   },
   "agency_counts_30d": {
     "Kementerian BUMN": 20,
@@ -35,16 +35,16 @@
   },
   "topic_counts_30d": {
     "danantara": 52,
-    "bumn": 57,
-    "ipo": 2,
+    "bumn": 59,
+    "ipo": 3,
     "ekspor": 5,
-    "umkm": 26,
-    "investasi": 48,
-    "perdagangan": 15,
+    "umkm": 27,
+    "investasi": 41,
+    "perdagangan": 14,
     "impor": 1,
-    "koperasi": 43,
-    "merger-akuisisi": 9,
-    "kartel-monopoli": 7
+    "koperasi": 46,
+    "merger-akuisisi": 8,
+    "kartel-monopoli": 6
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
@@ -54,7 +54,7 @@
     "Kawendra Lukistian": 16,
     "Unru Baso": 1,
     "Mulyadi": 9,
-    "Adisatrya Suryo Sulisto": 6,
+    "Adisatrya Suryo Sulisto": 7,
     "Mufti Anam": 9,
     "Darmadi Durianto": 9,
     "Rieke Diah Pitaloka": 20,
@@ -63,7 +63,7 @@
     "Ida Nurlaela": 9,
     "Budi Sulistyono": 3,
     "Totok Hedi Santosa": 13,
-    "Nurdin Halid": 7,
+    "Nurdin Halid": 10,
     "Gde Sumarjaya Linggih": 14,
     "Ahmad Labib": 6,
     "Sarifah Suraidah": 1,
@@ -77,8 +77,8 @@
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 4,
     "Subardi": 2,
-    "Anggia Erma Rini": 13,
-    "Rivqy Abdul Halim": 13,
+    "Anggia Erma Rini": 14,
+    "Rivqy Abdul Halim": 15,
     "Nasim Khan": 20,
     "Ida Fauziyah": 18,
     "Imas Aan Ubudiah": 5,
@@ -90,120 +90,120 @@
     "Abdul Hakim Bafagih": 2,
     "Iskandar": 10,
     "Sartono": 3,
-    "Herman Khaeron": 17
+    "Herman Khaeron": 18
   },
   "early_warning_counts": {
-    "Kinerja BUMN": 24,
-    "Perdagangan": 36,
-    "Koperasi/UMKM": 67,
+    "Kinerja BUMN": 25,
+    "Perdagangan": 33,
+    "Koperasi/UMKM": 71,
     "Hukum/Audit": 16,
     "Konflik Publik": 7
   },
   "top_headlines": [
     {
-      "title": "Mendag targetkan transaksi Harbolnas 2026 tembus Rp40 triliun - ANTARA News",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 09:22:53 GMT",
-      "link": "https://www.antaranews.com/berita/5898807/mendag-targetkan-transaksi-harbolnas-2026-tembus-rp40-triliun"
-    },
-    {
-      "title": "Pemerintah Targetkan Transaksi Harbolnas 2026 Rp 40 Triliun - cwibc.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 09:18:55 GMT",
-      "link": "https://cwibc.co.id/target-transaksi-harbolnas-2026"
-    },
-    {
-      "title": "Anggia Erma Rini PKB Turun Tangan Bantu Guru di Blitar Terjerat Pinjol - FPKB DPR RI",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Fri, 04 Dec 2026 09:17:35 GMT",
-      "link": "https://www.fraksipkb.com/2026/12/04/anggia-erma-rini-pkb-turun-tangan-bantu-guru-di-blitar-terjerat-pinjol/"
-    },
-    {
-      "title": "Harbolnas 2026 Bidik Transaksi Rp 40 Triliun, Naik hingga 10% - kontan.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 08:47:19 GMT",
-      "link": "https://industri.kontan.co.id/news/harbolnas-2026-bidik-transaksi-rp-40-triliun-naik-hingga-10"
-    },
-    {
-      "title": "Kementerian Perdagangan China Meminta Tanggapan Publik atas CBAM Uni Eropa dan Perluasan Hilirnya - Media Nikel Indonesia",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 08:39:21 GMT",
-      "link": "https://nikel.co.id/2026/12/04/kementerian-perdagangan-china-meminta-tanggapan-publik-atas-cbam-uni-eropa-dan-perluasan-hilirnya/"
-    },
-    {
-      "title": "DPR Minta Pembatasan Truk Nataru Tak Ganggu Distribusi Pangan - Peradaban.id",
-      "entity": "Firnando Hadityo Ganinduto",
-      "kind": "anggota",
-      "published": "Fri, 04 Dec 2026 08:34:00 GMT",
-      "link": "https://peradaban.id/dpr-distribusi-pangan-nataru"
-    },
-    {
-      "title": "DPR Minta Pembatasan Truk Nataru Tak Ganggu Distribusi Pangan - Demokratis.co.id",
-      "entity": "Firnando Hadityo Ganinduto",
-      "kind": "anggota",
-      "published": "Fri, 04 Dec 2026 08:33:23 GMT",
-      "link": "https://demokratis.co.id/dpr-distribusi-pangan-nataru"
-    },
-    {
-      "title": "Kemendag Turunkan Harga Patokan Ekspor Emas Desember 2026 - شبكة تواصل الإخبارية",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 08:07:41 GMT",
-      "link": "https://twaslnews1.twaslnews.com/8811067/"
-    },
-    {
-      "title": "Wisatawan ke Bali Diprediksi Naik 25 Persen, DPR Minta Maskapai BUMN Jaga Harga Tiket - Infobanknews",
+      "title": "Nurdin Halid Dorong Bone Food Hub untuk Perkuat Kemandirian Pangan Nasional dari Daerah - Golkarpedia",
       "entity": "Nurdin Halid",
       "kind": "anggota",
-      "published": "Fri, 04 Dec 2026 07:54:36 GMT",
-      "link": "https://infobanknews.com/wisatawan-ke-bali-diprediksi-naik-25-persen-dpr-minta-maskapai-bumn-jaga-harga-tiket"
+      "published": "Fri, 04 Dec 2026 17:20:08 GMT",
+      "link": "https://golkarpedia.com/nurdin-halid-dorong-bone-food-hub-untuk-perkuat-kemandirian-pangan-nasional-dari-daerah/"
     },
     {
-      "title": "HPE dan HR Emas Anjlok pada Periode Pertama Desember 2026, Kemendag Beri Penjelasan - KabarBursa.com",
+      "title": "Indonesia Siapkan Dua Agenda Aksesi OECD hingga 2027 - شبكة تواصل الإخبارية",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 07:52:30 GMT",
-      "link": "https://www.kabarbursa.com/makro/hpe-dan-hr-emas-anjlok-pada-periode-pertama-desember-2026-kemendag-beri-penjelasan"
+      "published": "Fri, 04 Dec 2026 16:46:16 GMT",
+      "link": "https://twaslnews1.twaslnews.com/8840929/"
     },
     {
-      "title": "Pelantikan BP Kawasan Bintan, Wawako Ariza Dukung Percepatan Peluang Investasi - Pemerintah Kota Tanjungpinang",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 07:42:39 GMT",
-      "link": "https://humprofoto.tanjungpinangkota.go.id/news/pelantikan-bp-kawasan-bintan-wawako-ariza-dukung-percepatan-peluang-investasi.html"
-    },
-    {
-      "title": "Ansar Lantik Delapan Pejabat BP Bintan, Perkuat Pengelolaan Kawasan dan Investasi - kepriprov.go.id",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 07:40:55 GMT",
-      "link": "https://kepriprov.go.id/siaran-pers/724-rilis-diskominfo-xii-2026"
-    },
-    {
-      "title": "Amin AK Jempolin Kesiapan BI Sediakan Uang Layak Edar Jelang Nataru - RM.ID",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Fri, 04 Dec 2026 07:34:00 GMT",
-      "link": "https://rm.id/baca-berita/parlemen/337319/amin-ak-jempolin-kesiapan-bi-sediakan-uang-layak-edar-jelang-nataru"
-    },
-    {
-      "title": "Andre Rosiade Sebut Tol Sicincin-Bukittinggi Dimulai 2027, Ada Terowongan 4,6 Km - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Fri, 04 Dec 2026 07:27:27 GMT",
-      "link": "https://news.detik.com/berita/d-8783084/andre-rosiade-sebut-tol-sicincin-bukittinggi-dimulai-2027-ada-terowongan-4-6-km"
-    },
-    {
-      "title": "Menkop Usul Koperasi Punya Bank Lagi Seperti Dulu Bukopin - kumparan.com - kumparan",
+      "title": "Kemenkop Dorong Koperasi Masjid, Kalbar Miliki 8.886 Masjid dan Musala Potensial - Pontianak Post",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 07:17:00 GMT",
-      "link": "https://kumparan.com/kumparanbisnis/menkop-usul-koperasi-punya-bank-lagi-seperti-dulu-bukopin-28hNwqCtBzg"
+      "published": "Fri, 04 Dec 2026 16:17:01 GMT",
+      "link": "https://pontianakpost.jawapos.com/ekonomi/2612040117/kemenkop-dorong-koperasi-masjid-kalbar-miliki-8886-masjid-dan-musala-potensial"
+    },
+    {
+      "title": "Kementerian Koperasi Targetkan Usaha Koperasi Rp327 Triliun pada 2027 - Demokratis.co.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 04 Dec 2026 15:45:34 GMT",
+      "link": "https://demokratis.co.id/target-usaha-koperasi-327-triliun"
+    },
+    {
+      "title": "Kemenkop Siapkan 700 Masjid untuk Koperasi Berbasis Masjid - Limapagi",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 04 Dec 2026 15:31:51 GMT",
+      "link": "https://www.limapagi.id/kemenkop-koperasi-700-masjid"
+    },
+    {
+      "title": "Perkuat Ekonomi Syariah, Kemenkop Kembangkan Koperasi Masjid - Kompas.com",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 04 Dec 2026 15:28:00 GMT",
+      "link": "https://money.kompas.com/read/2026/12/04/222804026/perkuat-ekonomi-syariah-kemenkop-kembangkan-koperasi-masjid"
+    },
+    {
+      "title": "BP Bintan dan BP Tanjungpinang Digabung, Ansar Lantik 8 Pejabat - kepripedia.com",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Fri, 04 Dec 2026 15:11:20 GMT",
+      "link": "https://kepripedia.com/bp-bintan-dan-bp-tanjungpinang-digabung-ansar-lantik-8-pejabat/"
+    },
+    {
+      "title": "Danantara Jajaki Dim Sum Bond untuk Galang Dana Rp 122 Triliun - شبكة تواصل الإخبارية",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Fri, 04 Dec 2026 14:47:55 GMT",
+      "link": "https://twaslnews1.twaslnews.com/8834064/"
+    },
+    {
+      "title": "Ferry Juliantono Dorong Koperasi Miliki Bank Sendiri Lagi - cwibc.co.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 04 Dec 2026 13:40:01 GMT",
+      "link": "https://cwibc.co.id/ferry-dorong-koperasi-miliki-bank"
+    },
+    {
+      "title": "Menkop Ferry Buka Rakornas, Bahas Strategi Penguatan Koperasi 2027 - detikNews",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 04 Dec 2026 13:35:43 GMT",
+      "link": "https://news.detik.com/berita/d-8783814/menkop-ferry-buka-rakornas-bahas-strategi-penguatan-koperasi-2027"
+    },
+    {
+      "title": "ATSI Desak Komdigi Larang Penjualan Travel eSIM WhatsApp - شبكة تواصل الإخبارية",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Fri, 04 Dec 2026 13:01:25 GMT",
+      "link": "https://twaslnews1.twaslnews.com/8827705/"
+    },
+    {
+      "title": "Pemegang KKPRL, Wajib Lapor Melalui Land Management System Mulai 7 Desember 2026 - BP Batam",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Fri, 04 Dec 2026 12:55:25 GMT",
+      "link": "https://bpbatam.go.id/pemegang-kkprl-wajib-lapor-melalui-land-management-system-mulai-7-desember-2026/"
+    },
+    {
+      "title": "ATSI Desak Komdigi Larang Penjualan Travel eSIM WhatsApp - Peradaban.id",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Fri, 04 Dec 2026 12:47:21 GMT",
+      "link": "https://peradaban.id/atsi-komdigi-travel-esim-whatsapp"
+    },
+    {
+      "title": "Volume usaha koperasi meningkat jadi Rp269,32 triliun pada 2026 - ANTARA News",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 04 Dec 2026 12:36:05 GMT",
+      "link": "https://www.antaranews.com/berita/5899403/volume-usaha-koperasi-meningkat-jadi-rp26932-triliun-pada-2026"
+    },
+    {
+      "title": "BAKN DPR Dorong Danantara Biayai Revitalisasi Pabrik Pupuk - Sudutpandang.id",
+      "entity": "Herman Khaeron",
+      "kind": "anggota",
+      "published": "Fri, 04 Dec 2026 12:16:07 GMT",
+      "link": "https://sudutpandang.id/bakn-dpr-dorong-danantara-biayai-revitalisasi-pabrik-pupuk/"
     }
   ]
 }
