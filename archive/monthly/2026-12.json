@@ -1,21 +1,22 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-05T10:10:14.617599",
+  "generated_at": "2026-12-05T19:03:41.695289",
   "party_counts_7d": {
-    "Gerindra": 29,
-    "PDI-P": 24,
-    "Golkar": 24,
+    "Gerindra": 34,
+    "PDI-P": 23,
+    "Golkar": 27,
     "NasDem": 7,
-    "PKB": 10,
+    "PKB": 13,
     "PKS": 9,
+    "PAN": 1,
     "Demokrat": 4
   },
   "party_counts_30d": {
-    "Gerindra": 62,
-    "PDI-P": 81,
-    "Golkar": 75,
+    "Gerindra": 60,
+    "PDI-P": 82,
+    "Golkar": 78,
     "NasDem": 19,
-    "PKB": 75,
+    "PKB": 77,
     "PKS": 31,
     "PAN": 13,
     "Demokrat": 22
@@ -33,15 +34,15 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 58,
+    "bumn": 57,
     "ipo": 6,
     "danantara": 54,
-    "ekspor": 5,
+    "ekspor": 4,
     "umkm": 28,
-    "investasi": 40,
-    "perdagangan": 14,
+    "investasi": 42,
+    "perdagangan": 17,
     "impor": 2,
-    "koperasi": 48,
+    "koperasi": 50,
     "kartel-monopoli": 5,
     "merger-akuisisi": 3
   },
@@ -50,7 +51,7 @@
     "Khilmi": 4,
     "Muhammad Husein Fadlulloh": 12,
     "Mulan Jameela": 3,
-    "Kawendra Lukistian": 15,
+    "Kawendra Lukistian": 13,
     "Unru Baso": 1,
     "Mulyadi": 7,
     "Adisatrya Suryo Sulisto": 7,
@@ -61,9 +62,9 @@
     "Sadarestuwati": 5,
     "Ida Nurlaela": 9,
     "Budi Sulistyono": 3,
-    "Totok Hedi Santosa": 13,
-    "Nurdin Halid": 12,
-    "Gde Sumarjaya Linggih": 15,
+    "Totok Hedi Santosa": 14,
+    "Nurdin Halid": 13,
+    "Gde Sumarjaya Linggih": 17,
     "Ahmad Labib": 8,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 9,
@@ -76,7 +77,7 @@
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 5,
     "Subardi": 2,
-    "Anggia Erma Rini": 14,
+    "Anggia Erma Rini": 16,
     "Rivqy Abdul Halim": 15,
     "Nasim Khan": 20,
     "Ida Fauziyah": 20,
@@ -94,115 +95,115 @@
   "early_warning_counts": {
     "Kinerja BUMN": 26,
     "Perdagangan": 32,
-    "Koperasi/UMKM": 75,
-    "Hukum/Audit": 16,
+    "Koperasi/UMKM": 76,
+    "Hukum/Audit": 17,
     "Konflik Publik": 8
   },
   "top_headlines": [
     {
-      "title": "KPPU Ajak Mahasiswa UNEJ Kenali Potensi Pelanggaran dalam Kemitraan Usaha - kabarbisnis.com",
+      "title": "Operasional Koperasi Merah Putih Belum Optimal, KPPU Temukan Empat Persoalan - kanalsatu.com",
       "entity": "KPPU",
       "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 09:35:41 GMT",
-      "link": "https://www.kabarbisnis.com/read/28138271/kppu-ajak-mahasiswa-unej-kenali-potensi-pelanggaran-dalam-kemitraan-usaha"
+      "published": "Sat, 05 Dec 2026 18:48:47 GMT",
+      "link": "https://kanalsatu.com/id/post/69779/operasional-koperasi-merah-putih-belum-optimal--kppu-temukan-empat-persoalan"
     },
     {
-      "title": "Pemprov Kepri Lantik Delapan Pejabat BP KPBPB Bintan, Berikut Nama-Nama Pejabat yang Resmi Dilantik - Gotvnews",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 09:11:30 GMT",
-      "link": "https://gotvnews.co.id/pemprov-kepri-lantik-delapan-pejabat-bp-kpbpb-bintan-berikut-nama-nama-pejabat-yang-resmi-dilantik/"
-    },
-    {
-      "title": "Kemendag Bidik Transaksi Harbolnas 2026 Tembus Rp 40 Triliun - kontan.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 09:00:21 GMT",
-      "link": "https://industri.kontan.co.id/news/kemendag-bidik-transaksi-harbolnas-2026-tembus-rp-40-triliun"
-    },
-    {
-      "title": "Ansar Lantik Cokky Wijaya Saputra dan Tujuh Pejabat BP Bintan, Ini Daftarnya - Delta Kepri",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 07:37:14 GMT",
-      "link": "https://deltakepri.co.id/ansar-lantik-cokky-wijaya-saputra-dan-tujuh-pejabat-bp-bintan-ini-daftarnya/"
-    },
-    {
-      "title": "Herman Khaeron Desak Jaminan Gas untuk Industri Pupuk Nasional - Demokratis.co.id",
-      "entity": "Herman Khaeron",
+      "title": "Andre Rosiade Pulangkan 188 Perantau Minang dari Papua - Limapagi",
+      "entity": "Andre Rosiade",
       "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 05:32:28 GMT",
-      "link": "https://demokratis.co.id/herman-khaeron-jaminan-gas-pupuk"
+      "published": "Sat, 05 Dec 2026 17:47:00 GMT",
+      "link": "https://www.limapagi.id/andre-rosiade-evakuasi-perantau-minang-papua"
     },
     {
-      "title": "Ida Fauziyah: Pembatasan Truk Nataru Jangan Sampai Menahan Pasokan Pangan - FPKB DPR RI",
-      "entity": "Ida Fauziyah",
-      "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 05:17:57 GMT",
-      "link": "https://www.fraksipkb.com/2026/12/05/ida-fauziyah-pembatasan-truk-nataru-jangan-sampai-menahan-pasokan-pangan/"
-    },
-    {
-      "title": "Peluang Keberhasilan Marketplace Merah Putih Bergantung pada Ketepatan Posisi Pasar - KONTAN",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 05:00:23 GMT",
-      "link": "https://insight.kontan.co.id/news/peluang-keberhasilan-marketplace-merah-putih-bergantung-pada-ketepatan-posisi-pasar"
-    },
-    {
-      "title": "Gde Sumarjaya Linggih Harap Subsidi Jaga Tarif Transportasi Nataru - DPR RI",
+      "title": "Harga Minyak Dunia Naik, Gde Sumarjaya Linggih Dorong Subsidi agar Tiket Transportasi Nataru Tetap Terjangkau - Golkarpedia",
       "entity": "Gde Sumarjaya Linggih",
       "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 04:47:17 GMT",
-      "link": "https://www.dpr.go.id/kegiatan-dpr/berita/Gde-Sumarjaya-Linggih-Harap-Subsidi-Jaga-Tarif-Transportasi-Nataru-71435"
+      "published": "Sat, 05 Dec 2026 17:15:08 GMT",
+      "link": "https://golkarpedia.com/harga-minyak-dunia-naik-gde-sumarjaya-linggih-dorong-subsidi-agar-tiket-transportasi-nataru-tetap-terjangkau/"
     },
     {
-      "title": "Harbolnas 2026 Targetkan Transaksi Rp40 Triliun - TVRI News",
+      "title": "Andre Rosiade Siapkan Evakuasi 188 Perantau Minang dari Papua - CentralBatam",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sat, 05 Dec 2026 16:52:27 GMT",
+      "link": "https://centralbatam.co.id/andre-rosiade-evakuasi-perantau-minang-papua"
+    },
+    {
+      "title": "Anggia Dorong Pemerintah Prioritaskan Pemulihan Ekonomi Korban Kerusuhan Papua - Liputan Jatim",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Sat, 05 Dec 2026 16:09:12 GMT",
+      "link": "https://liputanjatim.com/berita/anggia-dorong-pemerintah-prioritaskan-pemulihan-ekonomi-korban-kerusuhan-papua"
+    },
+    {
+      "title": "Sukseskan Nataru, Gde Sumarjaya Linggih Dorong Sinergi Layanan dan Keterjangkauan Tarif - Kabarindoraya.com",
+      "entity": "Gde Sumarjaya Linggih",
+      "kind": "anggota",
+      "published": "Sat, 05 Dec 2026 16:02:00 GMT",
+      "link": "https://kabarindoraya.com/sukseskan-nataru-gde-sumarjaya-linggih-dorong-sinergi-layanan-dan-keterjangkauan-tarif"
+    },
+    {
+      "title": "Marketplace Merah Putih: idEA Minta Persaingan Setara - feedberry.com",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 16:00:00 GMT",
+      "link": "https://feedberry.com/artikel/marketplace-merah-putih-idea-minta-persaingan-setara"
+    },
+    {
+      "title": "Andre Rosiade Evakuasi 188 Perantau Minang dari Papua - شبكة تواصل الإخبارية",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sat, 05 Dec 2026 15:38:18 GMT",
+      "link": "https://twaslnews1.twaslnews.com/8907892/"
+    },
+    {
+      "title": "Andre Rosiade Evakuasi 188 Perantau Minang dari Papua Kembali ke Sumbar - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sat, 05 Dec 2026 15:28:08 GMT",
+      "link": "https://news.detik.com/berita/d-8785011/andre-rosiade-evakuasi-188-perantau-minang-dari-papua-kembali-ke-sumbar"
+    },
+    {
+      "title": "Danantara datangkan komitmen investasi Rp 3.572 T di New Asia Forum 2026 - MSN",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 13:41:36 GMT",
+      "link": "https://www.msn.com/id-id/ekonomi/ekonomi/danantara-datangkan-komitmen-investasi-rp-3-572-t-di-new-asia-forum-2026/ar-AA2iRODi?ocid=finance-verthp-feeds"
+    },
+    {
+      "title": "Kemendag Targetkan Transaksi Harbolnas 2026 Rp40 Triliun - شبكة تواصل الإخبارية",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 03:10:00 GMT",
-      "link": "https://nasional.tvrinews.com/berita/t20v2pl-harbolnas-2026-targetkan-transaksi-rp40-triliun"
+      "published": "Sat, 05 Dec 2026 13:18:39 GMT",
+      "link": "https://twaslnews1.twaslnews.com/8899304/"
     },
     {
-      "title": "Rieke Diah Pitaloka Endus Pola Janggal di Balik Rentetan Konflik Papua - gesuri.id",
-      "entity": "Rieke Diah Pitaloka",
+      "title": "BAKN DPR Minta Pupuk Indonesia Bukti Nyata Tindak Lanjut Temuan BPK - Teras Media",
+      "entity": "Amin Ak.",
       "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 02:41:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-endus-pola-janggal-di-balik-rentetan-konflik-papua-b2qfTZbjUT"
+      "published": "Sat, 05 Dec 2026 13:16:38 GMT",
+      "link": "https://terasmedia.co/nasional/45756/bakn-dpr-minta-pupuk-indonesia-bukti-nyata-tindak-lanjut-temuan-bpk/"
     },
     {
-      "title": "Mengenal Konsep Koperasi Masjid yang Dikembangkan Kemenkop - Akurat Kaltim",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 02:38:36 GMT",
-      "link": "https://kaltim.akurat.co/ekonomi/912458/mengenal-konsep-koperasi-masjid-yang-dikembangkan-kemenkop"
-    },
-    {
-      "title": "BP BUMN bidik transformasi Jasa Marga tingkatkan kualitas layanan - ANTARA News",
-      "entity": "Kementerian BUMN",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 02:21:47 GMT",
-      "link": "https://kalbar.antaranews.com/berita/726455/bp-bumn-bidik-transformasi-jasa-marga-tingkatkan-kualitas-layanan"
-    },
-    {
-      "title": "Harbolnas 2026 Bidik Transaksi Rp40 Triliun - Niaga.Asia",
+      "title": "Kementerian Perindustrian dan Perdagangan telah menerbitkan Standar Teknis Nasional untuk Susu Cair. - Vietnam.vn",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 01:55:33 GMT",
-      "link": "https://www.niaga.asia/harbolnas-2026-bidik-transaksi-rp40-triliun/"
+      "published": "Sat, 05 Dec 2026 12:42:46 GMT",
+      "link": "https://www.vietnam.vn/id/bo-cong-thuong-ban-hanh-quy-chuan-ky-thuat-quoc-gia-ve-sua-dang-long"
     },
     {
-      "title": "Nasim Khan Minta Himbara Jangan Tutup Akses KUR bagi Korban Pinjol Ilegal - rentak.id",
-      "entity": "Nasim Khan",
+      "title": "Ketua Komisi VI DPR Anggia Ermarini: Pemulihan Ekonomi Korban Kerusuhan Papua Harus Jadi Prioritas - Suara Investor",
+      "entity": "Anggia Erma Rini",
       "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 01:33:00 GMT",
-      "link": "https://rentak.id/nasim-khan-minta-himbara-jangan-tutup-akses-kur-bagi-korban-pinjol-ilegal/"
+      "published": "Sat, 05 Dec 2026 12:00:33 GMT",
+      "link": "https://www.suarainvestor.com/ketua-komisi-vi-dpr-anggia-ermarini-pemulihan-ekonomi-korban-kerusuhan-papua-harus-jadi-prioritas/"
     },
     {
-      "title": "Nasim Khan Dorong Bank Himbara Lindungi Korban Pinjol agar Tetap Bisa Mengakses KUR - FPKB DPR RI",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 01:26:55 GMT",
-      "link": "https://www.fraksipkb.com/2026/12/05/nasim-khan-dorong-bank-himbara-lindungi-korban-pinjol-agar-tetap-bisa-mengakses-kur/"
+      "title": "KPPU Tinjau Kopdes Merah Putih, Temukan 4 Masalah - majalahnurani.com",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 10:58:28 GMT",
+      "link": "https://majalahnurani.com/2026/12/05/kppu-tinjau-kopdes-merah-putih-temukan-4-masalah/"
     }
   ]
 }
