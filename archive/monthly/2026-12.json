@@ -1,24 +1,24 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-05T01:31:28.731366",
+  "generated_at": "2026-12-05T10:10:14.617599",
   "party_counts_7d": {
     "Gerindra": 29,
-    "PDI-P": 22,
-    "Golkar": 20,
+    "PDI-P": 24,
+    "Golkar": 24,
     "NasDem": 7,
     "PKB": 10,
     "PKS": 9,
-    "Demokrat": 3
+    "Demokrat": 4
   },
   "party_counts_30d": {
-    "Gerindra": 64,
-    "PDI-P": 78,
-    "Golkar": 70,
+    "Gerindra": 62,
+    "PDI-P": 81,
+    "Golkar": 75,
     "NasDem": 19,
-    "PKB": 73,
-    "PKS": 30,
+    "PKB": 75,
+    "PKS": 31,
     "PAN": 13,
-    "Demokrat": 20
+    "Demokrat": 22
   },
   "agency_counts_30d": {
     "Kementerian BUMN": 20,
@@ -33,42 +33,42 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "danantara": 52,
-    "bumn": 59,
-    "ipo": 3,
-    "ekspor": 4,
-    "umkm": 27,
-    "investasi": 43,
+    "bumn": 58,
+    "ipo": 6,
+    "danantara": 54,
+    "ekspor": 5,
+    "umkm": 28,
+    "investasi": 40,
+    "perdagangan": 14,
     "impor": 2,
-    "perdagangan": 12,
-    "koperasi": 47,
-    "kartel-monopoli": 6,
-    "merger-akuisisi": 4
+    "koperasi": 48,
+    "kartel-monopoli": 5,
+    "merger-akuisisi": 3
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
     "Khilmi": 4,
     "Muhammad Husein Fadlulloh": 12,
-    "Mulan Jameela": 1,
-    "Kawendra Lukistian": 18,
+    "Mulan Jameela": 3,
+    "Kawendra Lukistian": 15,
     "Unru Baso": 1,
-    "Mulyadi": 8,
+    "Mulyadi": 7,
     "Adisatrya Suryo Sulisto": 7,
     "Mufti Anam": 10,
-    "Darmadi Durianto": 9,
+    "Darmadi Durianto": 11,
     "Rieke Diah Pitaloka": 20,
-    "I Gusti Ngurah Kesuma Kelakan": 2,
+    "I Gusti Ngurah Kesuma Kelakan": 3,
     "Sadarestuwati": 5,
     "Ida Nurlaela": 9,
     "Budi Sulistyono": 3,
     "Totok Hedi Santosa": 13,
     "Nurdin Halid": 12,
-    "Gde Sumarjaya Linggih": 14,
-    "Ahmad Labib": 6,
+    "Gde Sumarjaya Linggih": 15,
+    "Ahmad Labib": 8,
     "Sarifah Suraidah": 2,
-    "Doni Akbar": 8,
-    "Firnando Hadityo Ganinduto": 13,
-    "Rizki Faisal": 11,
+    "Doni Akbar": 9,
+    "Firnando Hadityo Ganinduto": 15,
+    "Rizki Faisal": 10,
     "Muhammad Sarmuji": 4,
     "Rachmat Gobel": 1,
     "Asep Wahyuwijaya": 7,
@@ -79,130 +79,130 @@
     "Anggia Erma Rini": 14,
     "Rivqy Abdul Halim": 15,
     "Nasim Khan": 20,
-    "Ida Fauziyah": 19,
-    "Imas Aan Ubudiah": 5,
+    "Ida Fauziyah": 20,
+    "Imas Aan Ubudiah": 6,
     "Amin Ak.": 20,
     "Rizal Bawazier": 1,
-    "Ghufran": 6,
+    "Ghufran": 7,
     "Ismail": 3,
     "Eko Patrio": 1,
     "Abdul Hakim Bafagih": 2,
     "Iskandar": 10,
-    "Sartono": 3,
-    "Herman Khaeron": 17
+    "Sartono": 4,
+    "Herman Khaeron": 18
   },
   "early_warning_counts": {
-    "Kinerja BUMN": 25,
-    "Perdagangan": 31,
-    "Koperasi/UMKM": 72,
+    "Kinerja BUMN": 26,
+    "Perdagangan": 32,
+    "Koperasi/UMKM": 75,
     "Hukum/Audit": 16,
-    "Konflik Publik": 7
+    "Konflik Publik": 8
   },
   "top_headlines": [
+    {
+      "title": "KPPU Ajak Mahasiswa UNEJ Kenali Potensi Pelanggaran dalam Kemitraan Usaha - kabarbisnis.com",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 09:35:41 GMT",
+      "link": "https://www.kabarbisnis.com/read/28138271/kppu-ajak-mahasiswa-unej-kenali-potensi-pelanggaran-dalam-kemitraan-usaha"
+    },
+    {
+      "title": "Pemprov Kepri Lantik Delapan Pejabat BP KPBPB Bintan, Berikut Nama-Nama Pejabat yang Resmi Dilantik - Gotvnews",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 09:11:30 GMT",
+      "link": "https://gotvnews.co.id/pemprov-kepri-lantik-delapan-pejabat-bp-kpbpb-bintan-berikut-nama-nama-pejabat-yang-resmi-dilantik/"
+    },
+    {
+      "title": "Kemendag Bidik Transaksi Harbolnas 2026 Tembus Rp 40 Triliun - kontan.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 09:00:21 GMT",
+      "link": "https://industri.kontan.co.id/news/kemendag-bidik-transaksi-harbolnas-2026-tembus-rp-40-triliun"
+    },
+    {
+      "title": "Ansar Lantik Cokky Wijaya Saputra dan Tujuh Pejabat BP Bintan, Ini Daftarnya - Delta Kepri",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 07:37:14 GMT",
+      "link": "https://deltakepri.co.id/ansar-lantik-cokky-wijaya-saputra-dan-tujuh-pejabat-bp-bintan-ini-daftarnya/"
+    },
+    {
+      "title": "Herman Khaeron Desak Jaminan Gas untuk Industri Pupuk Nasional - Demokratis.co.id",
+      "entity": "Herman Khaeron",
+      "kind": "anggota",
+      "published": "Sat, 05 Dec 2026 05:32:28 GMT",
+      "link": "https://demokratis.co.id/herman-khaeron-jaminan-gas-pupuk"
+    },
+    {
+      "title": "Ida Fauziyah: Pembatasan Truk Nataru Jangan Sampai Menahan Pasokan Pangan - FPKB DPR RI",
+      "entity": "Ida Fauziyah",
+      "kind": "anggota",
+      "published": "Sat, 05 Dec 2026 05:17:57 GMT",
+      "link": "https://www.fraksipkb.com/2026/12/05/ida-fauziyah-pembatasan-truk-nataru-jangan-sampai-menahan-pasokan-pangan/"
+    },
+    {
+      "title": "Peluang Keberhasilan Marketplace Merah Putih Bergantung pada Ketepatan Posisi Pasar - KONTAN",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 05:00:23 GMT",
+      "link": "https://insight.kontan.co.id/news/peluang-keberhasilan-marketplace-merah-putih-bergantung-pada-ketepatan-posisi-pasar"
+    },
+    {
+      "title": "Gde Sumarjaya Linggih Harap Subsidi Jaga Tarif Transportasi Nataru - DPR RI",
+      "entity": "Gde Sumarjaya Linggih",
+      "kind": "anggota",
+      "published": "Sat, 05 Dec 2026 04:47:17 GMT",
+      "link": "https://www.dpr.go.id/kegiatan-dpr/berita/Gde-Sumarjaya-Linggih-Harap-Subsidi-Jaga-Tarif-Transportasi-Nataru-71435"
+    },
+    {
+      "title": "Harbolnas 2026 Targetkan Transaksi Rp40 Triliun - TVRI News",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 03:10:00 GMT",
+      "link": "https://nasional.tvrinews.com/berita/t20v2pl-harbolnas-2026-targetkan-transaksi-rp40-triliun"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Endus Pola Janggal di Balik Rentetan Konflik Papua - gesuri.id",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sat, 05 Dec 2026 02:41:00 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-endus-pola-janggal-di-balik-rentetan-konflik-papua-b2qfTZbjUT"
+    },
+    {
+      "title": "Mengenal Konsep Koperasi Masjid yang Dikembangkan Kemenkop - Akurat Kaltim",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 02:38:36 GMT",
+      "link": "https://kaltim.akurat.co/ekonomi/912458/mengenal-konsep-koperasi-masjid-yang-dikembangkan-kemenkop"
+    },
+    {
+      "title": "BP BUMN bidik transformasi Jasa Marga tingkatkan kualitas layanan - ANTARA News",
+      "entity": "Kementerian BUMN",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 02:21:47 GMT",
+      "link": "https://kalbar.antaranews.com/berita/726455/bp-bumn-bidik-transformasi-jasa-marga-tingkatkan-kualitas-layanan"
+    },
+    {
+      "title": "Harbolnas 2026 Bidik Transaksi Rp40 Triliun - Niaga.Asia",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 05 Dec 2026 01:55:33 GMT",
+      "link": "https://www.niaga.asia/harbolnas-2026-bidik-transaksi-rp40-triliun/"
+    },
+    {
+      "title": "Nasim Khan Minta Himbara Jangan Tutup Akses KUR bagi Korban Pinjol Ilegal - rentak.id",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Sat, 05 Dec 2026 01:33:00 GMT",
+      "link": "https://rentak.id/nasim-khan-minta-himbara-jangan-tutup-akses-kur-bagi-korban-pinjol-ilegal/"
+    },
     {
       "title": "Nasim Khan Dorong Bank Himbara Lindungi Korban Pinjol agar Tetap Bisa Mengakses KUR - FPKB DPR RI",
       "entity": "Nasim Khan",
       "kind": "anggota",
       "published": "Sat, 05 Dec 2026 01:26:55 GMT",
       "link": "https://www.fraksipkb.com/2026/12/05/nasim-khan-dorong-bank-himbara-lindungi-korban-pinjol-agar-tetap-bisa-mengakses-kur/"
-    },
-    {
-      "title": "Koperasi Ditargetkan Sejajar Dengan BUMN & Swasta Pada 2027 - Validnews",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 01:00:00 GMT",
-      "link": "https://validnews.id/ekonomi/2026/12/05/koperasi-ditargetkan-sejajar-dengan-bumn-swasta-pada-2027-080000187"
-    },
-    {
-      "title": "Ferry Juliantono Dorong Koperasi Miliki Kembali Bank - infotoday.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 00:25:26 GMT",
-      "link": "https://www.infotoday.id/ferry-dorong-koperasi-miliki-bank"
-    },
-    {
-      "title": "Ferry Juliantono Dorong Koperasi Miliki Kembali Bank - شبكة تواصل الإخبارية",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 00:14:51 GMT",
-      "link": "https://twaslnews1.twaslnews.com/8864572/"
-    },
-    {
-      "title": "Ferry Juliantono Dorong Koperasi Miliki Bank Kembali - cwibc.co.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 00:07:56 GMT",
-      "link": "https://cwibc.co.id/ferry-juliantono-dorong-koperasi-miliki-bank-kembali"
-    },
-    {
-      "title": "Ferry Juliantono Dorong Koperasi Miliki Bank Kembali - Limapagi",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 00:03:48 GMT",
-      "link": "https://www.limapagi.id/ferry-dorong-koperasi-miliki-bank"
-    },
-    {
-      "title": "Harbolnas 2026 Bidik Transaksi Rp40 Triliun, Promosi Tiket Liburan Sampai Gim - Inilah.com",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 23:08:00 GMT",
-      "link": "https://www.inilah.com/harbolnas-2026-bidik-transaksi-rp40-triliun-promosi-tiket-liburan"
-    },
-    {
-      "title": "Kemenkop akan kembangkan konsep koperasi masjid - ANTARA News Yogyakarta",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 22:40:57 GMT",
-      "link": "https://jogja.antaranews.com/berita/873555/kemenkop-akan-kembangkan-konsep-koperasi-masjid"
-    },
-    {
-      "title": "ATSI Desak Komdigi Tindak Penjualan Internet WhatsApp - Limapagi",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 22:29:00 GMT",
-      "link": "https://www.limapagi.id/atsi-protes-travel-esim-whatsapp"
-    },
-    {
-      "title": "ATSI Desak Komdigi Awasi Penjualan Travel eSIM WhatsApp - infotoday.id",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 22:28:00 GMT",
-      "link": "https://www.infotoday.id/atsi-protes-travel-esim-whatsapp"
-    },
-    {
-      "title": "Mufti Anam Bongkar Kinerja Danantara: Investasi Rp50 Triliun Cuma Raup Laba Rp800 Miliar, Padahal Jika di Deposito Bisa Untung Rp2,5 Triliun! - Kalimantan Smart Info",
-      "entity": "Mufti Anam",
-      "kind": "anggota",
-      "published": "Fri, 04 Dec 2026 22:27:55 GMT",
-      "link": "https://kalimantansmart.info/mufti-anam-bongkar-kinerja-danantara-investasi-rp50-triliun-cuma-raup-laba-rp800-miliar-padahal-jika-di-deposito-bisa-untung-rp25-triliun/"
-    },
-    {
-      "title": "ATSI Desak Komdigi Larang Penjualan Internet WhatsApp - Peradaban.id",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 22:26:00 GMT",
-      "link": "https://peradaban.id/atsi-protes-internet-whatsapp"
-    },
-    {
-      "title": "Kemendag Atur Impor Kedelai untuk Stabilkan Harga - CentralBatam",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 21:02:00 GMT",
-      "link": "https://centralbatam.co.id/kemendag-atur-impor-kedelai"
-    },
-    {
-      "title": "Kemendag Atur Impor Kedelai untuk Jaga Stabilitas Harga - cwibc.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 21:02:00 GMT",
-      "link": "https://cwibc.co.id/kemendag-atur-impor-kedelai"
-    },
-    {
-      "title": "Kemenkop Sebut Ada Kopdes Merah Putih yang Sudah Punya Klinik hingga Apotek - kumparan.com - kumparan",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 04 Dec 2026 21:00:00 GMT",
-      "link": "https://kumparan.com/kumparanbisnis/kemenkop-sebut-ada-kopdes-merah-putih-yang-sudah-punya-klinik-hingga-apotek-28hTFEkUSTd"
     }
   ]
 }
