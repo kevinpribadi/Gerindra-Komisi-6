@@ -1,25 +1,25 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-06T01:28:09.834940",
+  "generated_at": "2026-12-06T09:52:16.746272",
   "party_counts_7d": {
-    "Gerindra": 37,
-    "PDI-P": 23,
-    "Golkar": 28,
+    "Gerindra": 36,
+    "PDI-P": 22,
+    "Golkar": 29,
     "NasDem": 7,
-    "PKB": 15,
+    "PKB": 18,
     "PKS": 9,
     "PAN": 1,
-    "Demokrat": 4
+    "Demokrat": 7
   },
   "party_counts_30d": {
     "Gerindra": 62,
-    "PDI-P": 82,
-    "Golkar": 79,
+    "PDI-P": 81,
+    "Golkar": 77,
     "NasDem": 19,
-    "PKB": 78,
+    "PKB": 81,
     "PKS": 31,
     "PAN": 13,
-    "Demokrat": 22
+    "Demokrat": 24
   },
   "agency_counts_30d": {
     "Kementerian BUMN": 20,
@@ -29,7 +29,7 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 20,
+    "BPK Sabang": 12,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
@@ -38,11 +38,11 @@
     "ipo": 6,
     "danantara": 53,
     "ekspor": 4,
-    "umkm": 28,
-    "investasi": 42,
-    "perdagangan": 16,
+    "umkm": 25,
+    "investasi": 36,
+    "perdagangan": 18,
     "impor": 2,
-    "koperasi": 51,
+    "koperasi": 49,
     "kartel-monopoli": 5,
     "merger-akuisisi": 3
   },
@@ -61,14 +61,14 @@
     "I Gusti Ngurah Kesuma Kelakan": 3,
     "Sadarestuwati": 5,
     "Ida Nurlaela": 9,
-    "Budi Sulistyono": 3,
+    "Budi Sulistyono": 2,
     "Totok Hedi Santosa": 14,
     "Nurdin Halid": 14,
-    "Gde Sumarjaya Linggih": 17,
+    "Gde Sumarjaya Linggih": 18,
     "Ahmad Labib": 8,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 9,
-    "Firnando Hadityo Ganinduto": 15,
+    "Firnando Hadityo Ganinduto": 12,
     "Rizki Faisal": 10,
     "Muhammad Sarmuji": 4,
     "Rachmat Gobel": 1,
@@ -77,8 +77,8 @@
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 5,
     "Subardi": 2,
-    "Anggia Erma Rini": 17,
-    "Rivqy Abdul Halim": 15,
+    "Anggia Erma Rini": 19,
+    "Rivqy Abdul Halim": 16,
     "Nasim Khan": 20,
     "Ida Fauziyah": 20,
     "Imas Aan Ubudiah": 6,
@@ -90,120 +90,120 @@
     "Abdul Hakim Bafagih": 2,
     "Iskandar": 10,
     "Sartono": 4,
-    "Herman Khaeron": 18
+    "Herman Khaeron": 20
   },
   "early_warning_counts": {
     "Kinerja BUMN": 26,
     "Perdagangan": 33,
-    "Koperasi/UMKM": 77,
+    "Koperasi/UMKM": 72,
     "Hukum/Audit": 17,
     "Konflik Publik": 8
   },
   "top_headlines": [
     {
-      "title": "Harbolnas 2026 Bidik Transaksi Rp40 Triliun, Perluas Promosi ke Sektor Jasa - SWA.co.id",
-      "entity": "Kementerian Perdagangan",
+      "title": "BP Batam Wajibkan Pemegang KKPRL Lapor Tahunan melalui LMS Mulai 7 Desember 2026 - Papuanewsonline.com",
+      "entity": "BP Batam",
       "kind": "lembaga",
-      "published": "Sun, 06 Dec 2026 01:00:00 GMT",
-      "link": "https://swa.co.id/read/480399/harbolnas-2026-bidik-transaksi-rp40-triliun-perluas-promosi-ke-sektor-jasa"
+      "published": "Sun, 06 Dec 2026 09:17:50 GMT",
+      "link": "https://papuanewsonline.com/bp-batam-wajibkan-pemegang-kkprl-lapor-tahunan-melalui-lms-mulai-7-desember-2026"
     },
     {
-      "title": "Anggia Erma Rini Desak Pemerintah Prioritaskan Pemulihan Ekonomi Korban Kerusuhan Papua - Nahdlatul Wathan Online",
+      "title": "Herman Khaeron Desak Pemerintah Jamin Pasokan Gas Industri Pupuk - cwibc.co.id",
+      "entity": "Herman Khaeron",
+      "kind": "anggota",
+      "published": "Sun, 06 Dec 2026 09:04:55 GMT",
+      "link": "https://cwibc.co.id/herman-khaeron-pasokan-gas-pupuk"
+    },
+    {
+      "title": "Pedapatan dari Optimalisasi Aset KAI Baru 4 Persen, DPR RI Minta Diperkuat - Lentera.co",
       "entity": "Anggia Erma Rini",
       "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 22:55:18 GMT",
-      "link": "https://nwonline.or.id/pemulihan-ekonomi-papua-anggia-desak-pemulihan-ekonomi-korban/"
+      "published": "Sun, 06 Dec 2026 09:00:00 GMT",
+      "link": "https://lentera.co/post/item/241935/Pedapatan-dari-Optimalisasi-Aset-KAI-Baru-4-Persen-DPR-RI-Minta-Diperkuat"
     },
     {
-      "title": "Harga Cabai Timpang Antardaerah, Ida Fauziyah Minta Pasokan Diarahkan ke Wilayah Mahal - FPKB DPR RI",
-      "entity": "Ida Fauziyah",
-      "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 22:52:56 GMT",
-      "link": "https://www.fraksipkb.com/2026/12/06/harga-cabai-timpang-antardaerah-ida-fauziyah-minta-pasokan-diarahkan-ke-wilayah-mahal/"
-    },
-    {
-      "title": "Andre Rosiade Siapkan Pemulangan 188 Perantau Minang dari Papua ke Sumbar - infotoday.id",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 19:38:00 GMT",
-      "link": "https://www.infotoday.id/andre-rosiade-siapkan-pemulangan-188-perantau-minang-dari-papua-ke-sumbar"
-    },
-    {
-      "title": "Operasional Koperasi Merah Putih Belum Optimal, KPPU Temukan Empat Persoalan - kanalsatu.com",
-      "entity": "KPPU",
+      "title": "Menkop Blak-blakan Ingin Koperasi Punya Bank Lagi Seperti Bukopin - Bisnis.com - Ekonomi",
+      "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 18:48:47 GMT",
-      "link": "https://kanalsatu.com/id/post/69779/operasional-koperasi-merah-putih-belum-optimal--kppu-temukan-empat-persoalan"
+      "published": "Sun, 06 Dec 2026 08:25:00 GMT",
+      "link": "https://ekonomi.bisnis.com/read/20261206/12/2027157/menkop-blak-blakan-ingin-koperasi-punya-bank-lagi-seperti-bukopin"
     },
     {
-      "title": "Andre Rosiade Pulangkan 188 Perantau Minang dari Papua - Limapagi",
+      "title": "Andre Rosiade Kawal Pemulangan 188 Perantau Minang dari Papua - Limapagi",
       "entity": "Andre Rosiade",
       "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 17:47:00 GMT",
-      "link": "https://www.limapagi.id/andre-rosiade-evakuasi-perantau-minang-papua"
+      "published": "Sun, 06 Dec 2026 07:45:52 GMT",
+      "link": "https://www.limapagi.id/andre-rosiade-evakuasi-perantau-minang"
     },
     {
-      "title": "Harga Minyak Dunia Naik, Gde Sumarjaya Linggih Dorong Subsidi agar Tiket Transportasi Nataru Tetap Terjangkau - Golkarpedia",
-      "entity": "Gde Sumarjaya Linggih",
-      "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 17:15:08 GMT",
-      "link": "https://golkarpedia.com/harga-minyak-dunia-naik-gde-sumarjaya-linggih-dorong-subsidi-agar-tiket-transportasi-nataru-tetap-terjangkau/"
-    },
-    {
-      "title": "Andre Rosiade Siapkan Evakuasi 188 Perantau Minang dari Papua - CentralBatam",
+      "title": "Andre Rosiade Kawal Pemulangan 188 Perantau Minang dari Papua - CentralBatam",
       "entity": "Andre Rosiade",
       "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 16:52:27 GMT",
-      "link": "https://centralbatam.co.id/andre-rosiade-evakuasi-perantau-minang-papua"
+      "published": "Sun, 06 Dec 2026 07:45:30 GMT",
+      "link": "https://centralbatam.co.id/andre-rosiade-pemulangan-perantau-minang-papua"
     },
     {
-      "title": "Anggia Dorong Pemerintah Prioritaskan Pemulihan Ekonomi Korban Kerusuhan Papua - Liputan Jatim",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 16:09:12 GMT",
-      "link": "https://liputanjatim.com/berita/anggia-dorong-pemerintah-prioritaskan-pemulihan-ekonomi-korban-kerusuhan-papua"
-    },
-    {
-      "title": "Sukseskan Nataru, Gde Sumarjaya Linggih Dorong Sinergi Layanan dan Keterjangkauan Tarif - Kabarindoraya.com",
-      "entity": "Gde Sumarjaya Linggih",
-      "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 16:02:00 GMT",
-      "link": "https://kabarindoraya.com/sukseskan-nataru-gde-sumarjaya-linggih-dorong-sinergi-layanan-dan-keterjangkauan-tarif"
-    },
-    {
-      "title": "Marketplace Merah Putih: idEA Minta Persaingan Setara - feedberry.com",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 16:00:00 GMT",
-      "link": "https://feedberry.com/artikel/marketplace-merah-putih-idea-minta-persaingan-setara"
-    },
-    {
-      "title": "Andre Rosiade Evakuasi 188 Perantau Minang dari Papua - شبكة تواصل الإخبارية",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 15:38:18 GMT",
-      "link": "https://twaslnews1.twaslnews.com/8907892/"
-    },
-    {
-      "title": "Andre Rosiade Evakuasi 188 Perantau Minang dari Papua Kembali ke Sumbar - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sat, 05 Dec 2026 15:28:08 GMT",
-      "link": "https://news.detik.com/berita/d-8785011/andre-rosiade-evakuasi-188-perantau-minang-dari-papua-kembali-ke-sumbar"
-    },
-    {
-      "title": "Danantara datangkan komitmen investasi Rp 3.572 T di New Asia Forum 2026 - MSN",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 13:41:36 GMT",
-      "link": "https://www.msn.com/id-id/ekonomi/ekonomi/danantara-datangkan-komitmen-investasi-rp-3-572-t-di-new-asia-forum-2026/ar-AA2iRODi?ocid=finance-verthp-feeds"
-    },
-    {
-      "title": "Kemendag Targetkan Transaksi Harbolnas 2026 Rp40 Triliun - شبكة تواصل الإخبارية",
+      "title": "Audiensi dengan Menteri LH, PP PMKRI Dorong Perdagangan Karbon untuk Atasi Krisis Iklim - japosco",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Sat, 05 Dec 2026 13:18:39 GMT",
-      "link": "https://twaslnews1.twaslnews.com/8899304/"
+      "published": "Sun, 06 Dec 2026 07:25:14 GMT",
+      "link": "https://www.japos.co/2026/12/06/audiensi-dengan-menteri-lh-pp-pmkri-dorong-perdagangan-karbon-untuk-atasi-krisis-iklim/"
+    },
+    {
+      "title": "Herman Khaeron Kembali ke Almamater, Kenang Masa Remaja dan Suntikkan Motivasi kepada Alumni - Opsi.id",
+      "entity": "Herman Khaeron",
+      "kind": "anggota",
+      "published": "Sun, 06 Dec 2026 06:20:34 GMT",
+      "link": "https://opsi.id/herman-khaeron-kembali-ke-almamater-kenang-masa-remaja-dan-suntikkan-motivasi-kepada-alumni/"
+    },
+    {
+      "title": "Herman Khaeron Dorong Pengambilalihan Infrastruktur Kereta Cepat untuk Sehatkan KAI - DPR RI",
+      "entity": "Herman Khaeron",
+      "kind": "anggota",
+      "published": "Sun, 06 Dec 2026 05:45:46 GMT",
+      "link": "https://www.dpr.go.id/kegiatan-dpr/berita/Herman-Khaeron-Dorong-Pengambilalihan-Infrastruktur-Kereta-Cepat-untuk-Sehatkan-KAI-71471"
+    },
+    {
+      "title": "Dua Tahun Pemerintahan, Koperasi Merah Putih Jadi Penggerak Ekonomi Desa, Kepri Bangun 277 Unit - kepriprov.go.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 06 Dec 2026 04:38:04 GMT",
+      "link": "https://kepriprov.go.id/siaran-pers/726-rilis-diskominfo-xii-2026"
+    },
+    {
+      "title": "Andre Rosiade Akan Jemput Langsung ke Papua, Kawal Pemulangan Perantau Minang - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sun, 06 Dec 2026 04:34:15 GMT",
+      "link": "https://news.detik.com/berita/d-8785439/andre-rosiade-akan-jemput-langsung-ke-papua-kawal-pemulangan-perantau-minang"
+    },
+    {
+      "title": "BP Batam permudah pelaporan tahunan pemanfaatan ruang laut - ANTARA News",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Sun, 06 Dec 2026 04:28:29 GMT",
+      "link": "https://www.antaranews.com/berita/5901931/bp-batam-permudah-pelaporan-tahunan-pemanfaatan-ruang-laut?utm_source=antaranews&utm_medium=desktop&utm_campaign=popular_right"
+    },
+    {
+      "title": "Andre Rosiade: 188 Perantau Minang di Papua akan Dievakuasi Pulang - CNN Indonesia",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sun, 06 Dec 2026 03:55:00 GMT",
+      "link": "https://www.cnnindonesia.com/nasional/20261206095237-32-1435480/andre-rosiade-188-perantau-minang-di-papua-akan-dievakuasi-pulang"
+    },
+    {
+      "title": "DPR Usul Subsidi Transportasi Tekan Tarif Libur Nataru - Kompasiana.com",
+      "entity": "Gde Sumarjaya Linggih",
+      "kind": "anggota",
+      "published": "Sun, 06 Dec 2026 03:49:37 GMT",
+      "link": "https://www.kompasiana.com/ehargosatuindonesia0921/6b14db51ed6415170e13ed7b/dpr-usul-subsidi-transportasi-tekan-tarif-libur-nataru"
+    },
+    {
+      "title": "Legislator PKB, Anggia Erma Rini: Pemulihan Ekonomi Korban Kerusuhan Papua Harus Jadi Prioritas - Radarbangsa.com",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Sun, 06 Dec 2026 01:02:00 GMT",
+      "link": "https://www.radarbangsa.com/news/64186/legislator-pkb-anggia-erma-rini-pemulihan-ekonomi-korban-kerusuhan-papua-harus-jadi-prioritas"
     }
   ]
 }
