@@ -1,20 +1,20 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-06T18:30:39.283006",
+  "generated_at": "2026-12-07T00:56:31.268190",
   "party_counts_7d": {
     "Gerindra": 37,
     "PDI-P": 22,
-    "Golkar": 32,
+    "Golkar": 35,
     "NasDem": 7,
     "PKB": 20,
     "PKS": 9,
     "PAN": 2,
-    "Demokrat": 10
+    "Demokrat": 12
   },
   "party_counts_30d": {
     "Gerindra": 64,
-    "PDI-P": 79,
-    "Golkar": 79,
+    "PDI-P": 80,
+    "Golkar": 82,
     "NasDem": 19,
     "PKB": 82,
     "PKS": 31,
@@ -29,21 +29,21 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 11,
+    "BPK Sabang": 9,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
     "bumn": 55,
-    "ipo": 6,
+    "ipo": 7,
     "danantara": 53,
     "ekspor": 4,
     "umkm": 25,
     "investasi": 36,
     "perdagangan": 20,
-    "impor": 4,
-    "koperasi": 49,
-    "kartel-monopoli": 7,
+    "impor": 5,
+    "koperasi": 48,
+    "kartel-monopoli": 8,
     "merger-akuisisi": 3
   },
   "member_counts_30d": {
@@ -54,7 +54,7 @@
     "Kawendra Lukistian": 14,
     "Unru Baso": 1,
     "Mulyadi": 8,
-    "Adisatrya Suryo Sulisto": 7,
+    "Adisatrya Suryo Sulisto": 8,
     "Mufti Anam": 10,
     "Darmadi Durianto": 11,
     "Rieke Diah Pitaloka": 20,
@@ -64,11 +64,11 @@
     "Budi Sulistyono": 1,
     "Totok Hedi Santosa": 13,
     "Nurdin Halid": 16,
-    "Gde Sumarjaya Linggih": 18,
-    "Ahmad Labib": 9,
+    "Gde Sumarjaya Linggih": 19,
+    "Ahmad Labib": 10,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 9,
-    "Firnando Hadityo Ganinduto": 11,
+    "Firnando Hadityo Ganinduto": 12,
     "Rizki Faisal": 10,
     "Muhammad Sarmuji": 4,
     "Rachmat Gobel": 1,
@@ -93,13 +93,27 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Kinerja BUMN": 26,
-    "Perdagangan": 36,
-    "Koperasi/UMKM": 72,
-    "Hukum/Audit": 18,
+    "Kinerja BUMN": 27,
+    "Perdagangan": 39,
+    "Koperasi/UMKM": 71,
+    "Hukum/Audit": 19,
     "Konflik Publik": 6
   },
   "top_headlines": [
+    {
+      "title": "TNI AD Bangun Gerai Koperasi di Lokasi Terbatas - Demokratis.co.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Mon, 07 Dec 2026 00:11:31 GMT",
+      "link": "https://demokratis.co.id/tni-ad-bangun-gerai-koperasi-di-lokasi-terbatas"
+    },
+    {
+      "title": "Daftar Helpdesk CPNS 2026 Per Instansi, Bisa Tanya Kesesuaian Jurusan-Formasi! - detikcom",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.detik.com/edu/detikpedia/d-8785826/daftar-helpdesk-cpns-2026-per-instansi-bisa-tanya-kesesuaian-jurusan-formasi"
+    },
     {
       "title": "Indonesia Catat Surplus Perdagangan USD10,61 Miliar hingga September 2026 - شبكة تواصل الإخبارية",
       "entity": "Kementerian Perdagangan",
@@ -143,6 +157,20 @@
       "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785761/agrinas-jaladri-bakal-serap-ikan-kampung-nelayan-merah-putih"
     },
     {
+      "title": "Harga Minyak Naik, DPR Usulkan Subsidi Transportasi agar Tiket Nataru Tetap Terjangkau - VOI.ID",
+      "entity": "Gde Sumarjaya Linggih",
+      "kind": "anggota",
+      "published": "Sun, 06 Dec 2026 14:15:00 GMT",
+      "link": "https://voi.id/ekonomi/605198/harga-minyak-naik-dpr-usulkan-subsidi-transportasi-agar-tiket-nataru-tetap-terjangkau"
+    },
+    {
+      "title": "Mulai 7 Desember, BP Batam Buka Layanan Pelaporan Tahunan KKPRL melalui LMS - TransKepri.com",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Sun, 06 Dec 2026 13:52:50 GMT",
+      "link": "https://transkepri.com/news/detail/26798/mulai-7-desember-bp-batam-buka-layanan-pelaporan-tahunan-kkprl-melalui-lms"
+    },
+    {
       "title": "Jaga Kualitas Produk Lokal, Anggota DPR Ajak UMKM Kediri Pahami UU Persaingan Usaha - FaktualNews.co",
       "entity": "KPPU",
       "kind": "lembaga",
@@ -176,34 +204,6 @@
       "kind": "anggota",
       "published": "Sun, 06 Dec 2026 12:44:32 GMT",
       "link": "https://nasional.tvrinews.com/berita/teedn4g-ahmad-labib-minta-aturan-impor-kedelai-dipercepat-dan-bebas-kartel"
-    },
-    {
-      "title": "KPPU SIDANGKAN DUGAAN PERJANJIAN TERTUTUP DAN DISKRIMINASI DISTRIBUSI BENANG BEDAH COVIDIEN - Radargep.com",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Sun, 06 Dec 2026 12:32:00 GMT",
-      "link": "https://radargep.com/kppu-sidangkan-dugaan-perjanjian-tertutup-dan-diskriminasi-distribusi-benang-bedah-covidien.html"
-    },
-    {
-      "title": "Komisi VI DPR Dorong KAI dan KCIC Optimalkan Aset untuk Perkuat Pendapatan Non-Angkutan - Suara Investor",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Sun, 06 Dec 2026 12:17:06 GMT",
-      "link": "https://www.suarainvestor.com/komisi-vi-dpr-dorong-kai-dan-kcic-optimalkan-aset-untuk-perkuat-pendapatan-non-angkutan/"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Tegaskan Relokasi Badak Jawa Hanya di Kawasan Ujung Kulon – Kalimantan Kita - Kaki News",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sun, 06 Dec 2026 10:45:04 GMT",
-      "link": "https://kakinews.id/rieke-diah-pitaloka-tegaskan-relokasi-badak-jawa-hanya-di-kawasan-ujung-kulon/"
-    },
-    {
-      "title": "Komisi VI DPR Herman Khaeron Dorong Pengambilalihan Infrastruktur Kereta Cepat untuk Sehatkan KAI - SumselPost",
-      "entity": "Herman Khaeron",
-      "kind": "anggota",
-      "published": "Sun, 06 Dec 2026 10:10:46 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNei0ya3FDRHdoUWNzd2RrVU5aVkNpTjdpaDNHNWVnRkVCMzI4WnFvOV8tQ09jQ2FVZkhGMTZzb0xOaXFfcHduOXRucVItTkFQbTY5a0hpUUo3NmRJdXhOQTZ6b1lXVXZId3FOa1dhRklsTWlhNm5TYldsS2p0R3Q4S2g4bzZPYlZMNXBfWDZMTHZiNW82YWUzcEc2T1JPZnZDbXFQaWQwbVl2UC02ajB5QlBnTWhfMmQyYlA1WUNVSE0?oc=5"
     }
   ]
 }
