@@ -1,21 +1,21 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-07T23:34:11.127395",
+  "generated_at": "2026-12-08T09:47:16.122072",
   "party_counts_7d": {
-    "Gerindra": 39,
-    "PDI-P": 23,
-    "Golkar": 41,
-    "NasDem": 10,
-    "PKB": 19,
+    "Gerindra": 36,
+    "PDI-P": 22,
+    "Golkar": 42,
+    "NasDem": 13,
+    "PKB": 23,
     "PKS": 11,
     "PAN": 2,
-    "Demokrat": 11
+    "Demokrat": 10
   },
   "party_counts_30d": {
-    "Gerindra": 67,
-    "PDI-P": 79,
-    "Golkar": 81,
-    "NasDem": 23,
+    "Gerindra": 68,
+    "PDI-P": 80,
+    "Golkar": 80,
+    "NasDem": 28,
     "PKB": 82,
     "PKS": 31,
     "PAN": 14,
@@ -29,28 +29,29 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 9,
+    "BPK Sabang": 6,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
     "bumn": 57,
-    "ipo": 6,
-    "danantara": 53,
-    "ekspor": 7,
-    "umkm": 22,
-    "investasi": 35,
-    "perdagangan": 23,
-    "impor": 5,
+    "ipo": 5,
+    "danantara": 58,
+    "ekspor": 8,
+    "umkm": 23,
+    "investasi": 31,
+    "perdagangan": 27,
     "koperasi": 49,
+    "dividen": 1,
     "kartel-monopoli": 10,
+    "impor": 4,
     "merger-akuisisi": 4
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
     "Khilmi": 4,
     "Muhammad Husein Fadlulloh": 14,
-    "Mulan Jameela": 3,
+    "Mulan Jameela": 4,
     "Kawendra Lukistian": 16,
     "Unru Baso": 1,
     "Mulyadi": 9,
@@ -59,19 +60,19 @@
     "Darmadi Durianto": 12,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 3,
-    "Sadarestuwati": 8,
+    "Sadarestuwati": 9,
     "Ida Nurlaela": 7,
     "Budi Sulistyono": 1,
     "Totok Hedi Santosa": 10,
     "Nurdin Halid": 17,
-    "Gde Sumarjaya Linggih": 19,
-    "Ahmad Labib": 14,
+    "Gde Sumarjaya Linggih": 17,
+    "Ahmad Labib": 15,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 9,
-    "Firnando Hadityo Ganinduto": 12,
-    "Rizki Faisal": 5,
+    "Firnando Hadityo Ganinduto": 13,
+    "Rizki Faisal": 4,
     "Muhammad Sarmuji": 3,
-    "Rachmat Gobel": 1,
+    "Rachmat Gobel": 6,
     "Asep Wahyuwijaya": 9,
     "I Nengah Senantara": 4,
     "Randi Zulmariadi": 2,
@@ -93,117 +94,117 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Kinerja BUMN": 23,
-    "Perdagangan": 47,
-    "Koperasi/UMKM": 69,
-    "Hukum/Audit": 14,
-    "Konflik Publik": 7
+    "Kinerja BUMN": 24,
+    "Perdagangan": 51,
+    "Koperasi/UMKM": 70,
+    "Hukum/Audit": 13,
+    "Konflik Publik": 6
   },
   "top_headlines": [
     {
-      "title": "BP BUMN Jelaskan Alasan Perusahaan Masih Membutuhkan PMN - infotoday.id",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 23:29:00 GMT",
-      "link": "https://www.infotoday.id/alasan-bumn-membutuhkan-pmn"
-    },
-    {
-      "title": "BP BUMN Ungkap Alasan BUMN Masih Butuh PMN meski Ada Danantara - Kompas.com",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 23:26:00 GMT",
-      "link": "https://money.kompas.com/read/2026/12/08/062635826/bp-bumn-ungkap-alasan-bumn-masih-butuh-pmn-meski-ada-danantara"
-    },
-    {
-      "title": "Gubernur Kalsel Dorong Peningkatan Kompetensi Bendahara Koperasi Merah Putih - kalselpos",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 22:55:23 GMT",
-      "link": "https://kalselpos.com/2026/12/08/gubernur-kalsel-dorong-peningkatan-kompetensi-bendahara-koperasi-merah-putih/"
-    },
-    {
-      "title": "Strategi Indonesia Perkuat Daya Saing Perdagangan Global - Media Nikel Indonesia",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 21:52:42 GMT",
-      "link": "https://nikel.co.id/2026/12/08/strategi-indonesia-perkuat-daya-saing-perdagangan-global/"
-    },
-    {
-      "title": "KPPU DAN LPEI JAJAKI SINERGI, PERKUAT EKOSISTEM USAHA DAN PERSAINGAN USAHA YANG SEHAT - Radargep.com",
+      "title": "KPPU Denda Rp772,7 Miliar, Dorong Ubah Tarif Ojol dan Kebijakan Daerah - Kabar24",
       "entity": "KPPU",
       "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 19:57:00 GMT",
-      "link": "https://radargep.com/kppu-dan-lpei-jajaki-sinergi-perkuat-ekosistem-usaha-dan-persaingan-usaha-yang-sehat.html"
+      "published": "Tue, 08 Dec 2026 09:20:47 GMT",
+      "link": "https://kabar24.bisnis.com/read/20261208/15/2027875/kppu-denda-rp7727-miliar-dorong-ubah-tarif-ojol-dan-kebijakan-daerah"
     },
     {
-      "title": "Pengurus Dekopinda Kota Cilegon Periode 2026–2031 Resmi Dilantik - Berita Cilegon",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 17:17:10 GMT",
-      "link": "https://berita.cilegon.go.id/baca/Pengurus-Dekopinda-Kota-Cilegon-Periode-2026%E2%80%932031-Resmi-Dilantik/20261208/Mjk5MTUy"
-    },
-    {
-      "title": "KPPU Jatuhkan Denda Rp772,7 Miliar, 12 Perkara Diputus Sepanjang 2026 - Mawartanews.com",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 16:58:40 GMT",
-      "link": "https://mawartanews.com/kppu-jatuhkan-denda-rp7727-miliar-12-perkara-diputus-sepanjang-2026/"
-    },
-    {
-      "title": "Dari Denda Rp772,7 Miliar sampai Tarif Ojol, Ini Catatan KPPU 2026 - Hukumonline",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 15:36:29 GMT",
-      "link": "https://www.hukumonline.com/berita/a/dari-denda-rp772-7-miliar-sampai-tarif-ojol--ini-catatan-kppu-2026-lt6b16d0c03bc93/"
-    },
-    {
-      "title": "KPPU Luncurkan SETARA, Ini 12 Layanan Publik yang Bisa Diakses secara Online - indoARTnews",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 15:29:27 GMT",
-      "link": "https://indoartnews.com/nasional/14211/kppu-luncurkan-setara-ini-12-layanan-publik-yang-bisa-diakses-secara-online.html"
-    },
-    {
-      "title": "Ekspor Produk Kreatif Capai US$ 5,96 M, Kemendag Jembatani Talenta Muda dan Industri - kontan.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 14:57:44 GMT",
-      "link": "https://industri.kontan.co.id/news/ekspor-produk-kreatif-capai-us-596-m-kemendag-jembatani-talenta-muda-dan-industri"
-    },
-    {
-      "title": "Kemenkeu Kebut Aturan Pajak Khusus Danantara, Target Rampung 2 Minggu - Tutur.co.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 14:45:58 GMT",
-      "link": "https://tutur.co.id/kemenkeu-kebut-aturan-pajak-khusus-danantara-target-rampung-2-minggu/"
-    },
-    {
-      "title": "Kemenkeu Satukan Laporan Keuangan Danantara dan LKPP - Demokratis.co.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 14:29:37 GMT",
-      "link": "https://demokratis.co.id/kemenkeu-satukan-laporan-danantara-lkpp"
-    },
-    {
-      "title": "Kemenkeu Satukan Laporan Keuangan Danantara dan LKPP - Peradaban.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Mon, 07 Dec 2026 14:29:01 GMT",
-      "link": "https://peradaban.id/kemenkeu-satukan-laporan-danantara-lkpp"
-    },
-    {
-      "title": "Sadarestuwati dan Ady Artama Ajak Warga Jombang Gemar Makan Ikan, Tak Harus Mahal - DPD PDI Perjuangan Jawa Timur",
-      "entity": "Sadarestuwati",
+      "title": "Andre Rosiade Terima Perantau Minang dari Papua di Padang, Minta Pemprov Urus Pindahan - detikNews",
+      "entity": "Andre Rosiade",
       "kind": "anggota",
-      "published": "Mon, 07 Dec 2026 14:17:00 GMT",
-      "link": "https://pdiperjuangan-jatim.com/sadarestuwati-dan-ady-artama-ajak-warga-jombang-gemar-makan-ikan-tak-harus-mahal/"
+      "published": "Tue, 08 Dec 2026 08:55:07 GMT",
+      "link": "https://news.detik.com/berita/d-8788745/andre-rosiade-terima-perantau-minang-dari-papua-di-padang-minta-pemprov-urus-pindahan"
     },
     {
-      "title": "Anggia Erma Rini Soroti Rendahnya Pendapatan KAI dari Aset - Bela Rakyat",
+      "title": "BP Batam Genjot Transformasi Demi Kejar Pertumbuhan Ekonomi Dua Digit - Nahdlatul Wathan Online",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Tue, 08 Dec 2026 08:45:53 GMT",
+      "link": "https://nwonline.or.id/pertumbuhan-ekonomi-batam-target-dua-digit/"
+    },
+    {
+      "title": "Kemenkeu Satukan Laporan Danantara dan Siapkan Insentif Pajak - Demokratis.co.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Tue, 08 Dec 2026 08:40:25 GMT",
+      "link": "https://demokratis.co.id/kemenkeu-laporan-danantara-insentif-pajak"
+    },
+    {
+      "title": "Gandeng Kemendag, PENGGERAK EKONOMI Siapkan UMKM Tembus Pasar Ritel hingga E-Commerce - Sudutpandang.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 08 Dec 2026 08:34:27 GMT",
+      "link": "https://sudutpandang.id/gandeng-kemendag-penggerak-ekonomi-siapkan-umkm-tembus-pasar-ritel-hingga-e-commerce/"
+    },
+    {
+      "title": "Kemenkeu Satukan Laporan Keuangan Danantara dan LKPP - infotoday.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Tue, 08 Dec 2026 08:19:40 GMT",
+      "link": "https://www.infotoday.id/kemenkeu-satukan-laporan-keuangan-danantara-dan-lkpp"
+    },
+    {
+      "title": "Penggerak Ekonomi Temui Dirjen PDN Kemendag, Bahas Akses Pasar Ritel dan E-Commerce bagi UMKM - Nahdlatul Wathan Online",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 08 Dec 2026 08:17:19 GMT",
+      "link": "https://nwonline.or.id/penggerak-ekonomi-kemendag-akses-pasar-umkm/"
+    },
+    {
+      "title": "Kepedulian Nyata Andre Rosiade: Menjemput Dunsanak Pulang dari Wamena - Tribun Sumbar",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "link": "https://www.tribunsumbar.com/berita/45089/kepedulian-nyata-andre-rosiade-menjemput-dunsanak-pulang-dari-wamena"
+    },
+    {
+      "title": "Indonesia Masih Catatkan Surplus Perdagangan di Tengah Tekanan Harga Migas - Bisnis.com - Ekonomi",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 08 Dec 2026 07:44:49 GMT",
+      "link": "https://ekonomi.bisnis.com/read/20261208/12/2027807/indonesia-masih-catatkan-surplus-perdagangan-di-tengah-tekanan-harga-migas"
+    },
+    {
+      "title": "BP Batam lakukan transformasi ekonomi guna kejar pertumbuhan dua digit - ANTARA News",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Tue, 08 Dec 2026 07:41:53 GMT",
+      "link": "https://www.antaranews.com/berita/5906527/bp-batam-lakukan-transformasi-ekonomi-guna-kejar-pertumbuhan-dua-digit"
+    },
+    {
+      "title": "DPR Sahkan RUU KADIN dan RUU Statistik Menjadi Undang-Undang - Suara Surabaya",
       "entity": "Anggia Erma Rini",
       "kind": "anggota",
-      "published": "Mon, 07 Dec 2026 13:57:03 GMT",
-      "link": "https://belarakyat.com/anggia-erma-rini-soroti-rendahnya-pendapatan-kai-dari-aset/"
+      "published": "Tue, 08 Dec 2026 06:39:50 GMT",
+      "link": "https://www.suarasurabaya.net/politik/2026/dpr-sahkan-ruu-kadin-dan-ruu-statistik-menjadi-undang-undang/"
+    },
+    {
+      "title": "HPE Sejumlah Produk Kayu Naik, HIMKI Dorong Penguatan Hilirisasi - kontan.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 08 Dec 2026 06:14:33 GMT",
+      "link": "https://industri.kontan.co.id/news/hpe-sejumlah-produk-kayu-naik-himki-dorong-penguatan-hilirisasi"
+    },
+    {
+      "title": "DPR Lantik 3 Anggota PAW, Termasuk Pengganti Rachmat Gobel dan Sarmuji - InvestorTrust",
+      "entity": "Rachmat Gobel",
+      "kind": "anggota",
+      "published": "Tue, 08 Dec 2026 06:05:00 GMT",
+      "link": "https://investortrust.id/national/124921/dpr-lantik-3-anggota-paw-termasuk-pengganti-rachmat-gobel-dan-sarmuji"
+    },
+    {
+      "title": "Ketua Komisi VI DPR Anggia Dorong KAI dan KCIC Optimalkan Aset, Perkuat Pendapatan di Luar Tiket - Suara Investor",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Tue, 08 Dec 2026 05:52:38 GMT",
+      "link": "https://www.suarainvestor.com/ketua-komisi-vi-dpr-anggia-dorong-kai-dan-kcic-optimalkan-aset-perkuat-pendapatan-di-luar-tiket/"
+    },
+    {
+      "title": "Video: DPR Lantik 3 Anggota PAW, Ada Pengganti Rachmat Gobel dan Sarmuji - 20detik",
+      "entity": "Rachmat Gobel",
+      "kind": "anggota",
+      "published": "Tue, 08 Dec 2026 04:55:45 GMT",
+      "link": "https://20.detik.com/detikupdate/20261208-261208033/video-dpr-lantik-3-anggota-paw-ada-pengganti-rachmat-gobel-dan-sarmuji"
     }
   ]
 }
