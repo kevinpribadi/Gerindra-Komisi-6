@@ -1,24 +1,24 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-09T06:24:53.075382",
+  "generated_at": "2026-12-09T22:01:19.526266",
   "party_counts_7d": {
-    "Gerindra": 34,
-    "PDI-P": 19,
-    "Golkar": 37,
-    "NasDem": 16,
-    "PKB": 24,
-    "PKS": 12,
+    "Gerindra": 28,
+    "PDI-P": 17,
+    "Golkar": 30,
+    "NasDem": 15,
+    "PKB": 25,
+    "PKS": 11,
     "PAN": 2,
-    "Demokrat": 14
+    "Demokrat": 15
   },
   "party_counts_30d": {
-    "Gerindra": 64,
-    "PDI-P": 81,
-    "Golkar": 79,
-    "NasDem": 31,
+    "Gerindra": 63,
+    "PDI-P": 80,
+    "Golkar": 77,
+    "NasDem": 33,
     "PKB": 82,
     "PKS": 31,
-    "PAN": 14,
+    "PAN": 13,
     "Demokrat": 27
   },
   "agency_counts_30d": {
@@ -29,50 +29,50 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 5,
+    "BPK Sabang": 3,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 56,
+    "bumn": 54,
     "ipo": 5,
     "danantara": 58,
-    "ekspor": 9,
-    "umkm": 22,
-    "investasi": 28,
-    "perdagangan": 28,
-    "koperasi": 48,
+    "ekspor": 6,
+    "umkm": 23,
+    "investasi": 30,
+    "perdagangan": 27,
+    "impor": 9,
+    "koperasi": 49,
     "dividen": 2,
     "merger-akuisisi": 5,
-    "kartel-monopoli": 9,
-    "impor": 6
+    "kartel-monopoli": 9
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
     "Khilmi": 4,
-    "Muhammad Husein Fadlulloh": 12,
+    "Muhammad Husein Fadlulloh": 11,
     "Mulan Jameela": 4,
-    "Kawendra Lukistian": 14,
-    "Unru Baso": 1,
+    "Kawendra Lukistian": 13,
+    "Unru Baso": 2,
     "Mulyadi": 9,
-    "Adisatrya Suryo Sulisto": 9,
+    "Adisatrya Suryo Sulisto": 10,
     "Mufti Anam": 10,
-    "Darmadi Durianto": 13,
+    "Darmadi Durianto": 12,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 4,
     "Sadarestuwati": 9,
     "Ida Nurlaela": 7,
-    "Totok Hedi Santosa": 9,
+    "Totok Hedi Santosa": 8,
     "Nurdin Halid": 17,
     "Gde Sumarjaya Linggih": 16,
     "Ahmad Labib": 15,
     "Sarifah Suraidah": 2,
-    "Doni Akbar": 9,
+    "Doni Akbar": 10,
     "Firnando Hadityo Ganinduto": 13,
-    "Rizki Faisal": 4,
+    "Rizki Faisal": 1,
     "Muhammad Sarmuji": 3,
-    "Rachmat Gobel": 8,
-    "Asep Wahyuwijaya": 9,
+    "Rachmat Gobel": 9,
+    "Asep Wahyuwijaya": 10,
     "I Nengah Senantara": 5,
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 5,
@@ -84,126 +84,126 @@
     "Imas Aan Ubudiah": 6,
     "Amin Ak.": 20,
     "Rizal Bawazier": 1,
-    "Ghufran": 7,
-    "Ismail": 3,
+    "Ghufran": 6,
+    "Ismail": 4,
     "Eko Patrio": 1,
     "Abdul Hakim Bafagih": 2,
-    "Iskandar": 11,
+    "Iskandar": 10,
     "Sartono": 7,
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
     "Kinerja BUMN": 22,
-    "Perdagangan": 55,
-    "Koperasi/UMKM": 71,
+    "Perdagangan": 54,
+    "Koperasi/UMKM": 73,
     "Hukum/Audit": 11,
-    "Konflik Publik": 7
+    "Konflik Publik": 6
   },
   "top_headlines": [
     {
-      "title": "Kemenkop-Pertamina Launching Contoh Sumur Minyak Rakyat Basis Koperasi - CNN Indonesia",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 09 Dec 2026 06:11:35 GMT",
-      "link": "https://www.cnnindonesia.com/ekonomi/20261209130410-625-1436726/kemenkop-pertamina-launching-contoh-sumur-minyak-rakyat-basis-koperasi"
-    },
-    {
-      "title": "Menkop Luncurkan Percontohan Sumur Minyak Rakyat Berbasis Koperasi di Muba - Lingkar",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 09 Dec 2026 05:45:00 GMT",
-      "link": "https://lingkar.co/berita/menkop-luncurkan-percontohan-sumur-minyak-rakyat-berbasis-koperasi-di-muba"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Dorong Gerakan Perempuan Lawan Kekerasan Anak - CNN Indonesia",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Wed, 09 Dec 2026 05:37:55 GMT",
-      "link": "https://www.cnnindonesia.com/nasional/20261209123318-633-1436690/rieke-diah-pitaloka-dorong-gerakan-perempuan-lawan-kekerasan-anak"
-    },
-    {
-      "title": "Pertamina Kawal Operasional Produksi Sumur Masyarakat di Sumatera Selatan - Dunia Energi",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 09 Dec 2026 04:54:21 GMT",
-      "link": "https://www.dunia-energi.com/pertamina-kawal-operasional-produksi-sumur-masyarakat-di-sumatera-selatan/"
-    },
-    {
-      "title": "Kemendag-Komisi VI DPR sepakati IEU-CEPA dilakukan melalui Perpres - ANTARA News",
+      "title": "Kementerian Perindustrian dan Perdagangan sedang melakukan standardisasi data untuk 22 produk teknologi strategis guna memandu kemandirian dalam produksi. - Vietnam.vn",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Wed, 09 Dec 2026 04:41:38 GMT",
-      "link": "https://www.antaranews.com/berita/5908867/kemendag-komisi-vi-dpr-sepakati-ieu-cepa-dilakukan-melalui-perpres"
+      "published": "Wed, 09 Dec 2026 18:03:58 GMT",
+      "link": "https://www.vietnam.vn/id/bo-cong-thuong-chuan-hoa-du-lieu-22-san-pham-cong-nghe-chien-luoc-de-dinh-huong-tu-chu-san-xuat"
     },
     {
-      "title": "Kutai Kartanegara Pacu Ekonomi Kreatif Lewat Desain, Branding dan Koperasi - شبكة تواصل الإخبارية",
-      "entity": "Kementerian Koperasi",
+      "title": "Danantara Siapkan Investasi Besar untuk Industri Pertahanan - شبكة تواصل الإخبارية",
+      "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Wed, 09 Dec 2026 03:49:33 GMT",
-      "link": "https://twaslnews1.twaslnews.com/9161606/"
+      "published": "Wed, 09 Dec 2026 17:41:48 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTUE56TWMxLVpiOE5wcncyUDU0Qk5UQXVPMU5MbGZ6Nk9JS0xfY0kxRUp2M0RqZmdUVzNxY3F5MjZhSjZaUmlraER6SE1EVTVkcTh3?oc=5"
     },
     {
-      "title": "Kemendag Catat Nilai Ekspor RI Capai USD 249 Miliar hingga Oktober 2026 - kumparan.com - Kumparan.com",
+      "title": "I-EU CEPA Disahkan lewat Perpres, Tarif Ekspor ke Eropa Dihapus Bertahap - kontan.co.id",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Wed, 09 Dec 2026 03:26:00 GMT",
-      "link": "https://kumparan.com/kumparanbisnis/kemendag-catat-nilai-ekspor-ri-capai-usd-249-miliar-hingga-oktober-2026-28jIheTjhOq"
+      "published": "Wed, 09 Dec 2026 16:00:18 GMT",
+      "link": "https://industri.kontan.co.id/news/i-eu-cepa-disahkan-lewat-perpres-tarif-ekspor-ke-eropa-dihapus-bertahap"
     },
     {
-      "title": "Jelang Nataru, DPR Desak Pemerintah Kendalikan Harga Pangan dan Perkuat Perlindungan Sosial - indoposco.id",
-      "entity": "Amin Ak.",
+      "title": "Nasim Khan Dorong Bank Himbara Lindungi Korban Pinjol agar Tetap Bisa Mengakses KUR - Jakartanews.id",
+      "entity": "Nasim Khan",
       "kind": "anggota",
-      "published": "Wed, 09 Dec 2026 03:16:11 GMT",
-      "link": "https://indoposco.id/2026/12/09/jelang-nataru-dpr-desak-pemerintah-kendalikan-harga-pangan-dan-perkuat-perlindungan-sosial/"
+      "published": "Wed, 09 Dec 2026 14:55:30 GMT",
+      "link": "https://www.jakartanews.id/2026/12/09/nasim-khan-dorong-bank-himbara-lindungi-korban-pinjol-agar-tetap-bisa-mengakses-kur/"
     },
     {
-      "title": "Akuisisi Schroder Disetujui Bersyarat, Ini 7 Kewajiban yang Harus Dipenuhi MAMI - Iconomics",
+      "title": "Terima Audiensi Kemendag RI, Wabup Subang Dorong Penguatan Metrologi Legal Topang Industri dan Pembangunan Smart City - KOTASUBANG.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 13:52:51 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ21GdTRDcFFZWmJqcmRHRldNTkVBY3B4cXBsZFFremRUdGNTVjN2Tml1ZlB3NXZLRmVTMWxIQllaSFNXa3haRUpIY1hxLVU4V1Q5Z21oOWNMTllxNS1wZ081NHUxaXg0ckRudXhMc0FYRHdMV0RwS2RscnR6RDVBNFVZd0c2eGlXUmFLNUY3b2I3Wm1ZRXI0eEZTdHJ0WEd4MnM1TmJIUTdVald2Y25IUWVzQXNzcVFhVWpSemxHZDJlOVYtdWVCZ2dqWEJlRmlnQ2VkZ3haOHpPbUlDallLN05pMNIB6AFBVV95cUxNQUJGcHlZNnhJX3UyalRHaEZYMW53dEdTM1dxOTNYckoyd2c4eVdWSHlkU1dObVRsVlBlM04temhxc0FadEl1aVZ5THBUVHdiOE5ZOXlSQlRPWGlhNDBlNkVDc2VTdzNDV2dxc1V1Z0k2aURTYWdVVnJ2ZGNDVjZRdVlHQWtwMEhMOFJmc0tta3ljNWdPamh6UGJmWl9VYzM1QWRmYUFod1RpSDZQWVIwU2lmSi15WDFFR3M2T0lqV1o0c0xtZVhRUmdkbUd6dFpURVhBbVJUSmNMVXpUa19RQ05zT3lsZVBf?oc=5"
+    },
+    {
+      "title": "Prabowo Andalkan Danantara Percepat Investasi Hilirisasi - Media Nikel Indonesia",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 11:05:19 GMT",
+      "link": "https://nikel.co.id/2026/12/09/prabowo-andalkan-danantara-percepat-investasi-hilirisasi/"
+    },
+    {
+      "title": "Badan Nasional Penanggulangan Bencana - Badan Nasional Penanggulangan Bencana",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 10:45:00 GMT",
+      "link": "https://bnpb.go.id/berita/bahas-strategi-penguatan-teknologi-penanggulangan-bencana-nasional-kepala-bnpb-terima-audiensi-chief-technology-officer-cto-danantara"
+    },
+    {
+      "title": "Dikejar Waktu, Pemerintah dan DPR Pilih Sahkan IEU-CEPA Lewat Perpres Ketimbang UU - Kompas.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 10:22:27 GMT",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc21seWxFemNuWHF0QXNrZFJOSkU1VTY2SHNlb3RINmUtNF8tc0NPVzBtblBBNHZuVnhEMmpaSmpocnFmVjdqanlNOU9ITjEtQ0RGc0hDblpBdDI5dF9uNGhDRUMyOVFvWnJsN3VVU3c4NlE3VG1ILU0zZDhkQnN1TmFZMnhrLUlfZkVBalZrOU9rRHdoZlRZMVBBaXhWUQ?oc=5"
+    },
+    {
+      "title": "DPR Sahkan UU KADIN, Adisatrya Dorong UMKM Naik Kelas hingga Jadi Pengusaha Besar - Telusur.co.id",
+      "entity": "Adisatrya Suryo Sulisto",
+      "kind": "anggota",
+      "published": "Wed, 09 Dec 2026 10:19:34 GMT",
+      "link": "https://telusur.co.id/ekuin/dpr-sahkan-uu-kadin-adisatrya-dorong-umkm-naik-kelas-hingga-jadi-pengusaha-besar"
+    },
+    {
+      "title": "Anggito Minta Publik Beri Waktu Coretax dan Danantara - Demokratis.co.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 09:57:39 GMT",
+      "link": "https://demokratis.co.id/anggito-coretax-danantara-lima-tahun"
+    },
+    {
+      "title": "Komisi VI DPR Pastikan UU Kadin Jadi Payung Hukum Rangkul Koperasi-UMKM - detikNews",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Wed, 09 Dec 2026 09:27:29 GMT",
+      "link": "https://news.detik.com/berita/d-8790475/komisi-vi-dpr-pastikan-uu-kadin-jadi-payung-hukum-rangkul-koperasi-umkm"
+    },
+    {
+      "title": "Kemendag Siapkan Aturan Kedelai: Ada Persetujuan Impor - Tempo.co",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 09:17:00 GMT",
+      "link": "https://www.tempo.co/ekonomi/kemendag-siapkan-aturan-kedelai-ada-persetujuan-impor-2308986"
+    },
+    {
+      "title": "Kemendag siapkan pengaturan impor kedelai melalui PI dan surveyor - ANTARA News",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 08:55:07 GMT",
+      "link": "https://www.antaranews.com/berita/5909523/kemendag-siapkan-pengaturan-impor-kedelai-melalui-pi-dan-surveyor"
+    },
+    {
+      "title": "KPPU Luncurkan SETARA, 12 Layanan Publik Kini Terintegrasi dalam Satu Portal - edisimedan.com",
       "entity": "KPPU",
       "kind": "lembaga",
-      "published": "Wed, 09 Dec 2026 02:59:22 GMT",
-      "link": "https://www.theiconomics.com/change-management/akuisisi-schroder-disetujui-bersyarat-ini-7-kewajiban-yang-harus-dipenuhi-mami/"
+      "published": "Wed, 09 Dec 2026 07:09:37 GMT",
+      "link": "https://edisimedan.com/kppu-luncurkan-setara-12-layanan-publik-kini-terintegrasi-dalam-satu-portal/"
     },
     {
-      "title": "Kemenekraf sinergikan usaha kreatif dan koperasi di Kutai Kartanegara - ANTARA News",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 09 Dec 2026 02:38:00 GMT",
-      "link": "https://www.antaranews.com/berita/5908699/kemenekraf-sinergikan-usaha-kreatif-dan-koperasi-di-kutai-kartanegara"
-    },
-    {
-      "title": "DPR minta Pemprov Sumbar urus kepindahan perantau dari Papua - ANTARA News",
-      "entity": "Andre Rosiade",
+      "title": "Asep Wahyuwijaya Dukung I-EU CEPA, Dorong Ekspor dan Kebangkitan Industri Padat Karya - Siaran Indonesia",
+      "entity": "Asep Wahyuwijaya",
       "kind": "anggota",
-      "published": "Wed, 09 Dec 2026 02:07:02 GMT",
-      "link": "https://www.antaranews.com/berita/5908623/dpr-minta-pemprov-sumbar-urus-kepindahan-perantau-dari-papua"
-    },
-    {
-      "title": "Pertamina EP Ramba Terima Produksi Sumur Minyak Berbasis Koperasi - InvestorTrust",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 09 Dec 2026 01:57:00 GMT",
-      "link": "https://investortrust.id/business/125035/pertamina-ep-ramba-terima-produksi-sumur-minyak-berbasis-koperasi"
-    },
-    {
-      "title": "Infografis: Minyak Rakyat Koperasi Musi Banyuasin - detikcom",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 09 Dec 2026 01:30:14 GMT",
-      "link": "https://www.detik.com/sumbagsel/bisnis/d-8789446/infografis-minyak-rakyat-koperasi-musi-banyuasin"
-    },
-    {
-      "title": "Kementerian Perindustrian dan Perdagangan mempromosikan perdagangan elektronik lintas batas. - Vietnam.vn",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 19:01:29 GMT",
-      "link": "https://www.vietnam.vn/id/bo-cong-thuong-thuc-day-thuong-mai-dien-tu-xuyen-bien-gioi"
-    },
-    {
-      "title": "Ekspor Dibidik Tumbuh 7% - Bisnis Indonesia e-Paper",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 19:00:00 GMT",
-      "link": "https://epaper.bisnis.com/articles/read/20261209/244/2028007/ekspor-dibidik-tumbuh-7"
+      "published": "Wed, 09 Dec 2026 07:09:00 GMT",
+      "link": "https://www.siaranindonesia.com/baca/20261209/asep-wahyuwijaya-dukung-i-eu-cepa-dorong-ekspor-dan-kebangkitan-industri-padat-karya.html"
     }
   ]
 }
