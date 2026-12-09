@@ -1,21 +1,21 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-08T21:43:47.191925",
+  "generated_at": "2026-12-09T06:24:53.075382",
   "party_counts_7d": {
-    "Gerindra": 36,
-    "PDI-P": 20,
-    "Golkar": 41,
-    "NasDem": 15,
+    "Gerindra": 34,
+    "PDI-P": 19,
+    "Golkar": 37,
+    "NasDem": 16,
     "PKB": 24,
-    "PKS": 11,
+    "PKS": 12,
     "PAN": 2,
     "Demokrat": 14
   },
   "party_counts_30d": {
-    "Gerindra": 68,
+    "Gerindra": 64,
     "PDI-P": 81,
-    "Golkar": 80,
-    "NasDem": 30,
+    "Golkar": 79,
+    "NasDem": 31,
     "PKB": 82,
     "PKS": 31,
     "PAN": 14,
@@ -37,42 +37,41 @@
     "bumn": 56,
     "ipo": 5,
     "danantara": 58,
-    "ekspor": 8,
-    "umkm": 25,
+    "ekspor": 9,
+    "umkm": 22,
     "investasi": 28,
-    "perdagangan": 29,
-    "koperasi": 47,
+    "perdagangan": 28,
+    "koperasi": 48,
     "dividen": 2,
-    "kartel-monopoli": 10,
-    "impor": 6,
-    "merger-akuisisi": 4
+    "merger-akuisisi": 5,
+    "kartel-monopoli": 9,
+    "impor": 6
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
     "Khilmi": 4,
-    "Muhammad Husein Fadlulloh": 15,
+    "Muhammad Husein Fadlulloh": 12,
     "Mulan Jameela": 4,
-    "Kawendra Lukistian": 15,
+    "Kawendra Lukistian": 14,
     "Unru Baso": 1,
     "Mulyadi": 9,
     "Adisatrya Suryo Sulisto": 9,
     "Mufti Anam": 10,
-    "Darmadi Durianto": 12,
+    "Darmadi Durianto": 13,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 4,
     "Sadarestuwati": 9,
     "Ida Nurlaela": 7,
-    "Budi Sulistyono": 1,
     "Totok Hedi Santosa": 9,
     "Nurdin Halid": 17,
-    "Gde Sumarjaya Linggih": 17,
+    "Gde Sumarjaya Linggih": 16,
     "Ahmad Labib": 15,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 9,
     "Firnando Hadityo Ganinduto": 13,
     "Rizki Faisal": 4,
     "Muhammad Sarmuji": 3,
-    "Rachmat Gobel": 7,
+    "Rachmat Gobel": 8,
     "Asep Wahyuwijaya": 9,
     "I Nengah Senantara": 5,
     "Randi Zulmariadi": 2,
@@ -94,13 +93,104 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Kinerja BUMN": 23,
-    "Perdagangan": 53,
+    "Kinerja BUMN": 22,
+    "Perdagangan": 55,
     "Koperasi/UMKM": 71,
-    "Hukum/Audit": 13,
-    "Konflik Publik": 6
+    "Hukum/Audit": 11,
+    "Konflik Publik": 7
   },
   "top_headlines": [
+    {
+      "title": "Kemenkop-Pertamina Launching Contoh Sumur Minyak Rakyat Basis Koperasi - CNN Indonesia",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 06:11:35 GMT",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261209130410-625-1436726/kemenkop-pertamina-launching-contoh-sumur-minyak-rakyat-basis-koperasi"
+    },
+    {
+      "title": "Menkop Luncurkan Percontohan Sumur Minyak Rakyat Berbasis Koperasi di Muba - Lingkar",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 05:45:00 GMT",
+      "link": "https://lingkar.co/berita/menkop-luncurkan-percontohan-sumur-minyak-rakyat-berbasis-koperasi-di-muba"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Dorong Gerakan Perempuan Lawan Kekerasan Anak - CNN Indonesia",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Wed, 09 Dec 2026 05:37:55 GMT",
+      "link": "https://www.cnnindonesia.com/nasional/20261209123318-633-1436690/rieke-diah-pitaloka-dorong-gerakan-perempuan-lawan-kekerasan-anak"
+    },
+    {
+      "title": "Pertamina Kawal Operasional Produksi Sumur Masyarakat di Sumatera Selatan - Dunia Energi",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 04:54:21 GMT",
+      "link": "https://www.dunia-energi.com/pertamina-kawal-operasional-produksi-sumur-masyarakat-di-sumatera-selatan/"
+    },
+    {
+      "title": "Kemendag-Komisi VI DPR sepakati IEU-CEPA dilakukan melalui Perpres - ANTARA News",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 04:41:38 GMT",
+      "link": "https://www.antaranews.com/berita/5908867/kemendag-komisi-vi-dpr-sepakati-ieu-cepa-dilakukan-melalui-perpres"
+    },
+    {
+      "title": "Kutai Kartanegara Pacu Ekonomi Kreatif Lewat Desain, Branding dan Koperasi - شبكة تواصل الإخبارية",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 03:49:33 GMT",
+      "link": "https://twaslnews1.twaslnews.com/9161606/"
+    },
+    {
+      "title": "Kemendag Catat Nilai Ekspor RI Capai USD 249 Miliar hingga Oktober 2026 - kumparan.com - Kumparan.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 03:26:00 GMT",
+      "link": "https://kumparan.com/kumparanbisnis/kemendag-catat-nilai-ekspor-ri-capai-usd-249-miliar-hingga-oktober-2026-28jIheTjhOq"
+    },
+    {
+      "title": "Jelang Nataru, DPR Desak Pemerintah Kendalikan Harga Pangan dan Perkuat Perlindungan Sosial - indoposco.id",
+      "entity": "Amin Ak.",
+      "kind": "anggota",
+      "published": "Wed, 09 Dec 2026 03:16:11 GMT",
+      "link": "https://indoposco.id/2026/12/09/jelang-nataru-dpr-desak-pemerintah-kendalikan-harga-pangan-dan-perkuat-perlindungan-sosial/"
+    },
+    {
+      "title": "Akuisisi Schroder Disetujui Bersyarat, Ini 7 Kewajiban yang Harus Dipenuhi MAMI - Iconomics",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 02:59:22 GMT",
+      "link": "https://www.theiconomics.com/change-management/akuisisi-schroder-disetujui-bersyarat-ini-7-kewajiban-yang-harus-dipenuhi-mami/"
+    },
+    {
+      "title": "Kemenekraf sinergikan usaha kreatif dan koperasi di Kutai Kartanegara - ANTARA News",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 02:38:00 GMT",
+      "link": "https://www.antaranews.com/berita/5908699/kemenekraf-sinergikan-usaha-kreatif-dan-koperasi-di-kutai-kartanegara"
+    },
+    {
+      "title": "DPR minta Pemprov Sumbar urus kepindahan perantau dari Papua - ANTARA News",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Wed, 09 Dec 2026 02:07:02 GMT",
+      "link": "https://www.antaranews.com/berita/5908623/dpr-minta-pemprov-sumbar-urus-kepindahan-perantau-dari-papua"
+    },
+    {
+      "title": "Pertamina EP Ramba Terima Produksi Sumur Minyak Berbasis Koperasi - InvestorTrust",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 01:57:00 GMT",
+      "link": "https://investortrust.id/business/125035/pertamina-ep-ramba-terima-produksi-sumur-minyak-berbasis-koperasi"
+    },
+    {
+      "title": "Infografis: Minyak Rakyat Koperasi Musi Banyuasin - detikcom",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 09 Dec 2026 01:30:14 GMT",
+      "link": "https://www.detik.com/sumbagsel/bisnis/d-8789446/infografis-minyak-rakyat-koperasi-musi-banyuasin"
+    },
     {
       "title": "Kementerian Perindustrian dan Perdagangan mempromosikan perdagangan elektronik lintas batas. - Vietnam.vn",
       "entity": "Kementerian Perdagangan",
@@ -109,102 +199,11 @@
       "link": "https://www.vietnam.vn/id/bo-cong-thuong-thuc-day-thuong-mai-dien-tu-xuyen-bien-gioi"
     },
     {
-      "title": "Wali Kota Helldy Diusulkan Menerima Penghargaan “Tokoh Penggerak Koperasi Utama - Berita Cilegon",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 18:34:34 GMT",
-      "link": "https://berita.cilegon.go.id/baca/Wali-Kota-Helldy-Diusulkan-Menerima-Penghargaan-%E2%80%9CTokoh-Penggerak-Koperasi-Utama/20261209/MTEyNg%3D%3D"
-    },
-    {
-      "title": "KPPU Hadirkan SETARA, Pelaku Usaha dan UMKM Bisa Akses 12 Layanan Online - kanalsatu.com",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 17:52:42 GMT",
-      "link": "https://kanalsatu.com/id/post/69812/kppu-hadirkan-setara--pelaku-usaha-dan-umkm-bisa-akses-12-layanan-online"
-    },
-    {
-      "title": "Ferry Juliantono Buka Babak Baru Sumur Minyak Rakyat, Koperasi Jadi Pemain Utama - RuangEnergi.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 17:26:04 GMT",
-      "link": "https://www.ruangenergi.com/ferry-juliantono-buka-babak-baru-sumur-minyak-rakyat-koperasi-jadi-pemain-utama/"
-    },
-    {
-      "title": "Kemendag Fasilitasi Produk Kreatif, Dibidik Tembus Pasar Global - Vibizmedia.com",
+      "title": "Ekspor Dibidik Tumbuh 7% - Bisnis Indonesia e-Paper",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 16:40:29 GMT",
-      "link": "https://www.vibizmedia.com/index.php/2026/12/08/kemendag-fasilitasi-produk-kreatif-dibidik-tembus-pasar-global/"
-    },
-    {
-      "title": "Andre Rosiade Temui 75 Perantau Minang dari Papua di Soetta, Bagikan Nasi-Snack - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Tue, 08 Dec 2026 16:05:29 GMT",
-      "link": "https://news.detik.com/berita/d-8789195/andre-rosiade-temui-75-perantau-minang-dari-papua-di-soetta-bagikan-nasi-snack"
-    },
-    {
-      "title": "DPR Apresiasi Produksi Migas PHE Tembus 945 Ribu BOEPD hingga September 2026 - InvestorTrust",
-      "entity": "Sartono",
-      "kind": "anggota",
-      "published": "Tue, 08 Dec 2026 15:28:00 GMT",
-      "link": "https://investortrust.id/business/125003/dpr-apresiasi-produksi-migas-phe-tembus-945-ribu-boepd-hingga-september-2026"
-    },
-    {
-      "title": "Kemenkop Resmikan Model Koperasi Pengelola Sumur Minyak Rakyat - شبكة تواصل الإخبارية",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 14:43:53 GMT",
-      "link": "https://twaslnews1.twaslnews.com/9121906/"
-    },
-    {
-      "title": "Menkop Resmikan Pengelolaan Sumur Minyak Rakyat Berbasis Koperasi di Sumsel - detikNews",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 14:37:18 GMT",
-      "link": "https://news.detik.com/berita/d-8789304/menkop-resmikan-pengelolaan-sumur-minyak-rakyat-berbasis-koperasi-di-sumsel"
-    },
-    {
-      "title": "KPPU Kumpulkan Denda Rp772,7 Miliar dari 12 Putusan Perkara - Harian Jogja",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 14:37:02 GMT",
-      "link": "https://ekbis.harianjogja.com/r-1281845/kppu-kumpulkan-denda-rp7727-miliar-dari-12-putusan-perkara"
-    },
-    {
-      "title": "KPPU Jatuhkan Denda Rp772,7 Miliar Sepanjang 2026, Ini Sejumlah Kasusnya - japosco",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 13:08:43 GMT",
-      "link": "https://www.japos.co/2026/12/08/kppu-jatuhkan-denda-rp7727-miliar-sepanjang-2026-ini-sejumlah-kasusnya/"
-    },
-    {
-      "title": "Pemerintah kembangkan model koperasi untuk kelola sumur minyak rakyat - ANTARA News",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 12:47:50 GMT",
-      "link": "https://www.antaranews.com/berita/5907667/pemerintah-kembangkan-model-koperasi-untuk-kelola-sumur-minyak-rakyat"
-    },
-    {
-      "title": "PENGGERAK EKONOMI Bertemu Dirjen Perdagangan Dalam Negeri Kemendag RI, Siap Perkuat UMKM Dan Buka Akses Pasar Ritel Hingga E-Commerce - Bedanews",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 12:46:49 GMT",
-      "link": "https://bedanews.com/penggerak-ekonomi-bertemu-dirjen-perdagangan-dalam-negeri-kemendag-ri-siap-perkuat-umkm-dan-buka-akses-pasar-ritel-hingga-e-commerce/"
-    },
-    {
-      "title": "Inggris Beri Sinyal Positif, Indonesia Siap Perluas Kerja Sama Perdagangan - Liputan6.com",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 08 Dec 2026 12:36:53 GMT",
-      "link": "https://www.liputan6.com/bisnis/read/8350816/inggris-beri-sinyal-positif-indonesia-siap-perluas-kerja-sama-perdagangan"
-    },
-    {
-      "title": "Andre Rosiade Sambut Perantau Minang dari Papua di Padang, Minta Pemprov Urus Pindahan - JPNN.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Tue, 08 Dec 2026 12:15:13 GMT",
-      "link": "https://www.jpnn.com/news/andre-rosiade-sambut-perantau-minang-dari-papua-di-padang-minta-pemprov-urus-pindahan"
+      "published": "Tue, 08 Dec 2026 19:00:00 GMT",
+      "link": "https://epaper.bisnis.com/articles/read/20261209/244/2028007/ekspor-dibidik-tumbuh-7"
     }
   ]
 }
