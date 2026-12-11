@@ -1,23 +1,23 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-11T05:15:43.927404",
+  "generated_at": "2026-12-11T22:51:21.244201",
   "party_counts_7d": {
-    "Gerindra": 23,
-    "PDI-P": 17,
-    "Golkar": 31,
+    "Gerindra": 22,
+    "PDI-P": 19,
+    "Golkar": 24,
     "NasDem": 14,
-    "PKB": 29,
-    "PKS": 12,
-    "PAN": 2,
-    "Demokrat": 15
+    "PKB": 30,
+    "PKS": 7,
+    "PAN": 1,
+    "Demokrat": 14
   },
   "party_counts_30d": {
-    "Gerindra": 61,
+    "Gerindra": 63,
     "PDI-P": 80,
-    "Golkar": 78,
-    "NasDem": 33,
-    "PKB": 83,
-    "PKS": 32,
+    "Golkar": 76,
+    "NasDem": 30,
+    "PKB": 82,
+    "PKS": 31,
     "PAN": 12,
     "Demokrat": 26
   },
@@ -29,41 +29,40 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 5,
+    "BPK Sabang": 8,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 55,
+    "bumn": 54,
+    "umkm": 26,
     "ipo": 5,
     "danantara": 56,
     "ekspor": 9,
-    "umkm": 20,
-    "investasi": 33,
-    "perdagangan": 24,
-    "impor": 10,
-    "koperasi": 51,
-    "dividen": 2,
+    "investasi": 34,
+    "perdagangan": 26,
+    "koperasi": 52,
     "merger-akuisisi": 6,
-    "kartel-monopoli": 10
+    "kartel-monopoli": 11,
+    "impor": 7
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
     "Khilmi": 4,
-    "Muhammad Husein Fadlulloh": 9,
+    "Muhammad Husein Fadlulloh": 10,
     "Mulan Jameela": 5,
     "Kawendra Lukistian": 13,
     "Unru Baso": 2,
-    "Mulyadi": 8,
+    "Mulyadi": 9,
     "Adisatrya Suryo Sulisto": 10,
     "Mufti Anam": 10,
-    "Darmadi Durianto": 12,
+    "Darmadi Durianto": 13,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 4,
-    "Sadarestuwati": 9,
+    "Sadarestuwati": 8,
     "Ida Nurlaela": 7,
     "Totok Hedi Santosa": 8,
-    "Nurdin Halid": 18,
+    "Nurdin Halid": 16,
     "Gde Sumarjaya Linggih": 16,
     "Ahmad Labib": 15,
     "Sarifah Suraidah": 2,
@@ -72,19 +71,19 @@
     "Rizki Faisal": 1,
     "Muhammad Sarmuji": 2,
     "Rachmat Gobel": 9,
-    "Asep Wahyuwijaya": 10,
+    "Asep Wahyuwijaya": 7,
     "I Nengah Senantara": 5,
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 5,
     "Subardi": 2,
     "Anggia Erma Rini": 20,
-    "Rivqy Abdul Halim": 16,
+    "Rivqy Abdul Halim": 15,
     "Nasim Khan": 20,
     "Ida Fauziyah": 20,
     "Imas Aan Ubudiah": 7,
     "Amin Ak.": 20,
     "Rizal Bawazier": 2,
-    "Ghufran": 6,
+    "Ghufran": 5,
     "Ismail": 4,
     "Eko Patrio": 1,
     "Abdul Hakim Bafagih": 2,
@@ -93,117 +92,117 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Kinerja BUMN": 17,
-    "Perdagangan": 62,
-    "Koperasi/UMKM": 71,
-    "Hukum/Audit": 12,
-    "Konflik Publik": 6
+    "Koperasi/UMKM": 78,
+    "Kinerja BUMN": 16,
+    "Perdagangan": 58,
+    "Hukum/Audit": 11,
+    "Konflik Publik": 4
   },
   "top_headlines": [
     {
-      "title": "Kemendag Latih Santri Jember Menembus Pasar Ekspor Lewat Santripreneur Go Global - Radar Bangsa",
+      "title": "Kasus Tindak Pidana Perdagangan Orang, Saat Zakat Jadi Solusi Darurat - Mozaik Islam",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Fri, 11 Dec 2026 16:30:00 GMT",
+      "link": "https://mozaik.inilah.com/news/kasus-tindak-pidana-perdagangan-orang-saat-zakat-jadi-solusi-darurat"
+    },
+    {
+      "title": "Kementerian UMKM harap Padisera perkuat ekosistem perdagangan nasional - ANTARA News Jambi",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 04:44:17 GMT",
-      "link": "https://radarbangsa.co.id/kemendag-latih-santri-jember-menembus-pasar-ekspor-lewat-santripreneur-go-global/"
+      "published": "Fri, 11 Dec 2026 16:15:25 GMT",
+      "link": "https://jambi.antaranews.com/video/5916155/kementerian-umkm-harap-padisera-perkuat-ekosistem-perdagangan-nasional"
     },
     {
-      "title": "RUU Perkoperasian Buka Peluang Koperasi Masuk Semua Sektor Usaha. Ilustrasi/Magnific - Marketing.co.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 04:22:10 GMT",
-      "link": "https://marketing.co.id/ruu-perkoperasian-koperasi-semua-sektor-usaha/"
-    },
-    {
-      "title": "Andre Rosiade Temui Menteri ATR/BPN, Bahas Pembebasan Lahan Tol Sicincin-Bukittinggi - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Fri, 11 Dec 2026 04:14:58 GMT",
-      "link": "https://news.detik.com/berita/d-8792806/andre-rosiade-temui-menteri-atr-bpn-bahas-pembebasan-lahan-tol-sicincin-bukittinggi"
-    },
-    {
-      "title": "Nasim Khan: UU Perkoperasian Harus Perkuat Ekonomi Kerakyatan - FPKB DPR RI",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Fri, 11 Dec 2026 03:54:06 GMT",
-      "link": "https://www.fraksipkb.com/2026/12/11/nasim-khan-uu-perkoperasian-harus-perkuat-ekonomi-kerakyatan/"
-    },
-    {
-      "title": "KPPU Rampungkan Pemeriksaan Dugaan Keterlambatan Notifikasi Akuisisi Mandala Multifinance oleh MUFG - Iconomics",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 03:33:46 GMT",
-      "link": "https://www.theiconomics.com/accelerated-growth/kppu-rampungkan-pemeriksaan-dugaan-keterlambatan-notifikasi-akuisisi-mandala-multifinance-oleh-mufg/"
-    },
-    {
-      "title": "Komite Partai Kementerian Perindustrian dan Perdagangan: Terobosan dalam transformasi digital terkait dengan inovasi dalam metode kepemimpinan, mewujudkan Resolusi 57. - Vietnam.vn",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 03:29:59 GMT",
-      "link": "https://www.vietnam.vn/id/dang-bo-bo-cong-thuong-dot-pha-chuyen-doi-so-gan-voi-doi-moi-phuong-thuc-lanh-dao-hien-thuc-hoa-nghi-quyet-57"
-    },
-    {
-      "title": "DSI Minta Bebas UU Monopoli, Anggota KPPU Ingatkan Risiko ke Harga TBS - Sawit Indonesia",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 02:39:59 GMT",
-      "link": "https://sawitindonesia.com/dsi-minta-bebas-uu-monopoli-anggota-kppu-ingatkan-risiko-ke-harga-tbs"
-    },
-    {
-      "title": "Kementan dan Kemenkop Perkuat Koperasi, Pastikan Surplus Ayam dan Telur Beri Manfaat bagi Peternak - pertanian.go.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 02:24:00 GMT",
-      "link": "https://bpmsph.ditjenpkh.pertanian.go.id/berita/kementan-dan-kemenkop-perkuat-koperasi-pastikan-surplus-ayam-dan-telur-beri-manfaat-bagi-peternak"
-    },
-    {
-      "title": "Pebisnis Berperan Vital Perluas Ekspor RI ke Eropa - TopBusiness.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 02:13:00 GMT",
-      "link": "https://www.topbusiness.id/142075/pebisnis-berperan-vital-perluas-ekspor-ri-ke-eropa.html"
-    },
-    {
-      "title": "Ubah Koperasi Sawit Jadi Entitas Usaha Profesional, PTPN IV PalmCo dan Kemenkop Pacu Produktivitas Kebun Rakyat demi Tambahan 12 Juta Ton CPO Nasional - Sawit Indonesia",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 02:09:43 GMT",
-      "link": "https://sawitindonesia.com/ubah-koperasi-sawit-jadi-entitas-usaha-profesional-ptpn-iv-palmco-dan-kemenkop-pacu-produktivitas-kebun-rakyat-demi-tambahan-12-juta-ton-cpo-nasional"
-    },
-    {
-      "title": "Anggia Erma Rini Dorong 72 Produk Indikasi Geografis Indonesia Perluas Pasar hingga Uni Eropa - FPKB DPR RI",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Fri, 11 Dec 2026 01:53:34 GMT",
-      "link": "https://www.fraksipkb.com/2026/12/11/anggia-erma-rini-dorong-72-produk-indikasi-geografis-indonesia-perluas-pasar-hingga-uni-eropa/"
-    },
-    {
-      "title": "Kemenkop Sebut Pembaruan Regulasi Jadi Langkah Penting Perkuat Peran Koperasi - republika.co.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 00:50:35 GMT",
-      "link": "https://ekonomi.republika.co.id/berita/tpuvob456/kemenkop-sebut-pembaruan-regulasi-jadi-langkah-penting-perkuat-peran-koperasi"
-    },
-    {
-      "title": "Gebrakan Kemenkop Tahun Ini : Siap Digitalisasikan Koperasi Nasional Hingga 2045 - Pasardana",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 00:36:00 GMT",
-      "link": "https://pasardana.id/news/2026/12/11/gebrakan-kemenkop-tahun-ini-siap-digitalisasikan-koperasi-nasional-hingga-2045"
-    },
-    {
-      "title": "Biaya Pakan Capai 75 Persen, Kemenkop Dorong Koperasi Bangun Pabrik Pakan Ayam - Jawa Pos",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 00:30:16 GMT",
-      "link": "https://batampos.jawapos.com/nasional/2612110004/biaya-pakan-capai-75-persen-kemenkop-dorong-koperasi-bangun-pabrik-pakan-ayam"
-    },
-    {
-      "title": "Pemerintah Andalkan Fiskal dan Danantara Kejar Target 2045 - Limapagi",
+      "title": "Presiden Prabowo Paparkan Capaian Ekonomi Nasional, Soroti Kinerja Danantara dan Penguatan BUMN - Presiden RI",
       "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Fri, 11 Dec 2026 00:22:51 GMT",
-      "link": "https://www.limapagi.id/pemerintah-fiskal-danantara-target-2045"
+      "published": "Fri, 11 Dec 2026 16:01:02 GMT",
+      "link": "https://presidenri.go.id/siaran-pers/presiden-prabowo-paparkan-capaian-ekonomi-nasional-soroti-kinerja-danantara-dan-penguatan-bumn/amp"
+    },
+    {
+      "title": "Kemendag Perkuat Kepatuhan Usaha Depot Air Minum - investor.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 11 Dec 2026 15:14:30 GMT",
+      "link": "https://investor.id/business/465491/kemendag-perkuat-kepatuhan-usaha-depot-air-minum"
+    },
+    {
+      "title": "Safari Ramadhan BUMN di Aceh, BSI Adakan Pasar Murah 1000 Paket Sembako - Jaringan Berita Aceh",
+      "entity": "Kementerian BUMN",
+      "kind": "lembaga",
+      "published": "Fri, 11 Dec 2026 15:03:26 GMT",
+      "link": "https://jaringanberitaaceh.com/sosial/safari-ramadhan-bumn-di-aceh-bsi-adakan-pasar-murah-1000-paket-sembako/"
+    },
+    {
+      "title": "Perkuat Ekonomi Desa, Menkop dan TNI AD Bersinergi Percepat Operasional Koperasi Merah Putih - TEROPONGSENAYAN.com",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 11 Dec 2026 14:54:26 GMT",
+      "link": "https://www.teropongsenayan.com/138786-perkuat-ekonomi-desa-menkop-dan-tni-ad-bersinergi-percepat-operasional-koperasi-merah-putih"
+    },
+    {
+      "title": "Perluas Akses Pasar Produk Nasional, CEP Dukung Penguatan Kerjasama Ekonomi Indonesia-Uni Eropa - Transparansi Indonesia",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 11 Dec 2026 14:48:07 GMT",
+      "link": "https://www.transparansiindonesia.co.id/2026/12/11/perluas-akses-pasar-produk-nasional-cep-dukung-penguatan-kerjasama-ekonomi-indonesia-uni-eropa/"
+    },
+    {
+      "title": "Kementerian UMKM pacu akses kemitraan usaha dengan BUMN hingga swasta - ANTARA News",
+      "entity": "Kementerian BUMN",
+      "kind": "lembaga",
+      "published": "Fri, 11 Dec 2026 14:14:07 GMT",
+      "link": "https://www.antaranews.com/berita/5916027/kementerian-umkm-pacu-akses-kemitraan-usaha-dengan-bumn-hingga-swasta"
+    },
+    {
+      "title": "Komisi VI DPR Harap Wapres Amran Bisa Perkuat Koordinasi Lintas Kementerian - detikNews",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Fri, 11 Dec 2026 14:09:17 GMT",
+      "link": "https://news.detik.com/berita/d-8794387/komisi-vi-dpr-harap-wapres-amran-bisa-perkuat-koordinasi-lintas-kementerian"
+    },
+    {
+      "title": "Kementan dan Kemenkop Luncurkan Koperasi Pakan Merah Putih - www.agrofarm.co.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 11 Dec 2026 14:06:34 GMT",
+      "link": "http://www.agrofarm.co.id/2026/12/kementan-dan-kemenkop-luncurkan-koperasi-pakan-merah-putih/"
+    },
+    {
+      "title": "Produk Lokal Raih Penghargaan, Mendag Dorong Ekspor - TVRI News",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 11 Dec 2026 13:09:00 GMT",
+      "link": "https://nasional.tvrinews.com/berita/t8co9o9-produk-lokal-raih-penghargaan-mendag-dorong-ekspor"
+    },
+    {
+      "title": "Presiden Prabowo Puji Danantara: Prestasinya Bukan Prestasi Kecil - Bloomberg Technoz",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Fri, 11 Dec 2026 13:00:00 GMT",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130467/presiden-prabowo-puji-danantara-prestasinya-bukan-prestasi-kecil"
+    },
+    {
+      "title": "Shopee Gandeng Kemendag Kembangkan 100 UMKM Desa - Demokratis.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 11 Dec 2026 12:54:04 GMT",
+      "link": "https://demokratis.co.id/shopee-kemendag-umkm-desa"
+    },
+    {
+      "title": "Shopee dan Kemendag Targetkan 100 UMKM Desa Go Digital hingga 2027 - detikFinance",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 11 Dec 2026 12:47:59 GMT",
+      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8794269/shopee-dan-kemendag-targetkan-100-umkm-desa-go-digital-hingga-2027"
+    },
+    {
+      "title": "Puji Danantara, Prabowo: Rosan, Dony-Sigit Layak Diberi Bintang Khusus - CNBC Indonesia",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Fri, 11 Dec 2026 12:47:35 GMT",
+      "link": "https://www.cnbcindonesia.com/news/20261211194008-4-793500/puji-danantara-prabowo-rosan-dony-sigit-layak-diberi-bintang-khusus"
     }
   ]
 }
