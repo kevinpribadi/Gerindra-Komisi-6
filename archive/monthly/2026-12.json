@@ -1,24 +1,24 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-12T12:06:46.483444",
+  "generated_at": "2026-12-13T05:01:17.074660",
   "party_counts_7d": {
     "Gerindra": 22,
     "PDI-P": 18,
-    "Golkar": 20,
+    "Golkar": 16,
     "NasDem": 14,
-    "PKB": 27,
-    "PKS": 6,
+    "PKB": 22,
+    "PKS": 5,
     "PAN": 1,
-    "Demokrat": 14
+    "Demokrat": 13
   },
   "party_counts_30d": {
-    "Gerindra": 60,
+    "Gerindra": 59,
     "PDI-P": 80,
-    "Golkar": 73,
-    "NasDem": 29,
-    "PKB": 81,
+    "Golkar": 71,
+    "NasDem": 28,
+    "PKB": 82,
     "PKS": 31,
-    "PAN": 12,
+    "PAN": 11,
     "Demokrat": 26
   },
   "agency_counts_30d": {
@@ -29,26 +29,25 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 9,
+    "BPK Sabang": 10,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 57,
-    "umkm": 26,
-    "ipo": 5,
-    "danantara": 55,
-    "ekspor": 9,
-    "investasi": 36,
-    "perdagangan": 25,
+    "bumn": 60,
+    "umkm": 28,
+    "ipo": 4,
+    "danantara": 54,
+    "ekspor": 10,
+    "investasi": 35,
+    "impor": 8,
+    "perdagangan": 23,
     "koperasi": 52,
     "merger-akuisisi": 6,
-    "kartel-monopoli": 10,
-    "impor": 7
+    "kartel-monopoli": 11
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
-    "Khilmi": 1,
     "Muhammad Husein Fadlulloh": 10,
     "Mulan Jameela": 5,
     "Kawendra Lukistian": 13,
@@ -66,18 +65,18 @@
     "Gde Sumarjaya Linggih": 15,
     "Ahmad Labib": 15,
     "Sarifah Suraidah": 2,
-    "Doni Akbar": 10,
-    "Firnando Hadityo Ganinduto": 13,
+    "Doni Akbar": 9,
+    "Firnando Hadityo Ganinduto": 12,
     "Rizki Faisal": 1,
     "Muhammad Sarmuji": 2,
     "Rachmat Gobel": 9,
     "Asep Wahyuwijaya": 7,
-    "I Nengah Senantara": 4,
+    "I Nengah Senantara": 3,
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 5,
     "Subardi": 2,
     "Anggia Erma Rini": 20,
-    "Rivqy Abdul Halim": 15,
+    "Rivqy Abdul Halim": 16,
     "Nasim Khan": 20,
     "Ida Fauziyah": 20,
     "Imas Aan Ubudiah": 6,
@@ -87,18 +86,74 @@
     "Ismail": 4,
     "Eko Patrio": 1,
     "Abdul Hakim Bafagih": 2,
-    "Iskandar": 9,
+    "Iskandar": 8,
     "Sartono": 6,
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 78,
-    "Kinerja BUMN": 15,
-    "Perdagangan": 59,
+    "Koperasi/UMKM": 80,
+    "Kinerja BUMN": 14,
+    "Perdagangan": 61,
     "Hukum/Audit": 11,
     "Konflik Publik": 4
   },
   "top_headlines": [
+    {
+      "title": "Kemendag: Business matching UMKM capai Rp6 triliun hingga November - ANTARA News",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 13 Dec 2026 04:06:59 GMT",
+      "link": "https://www.antaranews.com/berita/5917967/kemendag-business-matching-umkm-capai-rp6-triliun-hingga-november"
+    },
+    {
+      "title": "Pemerintah Pertahankan Jaminan Negara untuk Proyek BUMN - Demokratis.co.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sun, 13 Dec 2026 03:51:40 GMT",
+      "link": "https://demokratis.co.id/pemerintah-jaminan-negara-proyek-bumn"
+    },
+    {
+      "title": "Dewan Pengarah INSW 2027 Fokus Perkuat Integrasi Layanan Ekspor-Impor - Niaga.Asia",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 13 Dec 2026 01:55:33 GMT",
+      "link": "https://www.niaga.asia/dewan-pengarah-insw-2027-fokus-perkuat-integrasi-layanan-ekspor-impor/"
+    },
+    {
+      "title": "430 BUMN Ditutup, Hemat Rp50 Triliun! - NUSABALI.com",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Sun, 13 Dec 2026 01:35:50 GMT",
+      "link": "https://www.nusabali.com/berita/238889/430-bumn-ditutup-hemat-rp50-triliun"
+    },
+    {
+      "title": "Prabowo Klaim 430 BUMN Ditutup, Negara Hemat Rp50 Triliun - CaraPandang",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Sun, 13 Dec 2026 00:40:00 GMT",
+      "link": "https://carapandang.com/news/read/prabowo-klaim-430-bumn-ditutup-negara-hemat-rp50-triliun"
+    },
+    {
+      "title": "Kemendag Catat Fasilitasi Bisnis Ekspor USD364,72 Juta - شبكة تواصل الإخبارية",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 12 Dec 2026 14:13:47 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WcTFXdV84Yk9ta3YzUV9CWldtYmNmQ3l1Mmc4Z3ZIOER0REtuQ2xjTTdoZHpYZHVESTlXRUhnazZiTVgzTVRIdTJMaHNHUE0zMEVJ?oc=5"
+    },
+    {
+      "title": "Harga Tepung Tapioka Naik, Kemendag Soroti Penurunan Pasokan Ubi Kayu - kontan.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 12 Dec 2026 12:26:29 GMT",
+      "link": "https://industri.kontan.co.id/news/harga-tepung-tapioka-naik-kemendag-soroti-penurunan-pasokan-ubi-kayu"
+    },
+    {
+      "title": "Kemenkop siapkan pembinaan dan pembiayaan koperasi anak muda - ANTARA News",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sat, 12 Dec 2026 12:10:55 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWENqd21BbEdKeFBvcHdJT2ZuUC1WQkEyWFlvRS1SN1daUGt3eWJfTldLNWhMVnd3YmNqNXhHYjRCNTdULXFDeWFEM2lTbktwMGh0ODFVdFBVRDBoWV9kMlNsbEdWbUs3Y0xrbjdqNGwyUl9jdnJTMkUtZVJNa0tOV2lJankzaGpVTGRnd25ldno2T2wxTEF4bTQ0ZHZxWGhJdGVXdNIBpwFBVV95cUxQX0V4Rnd5OGhaR0NiT0JDZWYxOW5udWhYbXplMHpndVRyYldHSU1tUFlCNDhwRElrYW5vUU5lZlFhV25VMXhqZDlIbmp6aVVnVzA3a3pDUjBzYVV4ZDZvVTlsdEZqd0ZxT3d0WnZEUkM3aU4wckdldWZEaVZuSGRLMzhlYng4VGpodnI2eXZvUUpzRjhCbG1YeEc4WXRxeGtDalQ4bWZKMA?oc=5"
+    },
     {
       "title": "DPR: Wapres Amran Fokus Benahi BUMN dan Pastikan Program Prabowo Tepat Sasaran - Bela Rakyat",
       "entity": "Anggia Erma Rini",
@@ -135,74 +190,18 @@
       "link": "https://www.niaga.asia/business-matching-kemendag-hingga-november-2026-bukukan-usd-36472-juta/"
     },
     {
+      "title": "KPPU Luncurkan Portal SETARA - Terasbatam",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Sat, 12 Dec 2026 09:11:51 GMT",
+      "link": "https://www.terasbatam.id/kppu-luncurkan-portal-setara/?noamp=mobile&amp"
+    },
+    {
       "title": "Untag Surabaya jadi tuan rumah turnamen E-Sports Kemenkop - Antara News jatim",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
       "published": "Sat, 12 Dec 2026 09:10:47 GMT",
       "link": "https://jatim.antaranews.com/berita/1130311/untag-surabaya-jadi-tuan-rumah-turnamen-e-sports-kemenkop"
-    },
-    {
-      "title": "Kementerian Perindustrian dan Perdagangan telah mengeluarkan peraturan mengenai platform untuk mengelola perdagangan dan pasar. - Vietnam.vn",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 09:10:07 GMT",
-      "link": "https://www.vietnam.vn/id/bo-cong-thuong-ban-hanh-quy-dinh-ve-nen-tang-quan-ly-thuong-mai-va-thi-truong"
-    },
-    {
-      "title": "Fasilitasi 'Business Matching' Kemendag Raup Transaksi US$ 364,72 Juta di Januari–November 2026 - InvestorTrust",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 08:12:00 GMT",
-      "link": "https://investortrust.id/business/125441/fasilitasi-business-matching-kemendag-raup-transaksi-us-364-72-juta-di-januarinovember-2026"
-    },
-    {
-      "title": "Andre Rosiade Lanjutkan Pemulangan Perantau Minang dari Papua, 55 Orang Kembali Mendarat di BIM - kumparan.com - Kumparan.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sat, 12 Dec 2026 07:53:00 GMT",
-      "link": "https://kumparan.com/kumparannews/andre-rosiade-lanjutkan-pemulangan-perantau-minang-dari-papua-55-orang-kembali-mendarat-di-bim-28kYnkWNo5R"
-    },
-    {
-      "title": "Andre Rosiade Fasilitasi Pemulangan 110 Perantau Minang - شبكة تواصل الإخبارية",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sat, 12 Dec 2026 06:56:49 GMT",
-      "link": "https://twaslnews1.twaslnews.com/9376974/"
-    },
-    {
-      "title": "Pemkot Sabang Apresiasi Kolaborasi BSI-BPKS Bangun Mushalla di Pelabuhan Balohan - https://distori.id/",
-      "entity": "BPK Sabang",
-      "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 05:40:47 GMT",
-      "link": "https://distori.id/2026/12/12/pemkot-sabang-apresiasi-kolaborasi-bsi-bpks-bangun-mushalla-di-pelabuhan-balohan/"
-    },
-    {
-      "title": "Kemenkop Kirim Sembako ke 941 Koperasi Merah Putih - Limapagi",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 05:14:48 GMT",
-      "link": "https://www.limapagi.id/kemenkop-kirim-sembako-koperasi-merah-putih"
-    },
-    {
-      "title": "Menkop-TNI AD Sinergi Percepat Operasional KDKMP, Perkuat Ekonomi Desa - CNBC Indonesia",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 05:11:22 GMT",
-      "link": "https://www.cnbcindonesia.com/news/20261212120430-4-793578/menkop-tni-ad-sinergi-percepat-operasional-kdkmp-perkuat-ekonomi-desa"
-    },
-    {
-      "title": "Kemenkop Kirim Bahan Pokok ke 941 Koperasi Merah Putih agar Segera Beroperasi - Kompas.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 05:07:00 GMT",
-      "link": "https://money.kompas.com/read/2026/12/12/120700726/kemenkop-kirim-bahan-pokok-ke-941-koperasi-merah-putih-agar-segera-beroperasi"
-    },
-    {
-      "title": "Kemendag Catat Business Matching Rp6,71 T, Dorong Ekspor UMKM - Validnews.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 04:29:33 GMT",
-      "link": "https://validnews.id/ekonomi/2026/12/12/kemendag-catat-business-matching-rp671-t-dorong-ekspor-umkm-150300655"
     }
   ]
 }
