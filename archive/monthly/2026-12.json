@@ -1,24 +1,23 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-13T05:01:17.074660",
+  "generated_at": "2026-12-13T20:53:28.419283",
   "party_counts_7d": {
     "Gerindra": 22,
     "PDI-P": 18,
-    "Golkar": 16,
-    "NasDem": 14,
-    "PKB": 22,
+    "Golkar": 12,
+    "NasDem": 15,
+    "PKB": 20,
     "PKS": 5,
-    "PAN": 1,
-    "Demokrat": 13
+    "Demokrat": 5
   },
   "party_counts_30d": {
     "Gerindra": 59,
-    "PDI-P": 80,
-    "Golkar": 71,
-    "NasDem": 28,
-    "PKB": 82,
+    "PDI-P": 76,
+    "Golkar": 72,
+    "NasDem": 29,
+    "PKB": 79,
     "PKS": 31,
-    "PAN": 11,
+    "PAN": 7,
     "Demokrat": 26
   },
   "agency_counts_30d": {
@@ -29,22 +28,22 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 10,
+    "BPK Sabang": 11,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 60,
-    "umkm": 28,
+    "bumn": 62,
+    "perdagangan": 23,
+    "investasi": 34,
+    "umkm": 24,
     "ipo": 4,
     "danantara": 54,
     "ekspor": 10,
-    "investasi": 35,
-    "impor": 8,
-    "perdagangan": 23,
+    "impor": 9,
     "koperasi": 52,
     "merger-akuisisi": 6,
-    "kartel-monopoli": 11
+    "kartel-monopoli": 9
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
@@ -57,11 +56,11 @@
     "Mufti Anam": 10,
     "Darmadi Durianto": 13,
     "Rieke Diah Pitaloka": 20,
-    "I Gusti Ngurah Kesuma Kelakan": 4,
-    "Sadarestuwati": 8,
+    "I Gusti Ngurah Kesuma Kelakan": 3,
+    "Sadarestuwati": 7,
     "Ida Nurlaela": 7,
-    "Totok Hedi Santosa": 8,
-    "Nurdin Halid": 15,
+    "Totok Hedi Santosa": 6,
+    "Nurdin Halid": 16,
     "Gde Sumarjaya Linggih": 15,
     "Ahmad Labib": 15,
     "Sarifah Suraidah": 2,
@@ -70,7 +69,7 @@
     "Rizki Faisal": 1,
     "Muhammad Sarmuji": 2,
     "Rachmat Gobel": 9,
-    "Asep Wahyuwijaya": 7,
+    "Asep Wahyuwijaya": 8,
     "I Nengah Senantara": 3,
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 5,
@@ -78,130 +77,130 @@
     "Anggia Erma Rini": 20,
     "Rivqy Abdul Halim": 16,
     "Nasim Khan": 20,
-    "Ida Fauziyah": 20,
-    "Imas Aan Ubudiah": 6,
+    "Ida Fauziyah": 19,
+    "Imas Aan Ubudiah": 4,
     "Amin Ak.": 20,
     "Rizal Bawazier": 2,
     "Ghufran": 5,
     "Ismail": 4,
     "Eko Patrio": 1,
     "Abdul Hakim Bafagih": 2,
-    "Iskandar": 8,
+    "Iskandar": 4,
     "Sartono": 6,
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 80,
-    "Kinerja BUMN": 14,
+    "Koperasi/UMKM": 76,
+    "Kinerja BUMN": 13,
     "Perdagangan": 61,
     "Hukum/Audit": 11,
     "Konflik Publik": 4
   },
   "top_headlines": [
     {
-      "title": "Kemendag: Business matching UMKM capai Rp6 triliun hingga November - ANTARA News",
+      "title": "Survei Kemendag: Gen Z Jadi Generasi Paling Bangga Pakai Produk Lokal - kumparan.com - Kumparan.com",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Sun, 13 Dec 2026 04:06:59 GMT",
-      "link": "https://www.antaranews.com/berita/5917967/kemendag-business-matching-umkm-capai-rp6-triliun-hingga-november"
+      "published": "Sun, 13 Dec 2026 20:00:00 GMT",
+      "link": "https://kumparan.com/kumparanbisnis/survei-kemendag-gen-z-jadi-generasi-paling-bangga-pakai-produk-lokal-28l0iY6uAAK"
     },
     {
-      "title": "Pemerintah Pertahankan Jaminan Negara untuk Proyek BUMN - Demokratis.co.id",
-      "entity": "Danantara",
+      "title": "Nurdin Halid Nilai Amran Sulaiman Layak Jadi Wapres, Dorong Soliditas Pemerintahan Prabowo - Golkarpedia",
+      "entity": "Nurdin Halid",
+      "kind": "anggota",
+      "published": "Sun, 13 Dec 2026 17:00:07 GMT",
+      "link": "https://golkarpedia.com/nurdin-halid-nilai-amran-sulaiman-layak-jadi-wapres-dorong-soliditas-pemerintahan-prabowo/"
+    },
+    {
+      "title": "RANS Catat Rp 324,8 M dari Kerja Sama Kementerian-BUMN, Nagita: Mekanisme Resmi - detikcom",
+      "entity": "Kementerian BUMN",
       "kind": "lembaga",
-      "published": "Sun, 13 Dec 2026 03:51:40 GMT",
-      "link": "https://demokratis.co.id/pemerintah-jaminan-negara-proyek-bumn"
+      "published": "Sun, 13 Dec 2026 16:59:27 GMT",
+      "link": "https://www.detik.com/sumut/berita/d-8796644/rans-catat-rp-324-8-m-dari-kerja-sama-kementerian-bumn-nagita-mekanisme-resmi"
     },
     {
-      "title": "Dewan Pengarah INSW 2027 Fokus Perkuat Integrasi Layanan Ekspor-Impor - Niaga.Asia",
+      "title": "RANS Buka Suara Soal Kontrak Kementerian-BUMN, Nagita Bantah Tarif IG Story Rp500 Juta per Detik - Jawa Pos",
+      "entity": "Kementerian BUMN",
+      "kind": "lembaga",
+      "published": "Sun, 13 Dec 2026 16:10:27 GMT",
+      "link": "https://www.jawapos.com/lifestyle/2612130375/rans-buka-suara-soal-kontrak-kementerian-bumn-nagita-bantah-tarif-ig-story-rp500-juta-per-detik?page=all"
+    },
+    {
+      "title": "Kemendag Catat Potensi Transaksi Ekspor Rp6,71 Triliun - شبكة تواصل الإخبارية",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Sun, 13 Dec 2026 01:55:33 GMT",
-      "link": "https://www.niaga.asia/dewan-pengarah-insw-2027-fokus-perkuat-integrasi-layanan-ekspor-impor/"
+      "published": "Sun, 13 Dec 2026 15:10:34 GMT",
+      "link": "https://twaslnews1.twaslnews.com/9465157/"
     },
     {
-      "title": "430 BUMN Ditutup, Hemat Rp50 Triliun! - NUSABALI.com",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Sun, 13 Dec 2026 01:35:50 GMT",
-      "link": "https://www.nusabali.com/berita/238889/430-bumn-ditutup-hemat-rp50-triliun"
-    },
-    {
-      "title": "Prabowo Klaim 430 BUMN Ditutup, Negara Hemat Rp50 Triliun - CaraPandang",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Sun, 13 Dec 2026 00:40:00 GMT",
-      "link": "https://carapandang.com/news/read/prabowo-klaim-430-bumn-ditutup-negara-hemat-rp50-triliun"
-    },
-    {
-      "title": "Kemendag Catat Fasilitasi Bisnis Ekspor USD364,72 Juta - شبكة تواصل الإخبارية",
+      "title": "Kemendag Catat Potensi Kerja Sama Ekspor Rp 6,71 Triliun - Demokratis.co.id",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 14:13:47 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WcTFXdV84Yk9ta3YzUV9CWldtYmNmQ3l1Mmc4Z3ZIOER0REtuQ2xjTTdoZHpYZHVESTlXRUhnazZiTVgzTVRIdTJMaHNHUE0zMEVJ?oc=5"
+      "published": "Sun, 13 Dec 2026 15:08:27 GMT",
+      "link": "https://demokratis.co.id/kemendag-potensi-kerja-sama-ekspor"
     },
     {
-      "title": "Harga Tepung Tapioka Naik, Kemendag Soroti Penurunan Pasokan Ubi Kayu - kontan.co.id",
+      "title": "Dibantu Kemendag, Potensi Transaksi UMKM Tembus Rp 6,7 T - detikFinance",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 12:26:29 GMT",
-      "link": "https://industri.kontan.co.id/news/harga-tepung-tapioka-naik-kemendag-soroti-penurunan-pasokan-ubi-kayu"
+      "published": "Sun, 13 Dec 2026 15:00:13 GMT",
+      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8796160/dibantu-kemendag-potensi-transaksi-umkm-tembus-rp-6-7-t"
     },
     {
-      "title": "Kemenkop siapkan pembinaan dan pembiayaan koperasi anak muda - ANTARA News",
+      "title": "RANS Catat Pendapatan Rp 324,8 Miliar dari Kementerian dan BUMN - Limapagi",
+      "entity": "Kementerian BUMN",
+      "kind": "lembaga",
+      "published": "Sun, 13 Dec 2026 14:43:53 GMT",
+      "link": "https://www.limapagi.id/rans-pendapatan-kementerian-bumn"
+    },
+    {
+      "title": "Dorong UMKM Naik Kelas, Asep Wahyuwijaya Ajak Pelaku Usaha Manfaatkan Teknologi Digital - Siaran Indonesia",
+      "entity": "Asep Wahyuwijaya",
+      "kind": "anggota",
+      "published": "Sun, 13 Dec 2026 14:35:00 GMT",
+      "link": "https://www.siaranindonesia.com/baca/20261213/dorong-umkm-naik-kelas-asep-wahyuwijaya-ajak-pelaku-usaha-manfaatkan-teknologi-digital.html"
+    },
+    {
+      "title": "RANS Raup Rp 324,8 M dari Kementerian-BUMN, Nagita Buka Suara - detikcom",
+      "entity": "Kementerian BUMN",
+      "kind": "lembaga",
+      "published": "Sun, 13 Dec 2026 14:17:00 GMT",
+      "link": "https://www.detik.com/bali/bisnis/d-8796634/rans-raup-rp-324-8-m-dari-kementerian-bumn-nagita-buka-suara"
+    },
+    {
+      "title": "Menkop Ferry Juliantono Bentuk Hub Koperasi untuk Sejahterakan Peternak Ayam - www.agrofarm.co.id",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 12:10:55 GMT",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWENqd21BbEdKeFBvcHdJT2ZuUC1WQkEyWFlvRS1SN1daUGt3eWJfTldLNWhMVnd3YmNqNXhHYjRCNTdULXFDeWFEM2lTbktwMGh0ODFVdFBVRDBoWV9kMlNsbEdWbUs3Y0xrbjdqNGwyUl9jdnJTMkUtZVJNa0tOV2lJankzaGpVTGRnd25ldno2T2wxTEF4bTQ0ZHZxWGhJdGVXdNIBpwFBVV95cUxQX0V4Rnd5OGhaR0NiT0JDZWYxOW5udWhYbXplMHpndVRyYldHSU1tUFlCNDhwRElrYW5vUU5lZlFhV25VMXhqZDlIbmp6aVVnVzA3a3pDUjBzYVV4ZDZvVTlsdEZqd0ZxT3d0WnZEUkM3aU4wckdldWZEaVZuSGRLMzhlYng4VGpodnI2eXZvUUpzRjhCbG1YeEc4WXRxeGtDalQ4bWZKMA?oc=5"
+      "published": "Sun, 13 Dec 2026 14:02:34 GMT",
+      "link": "http://www.agrofarm.co.id/2026/12/menkop-ferry-juliantono-bentuk-hub-koperasi-untuk-sejahterakan-peternak-ayam/"
     },
     {
-      "title": "DPR: Wapres Amran Fokus Benahi BUMN dan Pastikan Program Prabowo Tepat Sasaran - Bela Rakyat",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Sat, 12 Dec 2026 11:27:36 GMT",
-      "link": "https://belarakyat.com/dpr-wapres-amran-fokus-benahi-bumn-dan-pastikan-program-prabowo-tepat-sasaran/"
-    },
-    {
-      "title": "New Asia Forum Gagasan Prabowo Angkat Indonesia di Mata Dunia - InvestorTrust",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 10:46:00 GMT",
-      "link": "https://investortrust.id/national/125455/new-asia-forum-gagasan-prabowo-angkat-indonesia-di-mata-dunia"
-    },
-    {
-      "title": "Danantara Mulai Buka Laporan Keuangan, Seberapa Cepat Dibandingkan SWF Global? - kontan.co.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 09:42:36 GMT",
-      "link": "https://nasional.kontan.co.id/news/danantara-mulai-buka-laporan-keuangan-seberapa-cepat-dibandingkan-swf-global"
-    },
-    {
-      "title": "Amin Ak: PR Mendesak Wapres Amran Adalah Bantu Presiden Prabowo Atasi Harga Pangan, Tekanan Ekonomi, dan Permasalahan Papua - Fraksi PKS",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Sat, 12 Dec 2026 09:32:10 GMT",
-      "link": "https://fraksi.pks.id/2026/12/12/amin-ak-pr-mendesak-wapres-amran-adalah-bantu-presiden-prabowo-atasi-harga-pangan-tekanan-ekonomi-dan-permasalahan-papua/"
-    },
-    {
-      "title": "Business Matching Kemendag Hingga November 2026 Bukukan USD 364,72 Juta - Niaga.Asia",
+      "title": "Indonesia fasilitasi 862 pertemuan bisnis, raup US$364,72 juta - IDNFinancials",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 09:31:18 GMT",
-      "link": "https://www.niaga.asia/business-matching-kemendag-hingga-november-2026-bukukan-usd-36472-juta/"
+      "published": "Sun, 13 Dec 2026 14:00:00 GMT",
+      "link": "https://www.idnfinancials.com/id/news/73148/indonesia-fasilitasi-862-pertemuan-bisnis-raup-us364-72-juta"
     },
     {
-      "title": "KPPU Luncurkan Portal SETARA - Terasbatam",
-      "entity": "KPPU",
+      "title": "RANS Raup Rp 324,8 M dari Kerja Sama Kementerian & BUMN - detikFinance",
+      "entity": "Kementerian BUMN",
       "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 09:11:51 GMT",
-      "link": "https://www.terasbatam.id/kppu-luncurkan-portal-setara/?noamp=mobile&amp"
+      "published": "Sun, 13 Dec 2026 13:50:27 GMT",
+      "link": "https://finance.detik.com/bursa-dan-valas/d-8796591/rans-raup-rp-324-8-m-dari-kerja-sama-kementerian-bumn"
     },
     {
-      "title": "Untag Surabaya jadi tuan rumah turnamen E-Sports Kemenkop - Antara News jatim",
-      "entity": "Kementerian Koperasi",
+      "title": "Punya 20 Klien Kementerian & BUMN, Rans Entertainmen (RANS) Sebut Dapat Proyek Tanpa ‘Jalur Khusus’ - InvestorTrust",
+      "entity": "Kementerian BUMN",
       "kind": "lembaga",
-      "published": "Sat, 12 Dec 2026 09:10:47 GMT",
-      "link": "https://jatim.antaranews.com/berita/1130311/untag-surabaya-jadi-tuan-rumah-turnamen-e-sports-kemenkop"
+      "published": "Sun, 13 Dec 2026 13:30:00 GMT",
+      "link": "https://investortrust.id/market/125512/punya-20-klien-kementerian-bumn-rans-entertainmen-rans-sebut-dapat-proyek-tanpa-jalur-khusus"
+    },
+    {
+      "title": "RANS Buka-bukaan soal Pengadaan Rp324,8 Miliar dari Kementerian-BUMN sejak 2019 - iNews.ID",
+      "entity": "Kementerian BUMN",
+      "kind": "lembaga",
+      "published": "Sun, 13 Dec 2026 13:15:00 GMT",
+      "link": "https://www.inews.id/news/nasional/rans-buka-bukaan-soal-pengadaan-rp3248-miliar-dari-kementerian-bumn-sejak-2019"
     }
   ]
 }
