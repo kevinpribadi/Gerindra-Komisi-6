@@ -1,23 +1,23 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-14T09:20:14.427670",
+  "generated_at": "2026-12-15T07:18:14.524871",
   "party_counts_7d": {
     "Gerindra": 20,
-    "PDI-P": 14,
-    "Golkar": 12,
-    "NasDem": 11,
-    "PKB": 22,
-    "PKS": 4,
-    "Demokrat": 6
+    "PDI-P": 10,
+    "Golkar": 8,
+    "NasDem": 5,
+    "PKB": 28,
+    "PKS": 3,
+    "Demokrat": 5
   },
   "party_counts_30d": {
-    "Gerindra": 59,
+    "Gerindra": 60,
     "PDI-P": 77,
-    "Golkar": 74,
+    "Golkar": 77,
     "NasDem": 29,
-    "PKB": 80,
+    "PKB": 82,
     "PKS": 29,
-    "PAN": 7,
+    "PAN": 8,
     "Demokrat": 26
   },
   "agency_counts_30d": {
@@ -28,40 +28,39 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 11,
+    "BPK Sabang": 13,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 64,
-    "perdagangan": 22,
-    "investasi": 32,
-    "umkm": 22,
-    "ipo": 2,
-    "danantara": 52,
-    "ekspor": 9,
-    "impor": 9,
-    "koperasi": 51,
+    "bumn": 71,
+    "perdagangan": 24,
+    "investasi": 34,
+    "umkm": 23,
+    "koperasi": 49,
+    "ekspor": 7,
+    "danantara": 51,
     "merger-akuisisi": 6,
-    "kartel-monopoli": 10
+    "kartel-monopoli": 10,
+    "impor": 7
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
     "Muhammad Husein Fadlulloh": 10,
     "Mulan Jameela": 5,
-    "Kawendra Lukistian": 12,
+    "Kawendra Lukistian": 11,
     "Unru Baso": 2,
-    "Mulyadi": 10,
+    "Mulyadi": 12,
     "Adisatrya Suryo Sulisto": 10,
-    "Mufti Anam": 10,
+    "Mufti Anam": 11,
     "Darmadi Durianto": 13,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 3,
     "Sadarestuwati": 7,
-    "Ida Nurlaela": 7,
+    "Ida Nurlaela": 6,
     "Budi Sulistyono": 2,
     "Totok Hedi Santosa": 5,
-    "Nurdin Halid": 17,
+    "Nurdin Halid": 20,
     "Gde Sumarjaya Linggih": 16,
     "Ahmad Labib": 15,
     "Sarifah Suraidah": 2,
@@ -76,9 +75,9 @@
     "Rudi Hartono Bangun": 5,
     "Subardi": 2,
     "Anggia Erma Rini": 20,
-    "Rivqy Abdul Halim": 17,
+    "Rivqy Abdul Halim": 20,
     "Nasim Khan": 20,
-    "Ida Fauziyah": 19,
+    "Ida Fauziyah": 18,
     "Imas Aan Ubudiah": 4,
     "Amin Ak.": 20,
     "Rizal Bawazier": 2,
@@ -86,122 +85,122 @@
     "Ismail": 3,
     "Eko Patrio": 1,
     "Abdul Hakim Bafagih": 2,
-    "Iskandar": 4,
+    "Iskandar": 5,
     "Sartono": 6,
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 73,
-    "Kinerja BUMN": 11,
-    "Perdagangan": 61,
-    "Hukum/Audit": 11,
-    "Konflik Publik": 4
+    "Koperasi/UMKM": 68,
+    "Perdagangan": 59,
+    "Konflik Publik": 5,
+    "Kinerja BUMN": 10,
+    "Hukum/Audit": 12
   },
   "top_headlines": [
     {
-      "title": "Raffi dan Nagita Jelaskan Hubungan dengan Dony Oskaria - www.suaralandak.co.id",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Mon, 14 Dec 2026 09:11:44 GMT",
-      "link": "https://www.suaralandak.co.id/raffi-nagita-hubungan-dony-oskaria"
-    },
-    {
-      "title": "Muslimin Dg Masiga Terpilih Aklamasi Pimpin DEKOPIN Morowali, Raih 27 Dukungan Koperasi - KabarSelebes.id",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Mon, 14 Dec 2026 09:01:57 GMT",
-      "link": "https://kabarselebes.id/berita/2026/12/14/muslimin-dg-masiga-terpilih-aklamasi-pimpin-dekopin-morowali-raih-27-dukungan-koperasi/"
-    },
-    {
-      "title": "Pemkab Magetan dan Kemendag Perpanjang Kerja Sama Pengembangan SDM Kemetrologian - https://magetan.go.id/",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 14 Dec 2026 08:52:00 GMT",
-      "link": "https://magetan.go.id/pemkab-magetan-dan-kemendag-perpanjang-kerja-sama-pengembangan-sdm-kemetrologian/"
-    },
-    {
-      "title": "Kementerian Perindustrian dan Perdagangan mengklarifikasi Surat Edaran yang mengatur tentang manajemen mutu produk dan barang. - Vietnam.vn",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 14 Dec 2026 08:50:49 GMT",
-      "link": "https://www.vietnam.vn/id/bo-cong-thuong-dinh-chinh-thong-tu-quy-dinh-ve-quan-ly-chat-luong-san-pham-hang-hoa"
-    },
-    {
-      "title": "Pemkab Magetan Perpanjang Kerja Sama dengan Kementerian Perdagangan untuk Pengembangan SDM Kemetrologian - kominfo.magetan.go.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 14 Dec 2026 08:50:13 GMT",
-      "link": "https://kominfo.magetan.go.id/pemkab-magetan-perpanjang-kerja-sama-dengan-kementerian-perdagangan-untuk-pengembangan-sdm-kemetrologian/"
-    },
-    {
-      "title": "Ratusan Miliar Mengalir ke RANS, Rivqy Sentil BUMN Tak Monopoli Kerja Sama! - FPKB DPR RI",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Mon, 14 Dec 2026 08:04:38 GMT",
-      "link": "https://www.fraksipkb.com/2026/12/14/ratusan-miliar-mengalir-ke-rans-rivqy-sentil-bumn-tak-monopoli-kerja-sama/"
-    },
-    {
-      "title": "Suahasil Gabungkan Laporan Keuangan Danantara ke Pemerintah - Tempo.co",
+      "title": "Menkeu Sebut Laporan Keuangan Danantara Akan Disatukan dengan Pemerintah Pusat - شبكة تواصل الإخبارية",
       "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Mon, 14 Dec 2026 07:59:00 GMT",
-      "link": "https://www.tempo.co/ekonomi/suahasil-gabungkan-laporan-keuangan-danantara-ke-pemerintah-2309968"
+      "published": "Tue, 15 Dec 2026 07:12:35 GMT",
+      "link": "https://twaslnews1.twaslnews.com/9587158/"
     },
     {
-      "title": "Anggia Erma Rini : Kasus Proyek Fiktif BUMN Jadi Alarm Serius Pembenahan Pengawasan - FPKB DPR RI",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Mon, 14 Dec 2026 07:40:05 GMT",
-      "link": "https://www.fraksipkb.com/2026/12/14/anggia-erma-rini-kasus-proyek-fiktif-bumn-jadi-alarm-serius-pembenahan-pengawasan/"
-    },
-    {
-      "title": "Kemendag Catat Potensi Transaksi Ekspor Rp6,715 Triliun - شبكة تواصل الإخبارية",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 14 Dec 2026 06:27:57 GMT",
-      "link": "https://twaslnews1.twaslnews.com/9505629/"
-    },
-    {
-      "title": "Percepat Hilirisasi dan Rantai Nilai Sawit, BRIN, Kemenko Perekonomian, dan Kemenkop Dorong Kolaborasi Riset hingga Pabrik CPO Koperasi - Sawit Indonesia",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Mon, 14 Dec 2026 06:05:12 GMT",
-      "link": "https://sawitindonesia.com/percepat-hilirisasi-dan-rantai-nilai-sawit-brin-kemenko-perekonomian-dan-kemenkop-dorong-kolaborasi-riset-hingga-pabrik-cpo-koperasi"
-    },
-    {
-      "title": "Minyakita Mulai Liar, Kemendagri Sentil Kemendag: Kembalikan Jatah Bulog 50:50 - beritabuana.co",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 14 Dec 2026 06:02:31 GMT",
-      "link": "https://beritabuana.co/2026/12/14/minyakita-mulai-liar-kemendagri-sentil-kemendag-kembalikan-jatah-bulog-5050/"
-    },
-    {
-      "title": "Nasim Komisi VI DPR: PMN Rp11,47 Triliun untuk BUMN Harus Bermanfaat Nyata bagi Rakyat - Suara Investor",
+      "title": "Lindungi Konsumen, Anggota DPR Nasim Khan Minta Distribusi Minyakita Diawasi Ketat - Afederasi",
       "entity": "Nasim Khan",
       "kind": "anggota",
-      "published": "Mon, 14 Dec 2026 05:50:21 GMT",
-      "link": "https://www.suarainvestor.com/nasim-komisi-vi-dpr-pmn-rp1147-triliun-untuk-bumn-harus-bermanfaat-nyata-bagi-rakyat/"
+      "published": "Tue, 15 Dec 2026 07:09:00 GMT",
+      "link": "https://afederasi.com/lindungi-konsumen-anggota-dpr-nasim-khan-minta-distribusi-minyakita-diawasi-ketat"
     },
     {
-      "title": "Ferry Juliantono Alihkan Distribusi Barang Subsidi ke Koperasi Desa - Demokratis.co.id",
+      "title": "Kemenkop Catat 12 Ribu KDKMP Telah Beroperasi - TVRI News",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Mon, 14 Dec 2026 05:34:39 GMT",
-      "link": "https://demokratis.co.id/ferry-alihkan-distribusi-subsidi-koperasi-desa"
+      "published": "Tue, 15 Dec 2026 07:01:12 GMT",
+      "link": "https://nasional.tvrinews.com/berita/th51hct-kemenkop-catat-12-ribu-kdkmp-telah-beroperasi"
     },
     {
-      "title": "Kantor Tito Soroti Distribusi Minyakita-Minta Skema 50:50, Kenapa? - CNBC Indonesia",
+      "title": "Menkop Blak-blakan soal Omzet Kopdes Merah Putih - CNN Indonesia",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 15 Dec 2026 06:47:42 GMT",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261215102325-92-1438949/menkop-blak-blakan-soal-omzet-kopdes-merah-putih"
+    },
+    {
+      "title": "Kemendag Pastikan Harga Bapok di Kupang Terkendali Jelang Nataru - TVRI News",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Mon, 14 Dec 2026 05:30:00 GMT",
-      "link": "https://www.cnbcindonesia.com/news/20261214112841-4-793911/kantor-tito-soroti-distribusi-minyakita-minta-skema-5050-kenapa"
+      "published": "Tue, 15 Dec 2026 06:21:08 GMT",
+      "link": "https://ekonomi.tvrinews.com/berita/tmu3qeo-kemendag-pastikan-harga-bapok-di-kupang-terkendali-jelang-nataru"
     },
     {
-      "title": "Refleksi Akhir Tahun, Rudi Hartono Bangun: Blackout Tidak Boleh Terulang - Waspada.id",
-      "entity": "Rudi Hartono Bangun",
-      "kind": "anggota",
-      "published": "Mon, 14 Dec 2026 05:29:00 GMT",
-      "link": "https://www.waspada.id/berita/refleksi-akhir-tahun-rudi-hartono-bangun-blackout-tidak-boleh-terulang"
+      "title": "Pameran Musim Semi tahunan akan diselenggarakan mulai tahun 2028 untuk mempromosikan perdagangan dan merangsang permintaan konsumen. - Vietnam.vn",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 15 Dec 2026 06:01:57 GMT",
+      "link": "https://www.vietnam.vn/id/to-chuc-hoi-cho-mua-xuan-thuong-nien-tu-nam-2028-nham-thuc-day-giao-thuong-kich-cau-tieu-dung"
+    },
+    {
+      "title": "RANS Raup Rp324,8 Miliar dari 20 Klien Kementerian dan BUMN, Nagita Buka Suara - Sumut Pos",
+      "entity": "Kementerian BUMN",
+      "kind": "lembaga",
+      "published": "Tue, 15 Dec 2026 06:00:06 GMT",
+      "link": "https://sumutpos.jawapos.com/viral/2612160002/rans-raup-rp3248-miliar-dari-20-klien-kementerian-dan-bumn-nagita-buka-suara"
+    },
+    {
+      "title": "HPE dan HR emas terus melemah akibat penguatan mata uang utama - ANTARA News",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 15 Dec 2026 05:57:06 GMT",
+      "link": "https://www.antaranews.com/berita/5921588/hpe-dan-hr-emas-terus-melemah-akibat-penguatan-mata-uang-utama"
+    },
+    {
+      "title": "Perkuat Distribusi KDKMP, Kemenkop Hidupkan Lagi Gudang KUD - Validnews",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 15 Dec 2026 05:55:34 GMT",
+      "link": "https://www.validnews.id/ekonomi/2026/12/15/perkuat-distribusi-kdkmp-kemenkop-hidupkan-lagi-gudang-kud-130500771"
+    },
+    {
+      "title": "BPKN RI Dukung Kemenhaj Bersih-Bersih KBIH Jangan Biarkan Ibadah Haji Jadi Ladang Bisnis Oknum! - RadarOnline.id",
+      "entity": "BPKN",
+      "kind": "lembaga",
+      "published": "Tue, 15 Dec 2026 05:32:15 GMT",
+      "link": "https://www.radaronline.id/2026/12/15/bpkn-ri-dukung-kemenhaj-bersih-bersih-kbih-jangan-biarkan-ibadah-haji-jadi-ladang-bisnis-oknum/"
+    },
+    {
+      "title": "Menkop Ingin Koperasi Punya Bank Lagi, Sudah Bicara dengan KB Bank - CNBC Indonesia",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 15 Dec 2026 05:15:00 GMT",
+      "link": "https://www.cnbcindonesia.com/news/20261215110722-4-794265/menkop-ingin-koperasi-punya-bank-lagi-sudah-bicara-dengan-kb-bank"
+    },
+    {
+      "title": "HPE dan HR Emas Periode II Desember 2026 Masih Terus Lanjutkan Pelemahan - Berita Moneter",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 15 Dec 2026 04:47:00 GMT",
+      "link": "https://beritamoneter.com/hpe-dan-hr-emas-periode-ii-desember-2026-masih-terus-lanjutkan-pelemahan/"
+    },
+    {
+      "title": "BPKN Apresiasi BTN, Penyelesaian Sertipikat Rumah yang Menjadi Tanggung Jawab Developer - Aktual.com",
+      "entity": "BPKN",
+      "kind": "lembaga",
+      "published": "Tue, 15 Dec 2026 04:45:46 GMT",
+      "link": "https://aktual.com/bpkn-apresiasi-btn-penyelesaian-sertipikat-rumah-yang-menjadi-tanggung-jawab-developer/"
+    },
+    {
+      "title": "Kemenkop Kebut UU Perkoperasian Baru, Bakal Disahkan Januari 2027 - Bisnis.com - Ekonomi",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 15 Dec 2026 04:40:00 GMT",
+      "link": "https://ekonomi.bisnis.com/read/20261215/12/2029665/kemenkop-kebut-uu-perkoperasian-baru-bakal-disahkan-januari-2027"
+    },
+    {
+      "title": "BIG Conference Economic Outlook 2027: APBN dan Danantara Jadi Dua Tangan Negara untuk Dorong Investasi - Bisnis.com - Ekonomi",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Tue, 15 Dec 2026 04:33:46 GMT",
+      "link": "https://ekonomi.bisnis.com/read/20261215/9/2029688/big-conference-economic-outlook-2027-apbn-dan-danantara-jadi-dua-tangan-negara-untuk-dorong-investasi"
     }
   ]
 }
