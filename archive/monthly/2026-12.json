@@ -1,21 +1,21 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-16T15:03:06.520529",
+  "generated_at": "2026-12-16T22:53:16.628307",
   "party_counts_7d": {
-    "Gerindra": 19,
+    "Gerindra": 21,
     "PDI-P": 9,
-    "Golkar": 14,
+    "Golkar": 16,
     "NasDem": 5,
-    "PKB": 35,
-    "PKS": 2,
+    "PKB": 36,
+    "PKS": 3,
     "Demokrat": 2
   },
   "party_counts_30d": {
-    "Gerindra": 60,
+    "Gerindra": 61,
     "PDI-P": 70,
-    "Golkar": 83,
+    "Golkar": 84,
     "NasDem": 31,
-    "PKB": 76,
+    "PKB": 77,
     "PKS": 26,
     "PAN": 8,
     "Demokrat": 24
@@ -28,18 +28,18 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 14,
+    "BPK Sabang": 15,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 76,
-    "perdagangan": 24,
-    "investasi": 37,
-    "ekspor": 4,
-    "umkm": 21,
+    "bumn": 78,
+    "perdagangan": 22,
+    "investasi": 36,
+    "ekspor": 3,
+    "umkm": 20,
     "koperasi": 49,
-    "danantara": 53,
+    "danantara": 54,
     "kartel-monopoli": 11,
     "merger-akuisisi": 6,
     "impor": 8
@@ -47,7 +47,7 @@
   "member_counts_30d": {
     "Andre Rosiade": 20,
     "Muhammad Husein Fadlulloh": 9,
-    "Mulan Jameela": 6,
+    "Mulan Jameela": 7,
     "Kawendra Lukistian": 11,
     "Unru Baso": 2,
     "Mulyadi": 12,
@@ -61,13 +61,13 @@
     "Budi Sulistyono": 2,
     "Totok Hedi Santosa": 6,
     "Nurdin Halid": 20,
-    "Gde Sumarjaya Linggih": 16,
+    "Gde Sumarjaya Linggih": 17,
     "Ahmad Labib": 15,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 10,
     "Firnando Hadityo Ganinduto": 14,
-    "Rizki Faisal": 4,
-    "Muhammad Sarmuji": 2,
+    "Rizki Faisal": 5,
+    "Muhammad Sarmuji": 1,
     "Rachmat Gobel": 9,
     "Asep Wahyuwijaya": 10,
     "I Nengah Senantara": 3,
@@ -75,7 +75,7 @@
     "Rudi Hartono Bangun": 4,
     "Subardi": 3,
     "Anggia Erma Rini": 20,
-    "Rivqy Abdul Halim": 16,
+    "Rivqy Abdul Halim": 17,
     "Nasim Khan": 20,
     "Ida Fauziyah": 16,
     "Imas Aan Ubudiah": 4,
@@ -90,13 +90,48 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 48,
+    "Perdagangan": 47,
     "Koperasi/UMKM": 66,
-    "Konflik Publik": 3,
     "Kinerja BUMN": 8,
-    "Hukum/Audit": 12
+    "Hukum/Audit": 12,
+    "Konflik Publik": 1
   },
   "top_headlines": [
+    {
+      "title": "Bupati Zulkarnain Serahkan Aspirasi Tananahu kepada BP BUMN dan Danantara - Liputan Malteng",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 16 Dec 2026 21:30:11 GMT",
+      "link": "https://malteng.liputan.co.id/article_read/bupati-zulkarnain-serahkan-aspirasi-tananahu-kepad1797456513"
+    },
+    {
+      "title": "Kemendag Hubungkan 1.464 Pelaku Usaha dengan Buyer Internasional, Transaksi Capai USD 364,72 Juta - Vibizmedia.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 16 Dec 2026 17:45:29 GMT",
+      "link": "https://www.vibizmedia.com/index.php/2026/12/16/kemendag-hubungkan-1-464-pelaku-usaha-dengan-buyer-internasional-transaksi-capai-usd-36472-juta/"
+    },
+    {
+      "title": "Konsumsi Teh Tinggi Tapi Margin Tipis, Mulan Jameela Minta BUMN Ubah Strategi Nilai Tambah - DPR RI",
+      "entity": "Mulan Jameela",
+      "kind": "anggota",
+      "published": "Wed, 16 Dec 2026 16:18:32 GMT",
+      "link": "https://www.dpr.go.id/kegiatan-dpr/berita/Konsumsi-Teh-Tinggi-Tapi-Margin-Tipis-Mulan-Jameela-Minta-BUMN-Ubah-Strategi-Nilai-Tambah-71848"
+    },
+    {
+      "title": "Anggota Komisi XI DPR Amin Ak: Penguatan Rupiah Tak Cukup dengan Menaikkan Suku Bunga - Fraksi PKS",
+      "entity": "Amin Ak.",
+      "kind": "anggota",
+      "published": "Wed, 16 Dec 2026 15:47:52 GMT",
+      "link": "https://fraksi.pks.id/2026/12/16/anggota-komisi-xi-dpr-amin-ak-penguatan-rupiah-tak-cukup-dengan-menaikkan-suku-bunga/"
+    },
+    {
+      "title": "Harga di Atas HET, Kemendag Kirim 27 Kontainer Minyakita ke Indonesia Timur - www.agrofarm.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 16 Dec 2026 15:20:59 GMT",
+      "link": "http://www.agrofarm.co.id/2026/12/harga-di-atas-het-kemendag-kirim-27-kontainer-minyakita-ke-indonesia-timur/"
+    },
     {
       "title": "Kementerian Perindustrian dan Perdagangan telah menghapus peraturan organisasi dan operasional dari tiga perusahaan milik negara sepenuhnya. - Vietnam.vn",
       "entity": "Kementerian Perdagangan",
@@ -165,42 +200,7 @@
       "entity": "BPKN",
       "kind": "lembaga",
       "published": "Wed, 16 Dec 2026 10:07:31 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd3RrOXltbWxvalpxeGUtY2lnQ0RvRFZ2TW00U3Y3Y1hBcUMySFlXVGlWRUlEdFE4YmFicnBiM2NpbWpFay1hRC1USE5FVjJhODI1RjVYZURKZ1R2UVF1WjRGWTFvZmJtdkhiZlRia3R1b1pqUTFZWjNFaGVrOE1xOHZNc1FhUWdzMGY1a01udVNuNXJtZWZ5WVdoODRoOXVlU1B6WXJSY0t4Zk3SAasBQVVfeXFMTnd0azl5bW1sb2pacXhlLWNpZ0NEb0RWdk1tNFN2N2NYQXFDMkhZV1RpVkVJRHRROGJhYnJwYjNjaW1qRWstYUQtVEhORVYyYTgyNUY1WGVESmdUdlFRdVo0Rlkxb2ZibXZIYmZUYmt0dW9aalExWVozRWhlazhNcTh2TXNRYVFnczBmNWtNbnVTbjVybWVmeVlXaDg0aDl1ZVNQellyUmNLeGZN?oc=5"
-    },
-    {
-      "title": "529 Aduan Konsumen Ditangani, BPKN Berhasil Pulihkan Rp10, 55 Miliar di Catatan Akhir Tahun 2026 - RadarOnline.id",
-      "entity": "BPKN",
-      "kind": "lembaga",
-      "published": "Wed, 16 Dec 2026 10:03:22 GMT",
-      "link": "https://www.radaronline.id/2026/12/16/529-aduan-konsumen-ditangani-bpkn-berhasil-pulihkan-rp10-55-miliar-di-catatan-akhir-tahun-2026/"
-    },
-    {
-      "title": "Reforma Agraria Jangan Jadi Beban BUMN, Ida Fauziyah Minta Perhutani dan PTPN Dampingi Warga Kelola Aset - Radarbangsa.com",
-      "entity": "Ida Fauziyah",
-      "kind": "anggota",
-      "published": "Wed, 16 Dec 2026 10:02:00 GMT",
-      "link": "https://www.radarbangsa.com/news/64380/reforma-agraria-jangan-jadi-beban-bumn-ida-fauziyah-minta-perhutani-dan-ptpn-dampingi-warga-kelola-aset"
-    },
-    {
-      "title": "Jelang Natal dan Tahun Baru, Kemendag Kirim Puluhan Kontainer Minyakita ke Indonesia Timur - Kompas.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Wed, 16 Dec 2026 09:49:03 GMT",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLUFxdzlMSW9tdVUtU2hOV25qZWFjVF9ydVNrTEw3UVd2ZWx3UnBlaGctTzMtYmhzZ09mRWVVdC1HeDhZYnNJTUV1MExic1g1RWFkeV9WVjdFbU9TMjE3el9MUXNmMXhfWXE5aHdITGFFc1EyQXlzQ1c5bHJTREIzUmhRTHRfdVlHZmFhV1VyVnJzUnFtcVE?oc=5"
-    },
-    {
-      "title": "Zulhas Ajak Publik Pantau Operasional Kopdes Merah Putih Lewat Simkopdes - detikNews",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 16 Dec 2026 09:32:25 GMT",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGI2Q3VibTNLWnMySjNrejFwZV9EeldGWE1kdzVjNWdicnNld2ktaHp2RElJVXA2X1I2LURLQ0swaEswTkpTb1lBeVFlbmc1MUNDOXd6MzVCUmc2Y2xEc09nZUd5dHM2QlA1bHZhdm1VZk9VM1Yzamp3UzBUaDdKYmlwWk04OXZZelN6NWFUa2ZVSk4yOFBTaXFlbmJmX0lndVlURDI3TERKT05PWGJXMm9R0gG3AUFVX3lxTE5EeEd0bFM0Zk5DZnVtTE1ieXZueTBsVkdmSHRtZW5jaHY1RUJLQTJDMjk0WEVMU3VfeUZLMFc1TldsZjIzVUpWSUlJaDVnQjMzLUdfODJwYnJnc0hmNmlITWs5TFEzVmpRalZsU0lPMWtIQjdhOXgzSXB2NDZNWHB6SFd3TVRjNWc1Z0IyalRlRnJZWVJnNkZNMjdrcE1aUXVCMXRCMXFMbzU3azNaWEZMSDhVZWVSVQ?oc=5"
-    },
-    {
-      "title": "Kemenkop Catat 32.235 KDKMP Rampung Dibangun - SinPo.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 16 Dec 2026 09:10:00 GMT",
-      "link": "https://tv.sinpo.id/detail/kemenkop-catat-32-235-kdkmp-rampung-dibangun"
+      "link": "https://m.antaranews.com/amp/berita/5924090/bpkn-ri-pulihkan-kerugian-konsumen-rp1055-miliar-sepanjang-2026"
     }
   ]
 }
