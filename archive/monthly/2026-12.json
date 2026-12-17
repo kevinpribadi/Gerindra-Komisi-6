@@ -1,20 +1,20 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-17T09:35:15.918936",
+  "generated_at": "2026-12-17T16:16:05.120858",
   "party_counts_7d": {
-    "Gerindra": 23,
-    "PDI-P": 9,
+    "Gerindra": 24,
+    "PDI-P": 10,
     "Golkar": 22,
-    "NasDem": 7,
-    "PKB": 39,
+    "NasDem": 8,
+    "PKB": 40,
     "PKS": 5,
     "Demokrat": 2
   },
   "party_counts_30d": {
     "Gerindra": 61,
     "PDI-P": 69,
-    "Golkar": 88,
-    "NasDem": 32,
+    "Golkar": 89,
+    "NasDem": 33,
     "PKB": 77,
     "PKS": 26,
     "PAN": 8,
@@ -28,27 +28,27 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 15,
+    "BPK Sabang": 16,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
     "bumn": 82,
-    "perdagangan": 21,
+    "perdagangan": 20,
     "investasi": 39,
-    "ekspor": 3,
-    "umkm": 20,
+    "umkm": 22,
     "koperasi": 46,
-    "danantara": 55,
-    "kartel-monopoli": 9,
-    "merger-akuisisi": 5,
-    "impor": 8
+    "danantara": 54,
+    "kartel-monopoli": 13,
+    "merger-akuisisi": 8,
+    "impor": 8,
+    "ekspor": 2
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
-    "Muhammad Husein Fadlulloh": 9,
+    "Muhammad Husein Fadlulloh": 8,
     "Mulan Jameela": 7,
-    "Kawendra Lukistian": 11,
+    "Kawendra Lukistian": 12,
     "Unru Baso": 2,
     "Mulyadi": 12,
     "Adisatrya Suryo Sulisto": 4,
@@ -57,11 +57,11 @@
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 3,
     "Sadarestuwati": 7,
-    "Ida Nurlaela": 4,
-    "Budi Sulistyono": 2,
+    "Ida Nurlaela": 3,
+    "Budi Sulistyono": 3,
     "Totok Hedi Santosa": 6,
     "Nurdin Halid": 20,
-    "Gde Sumarjaya Linggih": 16,
+    "Gde Sumarjaya Linggih": 17,
     "Ahmad Labib": 15,
     "Sarifah Suraidah": 3,
     "Doni Akbar": 11,
@@ -69,7 +69,7 @@
     "Rizki Faisal": 6,
     "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
-    "I Nengah Senantara": 4,
+    "I Nengah Senantara": 5,
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 3,
     "Subardi": 3,
@@ -89,117 +89,117 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 51,
     "Koperasi/UMKM": 64,
+    "Perdagangan": 46,
     "Kinerja BUMN": 10,
-    "Hukum/Audit": 11,
+    "Hukum/Audit": 9,
     "Konflik Publik": 1
   },
   "top_headlines": [
     {
-      "title": "BUMN Bukan Hanya soal Bisnis, Firnando Ganinduto Minta Talenta Lokal Diberi Kesempatan Memimpin - Golkarpedia",
-      "entity": "Firnando Hadityo Ganinduto",
-      "kind": "anggota",
-      "published": "Thu, 17 Dec 2026 09:31:13 GMT",
-      "link": "https://golkarpedia.com/bumn-bukan-hanya-soal-bisnis-firnando-ganinduto-minta-talenta-lokal-diberi-kesempatan-memimpin/"
-    },
-    {
-      "title": "Pengembangan Agrowisata BUMN, Doni Akbar Ingatkan Jangan Abaikan Kelestarian Lingkungan - Kabarpolitik.com",
-      "entity": "Doni Akbar",
-      "kind": "anggota",
-      "published": "Thu, 17 Dec 2026 09:11:39 GMT",
-      "link": "https://kabarpolitik.com/pengembangan-agrowisata-bumn-doni-akbar-ingatkan-jangan-abaikan-kelestarian-lingkungan/"
-    },
-    {
-      "title": "52 Kapal Pertamina Dialihkan ke Arnantara, Konsolidasi Armada BUMN Dipercepat - indoposco.id",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Thu, 17 Dec 2026 09:06:26 GMT",
-      "link": "https://indoposco.id/2026/12/17/52-kapal-pertamina-dialihkan-ke-arnantara-konsolidasi-armada-bumn-dipercepat/"
-    },
-    {
-      "title": "Jelang Nataru, KPPU Waspadai Lonjakan Harga Cabai dan Beras di Medan - Waspada.id",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Thu, 17 Dec 2026 08:50:00 GMT",
-      "link": "https://www.waspada.id/berita/jelang-nataru-kppu-waspadai-lonjakan-harga-cabai-dan-beras-di-medan"
-    },
-    {
-      "title": "KPPU Kanwil I Pantau Harga Bapokting Jelang Nataru - Seputar Sumut",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Thu, 17 Dec 2026 08:29:40 GMT",
-      "link": "https://www.seputarsumut.com/berita/kppu-kanwil-i-pantau-harga-bapokting-jelang-nataru/"
-    },
-    {
-      "title": "Reforma Agraria Jangan Jadi Beban BUMN, Ida Fauziyah Minta Perhutani dan PTPN Dampingi Warga Kelola Aset - Kabarpolitik.com",
-      "entity": "Ida Fauziyah",
-      "kind": "anggota",
-      "published": "Thu, 17 Dec 2026 08:20:48 GMT",
-      "link": "https://kabarpolitik.com/reforma-agraria-jangan-jadi-beban-bumn-ida-fauziyah-minta-perhutani-dan-ptpn-dampingi-warga-kelola-aset/"
-    },
-    {
-      "title": "Rizki Faisal Dukung Kajian Perppu Persidangan Anak, Tekankan Keseimbangan Perlindungan dan Hak Korban - Golkarpedia",
-      "entity": "Rizki Faisal",
-      "kind": "anggota",
-      "published": "Thu, 17 Dec 2026 08:19:34 GMT",
-      "link": "https://golkarpedia.com/rizki-faisal-dukung-kajian-perppu-persidangan-anak-tekankan-keseimbangan-perlindungan-dan-hak-korban/"
-    },
-    {
-      "title": "Tanggung Jawab Hukum PT Danantara Investment Management Pasca Pengalihan Saham Seri A Dwiwarna - JurnalPost",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Thu, 17 Dec 2026 07:55:05 GMT",
-      "link": "https://jurnalpost.com/tanggung-jawab-hukum-pt-danantara-investment-management-pasca-pengalihan-saham-seri-a-dwiwarna/100141/"
-    },
-    {
-      "title": "Sidang persekongkolan tender pedestrian Yogya masuk tahap pembuktian usai seluruh terlapor bantah LDP - www.wartajogja.id",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Thu, 17 Dec 2026 07:19:00 GMT",
-      "link": "https://www.wartajogja.id/2026/12/sidang-persekongkolan-tender-pedestrian.html"
-    },
-    {
-      "title": "Kurangi Ketergantungan Asing, Nasim Khan Minta Indonesia Perkuat Kapasitas Pengujian Mineral - Kabarpolitik.com",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Thu, 17 Dec 2026 07:14:14 GMT",
-      "link": "https://kabarpolitik.com/kurangi-ketergantungan-asing-nasim-khan-minta-indonesia-perkuat-kapasitas-pengujian-mineral/"
-    },
-    {
-      "title": "Anggia Erma Rini: Investasi G20 Rp62,5 Triliun Harus Serap Tenaga Kerja Lokal - Kabarpolitik.com",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Thu, 17 Dec 2026 07:09:21 GMT",
-      "link": "https://kabarpolitik.com/anggia-erma-rini-investasi-g20-rp625-triliun-harus-serap-tenaga-kerja-lokal/"
-    },
-    {
-      "title": "BI-Rate Naik Jadi 6,25 Persen, Amin Ak Ingatkan Risiko Pelemahan Sektor Riil dan UMKM - Fraksi PKS",
+      "title": "Soal Kenaikan BI Rate, DPR: Stabilitas Rupiah Jangan Membebani UMKM dan APBN - Beritakota",
       "entity": "Amin Ak.",
       "kind": "anggota",
-      "published": "Thu, 17 Dec 2026 06:42:57 GMT",
-      "link": "https://fraksi.pks.id/2026/12/17/bi-rate-naik-jadi-625-persen-amin-ak-ingatkan-risiko-pelemahan-sektor-riil-dan-umkm/"
+      "published": "Thu, 17 Dec 2026 15:17:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLVpKMVhKMEhGYWhyZXhXNDhxWXJxeDRJeTBlY1FPQTdPNWx3dlZjZzhFdEd0OS1URGlqUEVjNkcwOWN5OFZjRXJmdlFSRFBnVkhOYnRhZFJfakFWdE41VFVwcTVuZWZWcHo1ZFFZZDdfSk1NNGVFM3AzWHREdDVXMVRxMmhsNE4zSUlzc1JXWFFoTXJtTW5oZEdWa0FIUQ?oc=5"
     },
     {
-      "title": "Dukung Program Presiden Prabowo, Kelurahan Ciwaduk Gelar Muskel Pembentukan Koperasi Merah Putih - Berita Cilegon",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Thu, 17 Dec 2026 06:30:22 GMT",
-      "link": "https://berita.cilegon.go.id/baca/Dukung-Program-Presiden-Prabowo,-Kelurahan-Ciwaduk-Gelar-Muskel-Pembentukan-Koperasi-Merah-Putih/20261217/Mjc0NDQ0"
-    },
-    {
-      "title": "Pengurus Dekopinda Kota Cilegon Periode 2026–2031 Resmi Dilantik - Berita Cilegon",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Thu, 17 Dec 2026 06:22:25 GMT",
-      "link": "https://berita.cilegon.go.id/baca/Pengurus-Dekopinda-Kota-Cilegon-Periode-2026%E2%80%932031-Resmi-Dilantik/20261217/Mjk5MTUy"
-    },
-    {
-      "title": "KPPU Hentikan Perkara Distribusi LPG di Tegal - DetikNews.ID",
+      "title": "KPPU Perketat Pengawasan Persaingan Usaha pada 2027 - شبكة تواصل الإخبارية",
       "entity": "KPPU",
       "kind": "lembaga",
-      "published": "Thu, 17 Dec 2026 06:19:25 GMT",
-      "link": "https://detiknews.id/kriminal-hukum/kppu-hentikan-perkara-distribusi-lpg-di-tegal/"
+      "published": "Thu, 17 Dec 2026 14:48:33 GMT",
+      "link": "https://twaslnews1.twaslnews.com/9788164/"
+    },
+    {
+      "title": "DPR Soroti Rencana Merger Pelita Air-Garuda, Budi Sulistyono Tekankan Penyehatan Perusahaan - Ruang Politik",
+      "entity": "Budi Sulistyono",
+      "kind": "anggota",
+      "published": "Thu, 17 Dec 2026 14:19:34 GMT",
+      "link": "https://ruangpolitik.com/2026/12/17/dpr-soroti-rencana-merger-pelita-air-garuda-budi-sulistyono-tekankan-penyehatan-perusahaan/"
+    },
+    {
+      "title": "Foto : KPPU Perkuat Pengawasan Persaingan Usaha pada 2027, Sasar Tender hingga Platform Digital Halaman 1 - Kompas.com",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 13:54:37 GMT",
+      "link": "https://money.kompas.com/image/2026/12/17/204704426/kppu-perkuat-pengawasan-persaingan-usaha-pada-2027-sasar-tender-hingga?page=1"
+    },
+    {
+      "title": "KPPU Perketat Pengawasan Persaingan Usaha pada 2027 - cwibc.co.id",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 13:49:01 GMT",
+      "link": "https://cwibc.co.id/kppu-pengawasan-persaingan-usaha"
+    },
+    {
+      "title": "KPPU Perkuat Pengawasan Persaingan Usaha pada 2027, Sasar Tender hingga Platform Digital - Kompas.com",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 13:47:00 GMT",
+      "link": "https://money.kompas.com/read/2026/12/17/204704426/kppu-perkuat-pengawasan-persaingan-usaha-pada-2027-sasar-tender-hingga?page=all"
+    },
+    {
+      "title": "KPPU Perkuat Pengawasan Merger untuk Jaga Persaingan Usaha di Sektor Pertambangan - Media Nikel Indonesia",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 13:39:03 GMT",
+      "link": "https://nikel.co.id/2026/12/17/kppu-perkuat-pengawasan-merger-untuk-jaga-persaingan-usaha-di-sektor-pertambangan/"
+    },
+    {
+      "title": "KPPU Minta Perusahaan Konsultasikan Merger untuk Cegah Praktik Persaingan Tidak Sehat - Media Nikel Indonesia",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 13:38:08 GMT",
+      "link": "https://nikel.co.id/2026/12/17/kppu-minta-perusahaan-konsultasikan-merger-untuk-cegah-praktik-persaingan-tidak-sehat/"
+    },
+    {
+      "title": "UMKM Waswas Produk China Serbu Online Shop RI, Ini Respons Kemendag - CNN Indonesia",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 13:09:53 GMT",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261217132932-92-1440005/umkm-waswas-produk-china-serbu-online-shop-ri-ini-respons-kemendag"
+    },
+    {
+      "title": "Integrasi Data Ditjen Daglu dan Ditjen Bea Cukai Optimalkan Perdagangan Luar Negeri - Kompas.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 12:27:00 GMT",
+      "link": "https://nasional.kompas.com/read/2026/12/17/19270261/integrasi-data-ditjen-daglu-dan-ditjen-bea-cukai-optimalkan-perdagangan-luar?page=all&utm_source=Google&utm_medium=Newstand&utm_campaign=partner"
+    },
+    {
+      "title": "KPPU Perketat Pengawasan Persaingan Usaha pada 2027, Bidik Tender dan Ekonomi Digital - kabarpublik",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 12:09:43 GMT",
+      "link": "https://kabarpublik.id/kppu-perketat-pengawasan-persaingan-usaha-pada-2027-bidik-tender-dan-ekonomi-digital/2026/12/17/"
+    },
+    {
+      "title": "KPPU fokus awasi tender, ekonomi digital, dan hilirisasi pada tahun 2027 - ANTARA News",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 12:07:06 GMT",
+      "link": "https://m.antaranews.com/amp/berita/5926085/kppu-fokus-awasi-tender-ekonomi-digital-dan-hilirisasi-pada-tahun-2027"
+    },
+    {
+      "title": "KPPU Waspadai Dominasi Platform Digital dan Kartel Tender pada 2027, Pengawasan Diperketat - Gerbang Kaltim",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 12:04:22 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT0RqdXgwQXBBOFhYZXhNSmlNWnRyOWRWSWRHZTI0OUxHclJ0aDhDLWM4SGtkS0pyZV81ZmVHOF90TE5UalJTU2lvR0J1aGlPankzbVJkLWhXTy1GZVFDcnB5Q21aTEo1OFBPR1RHaFM1UkJLaWVMYm5iSFh0c0QxNWRua2pBVzdBUlpfNjNvT0Nwc3B3VEp2eGxxSFd1VjlqWXVmYjJrQWRCMG1ScVg1S0RGOVlUWE5JYTNIYw?oc=5"
+    },
+    {
+      "title": "Kemendag Desak Komdigi Wajibkan OTA Asing Punya Kantor di RI - Validnews",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 11:38:00 GMT",
+      "link": "https://validnews.id/ekonomi/2026/12/17/kemendag-desak-komdigi-wajibkan-ota-asing-punya-kantor-di-ri-183800962"
+    },
+    {
+      "title": "Nasim Khan: Integrasi Data Jadi Dasar Kebijakan Komoditas Strategis yang Tepat - Media Nikel Indonesia",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Thu, 17 Dec 2026 11:29:18 GMT",
+      "link": "https://nikel.co.id/2026/12/17/nasim-khan-integrasi-data-jadi-dasar-kebijakan-komoditas-strategis-yang-tepat/"
     }
   ]
 }
