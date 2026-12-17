@@ -1,21 +1,21 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-16T22:53:16.628307",
+  "generated_at": "2026-12-17T02:59:35.599686",
   "party_counts_7d": {
     "Gerindra": 21,
     "PDI-P": 9,
-    "Golkar": 16,
-    "NasDem": 5,
-    "PKB": 36,
+    "Golkar": 17,
+    "NasDem": 6,
+    "PKB": 37,
     "PKS": 3,
     "Demokrat": 2
   },
   "party_counts_30d": {
-    "Gerindra": 61,
+    "Gerindra": 60,
     "PDI-P": 70,
-    "Golkar": 84,
+    "Golkar": 85,
     "NasDem": 31,
-    "PKB": 77,
+    "PKB": 78,
     "PKS": 26,
     "PAN": 8,
     "Demokrat": 24
@@ -34,19 +34,19 @@
   },
   "topic_counts_30d": {
     "bumn": 78,
-    "perdagangan": 22,
-    "investasi": 36,
+    "perdagangan": 21,
+    "investasi": 37,
     "ekspor": 3,
     "umkm": 20,
-    "koperasi": 49,
-    "danantara": 54,
+    "koperasi": 48,
+    "danantara": 55,
     "kartel-monopoli": 11,
     "merger-akuisisi": 6,
     "impor": 8
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
-    "Muhammad Husein Fadlulloh": 9,
+    "Muhammad Husein Fadlulloh": 8,
     "Mulan Jameela": 7,
     "Kawendra Lukistian": 11,
     "Unru Baso": 2,
@@ -65,19 +65,18 @@
     "Ahmad Labib": 15,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 10,
-    "Firnando Hadityo Ganinduto": 14,
+    "Firnando Hadityo Ganinduto": 16,
     "Rizki Faisal": 5,
-    "Muhammad Sarmuji": 1,
     "Rachmat Gobel": 9,
     "Asep Wahyuwijaya": 10,
-    "I Nengah Senantara": 3,
+    "I Nengah Senantara": 4,
     "Randi Zulmariadi": 2,
-    "Rudi Hartono Bangun": 4,
+    "Rudi Hartono Bangun": 3,
     "Subardi": 3,
     "Anggia Erma Rini": 20,
     "Rivqy Abdul Halim": 17,
     "Nasim Khan": 20,
-    "Ida Fauziyah": 16,
+    "Ida Fauziyah": 17,
     "Imas Aan Ubudiah": 4,
     "Amin Ak.": 20,
     "Rizal Bawazier": 2,
@@ -90,19 +89,75 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 47,
-    "Koperasi/UMKM": 66,
-    "Kinerja BUMN": 8,
+    "Perdagangan": 50,
+    "Koperasi/UMKM": 65,
+    "Kinerja BUMN": 9,
     "Hukum/Audit": 12,
     "Konflik Publik": 1
   },
   "top_headlines": [
+    {
+      "title": "Perlukah Laporan Keuangan Danantara dan LKPP Digabung? - Tirto.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 02:00:00 GMT",
+      "link": "https://tirto.id/perlukah-laporan-keuangan-danantara-dan-lkpp-digabung-ieTQ"
+    },
+    {
+      "title": "Reforma Agraria, Ida Fauziyah: Perhutani dan PTPN Harus Perkuat Ekonomi Rakyat - FPKB DPR RI",
+      "entity": "Ida Fauziyah",
+      "kind": "anggota",
+      "published": "Thu, 17 Dec 2026 01:43:25 GMT",
+      "link": "https://www.fraksipkb.com/2026/12/17/reforma-agraria-ida-fauziyah-perhutani-dan-ptpn-harus-perkuat-ekonomi-rakyat/"
+    },
+    {
+      "title": "Cegah Gangguan Pasokan Minyak Goreng Jelang Nataru, Kemendag Optimalkan Tol Laut - InfoPublik",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 01:34:00 GMT",
+      "link": "https://infopublik.id/kategori/nataru-2026/1001768/cegah-gangguan-pasokan-minyak-goreng-jelang-nataru-kemendag-optimalkan-tol-laut"
+    },
+    {
+      "title": "Komisi VI DPR RI dan PLN UP3 Bali Utara Perkuat Edukasi Kelistrikan bagi Warga Desa Bengkala - 14 Ink Tattoo Seminyak Bali",
+      "entity": "I Nengah Senantara",
+      "kind": "anggota",
+      "published": "Thu, 17 Dec 2026 00:58:00 GMT",
+      "link": "https://balijani.id/komisi-vi-dpr-ri-dan-pln-up3-bali-utara-perkuat-edukasi-kelistrikan-bagi-warga-desa-bengkala/"
+    },
+    {
+      "title": "Harga MINYAKITA di Indonesia Timur Masih di Atas HET, Kemendag Kirim 27 Kontainer - شبكة تواصل الإخبارية",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 00:53:07 GMT",
+      "link": "https://twaslnews1.twaslnews.com/9738485/"
+    },
+    {
+      "title": "Jelang Nataru 2026, Kemendag Kirim 27 Kontainer MINYAKITA ke Wilayah Indonesia Timur - InfoSAWIT",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 00:44:05 GMT",
+      "link": "https://www.infosawit.com/2026/12/17/jelang-nataru-2026-kemendag-kirim-27-kontainer-minyakita-ke-wilayah-indonesia-timur/"
+    },
+    {
+      "title": "Harga Migor Di Atas HET 27 Kontainer MinyaKita Dikirim Ke Wilayah Timur - RM.ID",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 16 Dec 2026 23:30:00 GMT",
+      "link": "https://rm.id/baca-berita/ekonomi-bisnis/339185/harga-migor-di-atas-het-27-kontainer-minyakita-dikirim-ke-wilayah-timur"
+    },
     {
       "title": "Bupati Zulkarnain Serahkan Aspirasi Tananahu kepada BP BUMN dan Danantara - Liputan Malteng",
       "entity": "Badan Pengaturan BUMN",
       "kind": "lembaga",
       "published": "Wed, 16 Dec 2026 21:30:11 GMT",
       "link": "https://malteng.liputan.co.id/article_read/bupati-zulkarnain-serahkan-aspirasi-tananahu-kepad1797456513"
+    },
+    {
+      "title": "Kemenkop Catat 32.235 KDKMP Rampung Dibangun, WNA Diduga Hipnotis Pemilik Toko HP | Ruang Redaksi - SinPo.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 16 Dec 2026 18:00:00 GMT",
+      "link": "https://tv.sinpo.id/detail/kemenkop-catat-32-235-kdkmp-rampung-dibangun-wna-diduga-hipnotis-pemilik-toko-hp-ruang-redaksi"
     },
     {
       "title": "Kemendag Hubungkan 1.464 Pelaku Usaha dengan Buyer Internasional, Transaksi Capai USD 364,72 Juta - Vibizmedia.com",
@@ -145,62 +200,6 @@
       "kind": "lembaga",
       "published": "Wed, 16 Dec 2026 13:16:35 GMT",
       "link": "https://twaslnews1.twaslnews.com/9692527/"
-    },
-    {
-      "title": "Kemendag Turunkan HPE Emas 15 Desember 2026 - شبكة تواصل الإخبارية",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Wed, 16 Dec 2026 13:10:35 GMT",
-      "link": "https://twaslnews1.twaslnews.com/9692040/"
-    },
-    {
-      "title": "Wamenkop: KSP Nasari layak terima pengharapan tata kelola terbaik - ANTARA News",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 16 Dec 2026 12:54:10 GMT",
-      "link": "https://www.antaranews.com/berita/5924477/wamenkop-ksp-nasari-layak-terima-pengharapan-tata-kelola-terbaik"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Dorong Transparansi Anggaran Desa, Pemerintah Diminta Berani Evaluasi Kebijakan - gesuri.id",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Wed, 16 Dec 2026 12:30:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-dorong-transparansi-anggaran-desa-pemerintah-diminta-berani-evaluasi-kebijakan-b2qgfZbkmk"
-    },
-    {
-      "title": "Menkop Siap Bangun Koperasi yang Inovatif dan Dekat Generasi Muda - pasardana.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 16 Dec 2026 11:49:00 GMT",
-      "link": "https://pasardana.id/news/2026/12/16/menkop-siap-bangun-koperasi-yang-inovatif-dan-dekat-generasi-muda"
-    },
-    {
-      "title": "BPKN soroti pelindungan kuota internet dan perdagangan via daring - ANTARA News",
-      "entity": "BPKN",
-      "kind": "lembaga",
-      "published": "Wed, 16 Dec 2026 11:41:52 GMT",
-      "link": "https://www.antaranews.com/berita/5924273/bpkn-soroti-pelindungan-kuota-internet-dan-perdagangan-via-daring"
-    },
-    {
-      "title": "Win Bernadino: Jika Andre Rosiade Mundur, Semen Padang FC Terancam Bubar - kumparan.com - Kumparan.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Wed, 16 Dec 2026 11:36:00 GMT",
-      "link": "https://kumparan.com/kumparannews/win-bernadino-jika-andre-rosiade-mundur-semen-padang-fc-terancam-bubar-28mClfbOLAr"
-    },
-    {
-      "title": "Buka Musda Dekopinda, Bupati Bantaeng Tekankan Kolaborasi Majukan Gerakan Koperasi - Bukamatanews.id",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Wed, 16 Dec 2026 10:31:00 GMT",
-      "link": "https://bukamatanews.id/read/2026/12/16/buka-musda-dekopinda-bupati-bantaeng-tekankan-kolaborasi-majukan-gerakan-koperasi"
-    },
-    {
-      "title": "BPKN RI pulihkan kerugian konsumen Rp10,55 miliar sepanjang 2026 - ANTARA News",
-      "entity": "BPKN",
-      "kind": "lembaga",
-      "published": "Wed, 16 Dec 2026 10:07:31 GMT",
-      "link": "https://m.antaranews.com/amp/berita/5924090/bpkn-ri-pulihkan-kerugian-konsumen-rp1055-miliar-sepanjang-2026"
     }
   ]
 }
