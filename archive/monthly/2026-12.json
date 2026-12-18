@@ -1,22 +1,22 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-18T06:12:52.034945",
+  "generated_at": "2026-12-18T13:38:16.932364",
   "party_counts_7d": {
     "Gerindra": 29,
-    "PDI-P": 15,
-    "Golkar": 26,
-    "NasDem": 8,
+    "PDI-P": 12,
+    "Golkar": 27,
+    "NasDem": 9,
     "PKB": 41,
-    "PKS": 10,
-    "Demokrat": 2
+    "PKS": 11,
+    "Demokrat": 1
   },
   "party_counts_30d": {
     "Gerindra": 65,
-    "PDI-P": 73,
+    "PDI-P": 72,
     "Golkar": 93,
-    "NasDem": 33,
-    "PKB": 76,
-    "PKS": 29,
+    "NasDem": 34,
+    "PKB": 75,
+    "PKS": 30,
     "PAN": 8,
     "Demokrat": 24
   },
@@ -28,21 +28,22 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 16,
+    "BPK Sabang": 17,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 84,
-    "perdagangan": 18,
-    "investasi": 37,
-    "ekspor": 3,
+    "bumn": 88,
+    "perdagangan": 20,
+    "investasi": 35,
+    "ekspor": 5,
     "umkm": 30,
-    "koperasi": 48,
-    "danantara": 55,
-    "kartel-monopoli": 16,
-    "merger-akuisisi": 9,
-    "impor": 5
+    "impor": 6,
+    "koperasi": 46,
+    "danantara": 56,
+    "ipo": 1,
+    "kartel-monopoli": 17,
+    "merger-akuisisi": 9
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
@@ -58,28 +59,28 @@
     "I Gusti Ngurah Kesuma Kelakan": 3,
     "Sadarestuwati": 7,
     "Ida Nurlaela": 3,
-    "Budi Sulistyono": 4,
+    "Budi Sulistyono": 3,
     "Totok Hedi Santosa": 6,
     "Nurdin Halid": 20,
     "Gde Sumarjaya Linggih": 19,
     "Ahmad Labib": 15,
-    "Sarifah Suraidah": 3,
+    "Sarifah Suraidah": 2,
     "Doni Akbar": 11,
-    "Firnando Hadityo Ganinduto": 18,
+    "Firnando Hadityo Ganinduto": 19,
     "Rizki Faisal": 7,
     "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
-    "I Nengah Senantara": 5,
+    "I Nengah Senantara": 6,
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 3,
     "Subardi": 3,
     "Anggia Erma Rini": 20,
     "Rivqy Abdul Halim": 14,
     "Nasim Khan": 20,
-    "Ida Fauziyah": 18,
+    "Ida Fauziyah": 17,
     "Imas Aan Ubudiah": 4,
     "Amin Ak.": 20,
-    "Rizal Bawazier": 4,
+    "Rizal Bawazier": 5,
     "Ghufran": 1,
     "Ismail": 4,
     "Abdul Hakim Bafagih": 2,
@@ -89,116 +90,116 @@
   },
   "early_warning_counts": {
     "Perdagangan": 38,
-    "Koperasi/UMKM": 75,
+    "Koperasi/UMKM": 73,
     "Hukum/Audit": 8,
     "Kinerja BUMN": 9,
     "Konflik Publik": 1
   },
   "top_headlines": [
     {
-      "title": "DPR Minta Pembatasan Truk Nataru Disosialisasikan Lebih Awal - jurnas.com",
+      "title": "Danantara dan Telkom Susun Peta Jalan Penguatan Industri Satelit Nasional - jatengpos.co.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 13:12:28 GMT",
+      "link": "https://jatengpos.co.id/ekonomi/2026/12/18/danantara-dan-telkom-susun-peta-jalan-penguatan-industri-satelit-nasional/"
+    },
+    {
+      "title": "Menteri PKP dan BP BUMN Kawal Penyelesaian Apartemen LRT City Ciracas, 2.400 Konsumen Jadi Prioritas - Siaga Indonesia",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 13:03:00 GMT",
+      "link": "https://siagaindonesia.id/menteri-pkp-dan-bp-bumn-kawal-penyelesaian-apartemen-lrt-city-ciracas-2-400-konsumen-jadi-prioritas"
+    },
+    {
+      "title": "Jelang Nataru, Darmadi Durianto Minta Pemerintah Umumkan Jadwal Pembatasan Truk Lebih Awal - gesuri.id",
       "entity": "Darmadi Durianto",
       "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 05:45:00 GMT",
-      "link": "https://www.jurnas.com/warta-dpr/3071503/dpr-minta-pembatasan-truk-nataru-disosialisasikan-lebih-awal/"
+      "published": "Fri, 18 Dec 2026 13:03:00 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/jelang-nataru-darmadi-durianto-minta-pemerintah-umumkan-jadwal-pembatasan-truk-lebih-awal-b2qghZbkoA"
     },
     {
-      "title": "Januari-November: 3.207 Aduan Konsumen Masuk ke Kemendag - TopBusiness.id",
+      "title": "Kemendag Fasilitasi Delapan Eksportir Furnitur Tembus Pasar Korea Selatan - Validnews",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 05:26:00 GMT",
-      "link": "https://www.topbusiness.id/142526/januari-november3-207-aduan-konsumen-masuk-ke-kemendag.html"
+      "published": "Fri, 18 Dec 2026 13:00:00 GMT",
+      "link": "https://www.validnews.id/ekonomi/2026/12/18/kemendag-fasilitasi-delapan-eksportir-furnitur-tembus-pasar-korea-selatan-200000044"
     },
     {
-      "title": "Nasim Khan Minta Pesta Diskon Akhir Tahun Harus Produk Lokal dan Lindungi Konsumen - Harian Bhirawa",
-      "entity": "Nasim Khan",
+      "title": "Komisi VI DPR RI Bersama PLN Perkuat Edukasi Kelistrikan bagi Masyarakat Desa Bengkala - atnews.id",
+      "entity": "I Nengah Senantara",
       "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 04:54:16 GMT",
-      "link": "https://harianbhirawa.co.id/nasim-khan-minta-pesta-diskon-akhir-tahun-harus-produk-lokal-dan-lindungi-konsumen/"
+      "published": "Fri, 18 Dec 2026 12:54:54 GMT",
+      "link": "https://atnews.id/portal/news/36529/"
     },
     {
-      "title": "Andre Rosiade Pastikan BIM Siap Hadapi Nataru, Puji Hasil Renovasi Terminal - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 04:47:26 GMT",
-      "link": "https://news.detik.com/berita/d-8803458/andre-rosiade-pastikan-bim-siap-hadapi-nataru-puji-hasil-renovasi-terminal"
+      "title": "BP BUMN Minta BSI Percepat Pertumbuhan Bisnis, Tingkatkan DPK dan Jumlah Nasabah - Iconomics",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 11:45:04 GMT",
+      "link": "https://www.theiconomics.com/art-of-execution/bp-bumn-minta-bsi-percepat-pertumbuhan-bisnis-tingkatkan-dpk-dan-jumlah-nasabah/"
     },
     {
-      "title": "Darmadi Durianto Minta Pemerintah Pastikan Distribusi Logistik Lancar Selama Nataru 2026/2027 - SketsIndo",
+      "title": "BPKN Soroti Pelindungan Kuota Internet dan Perdagangan Via Daring - Arah Kata",
+      "entity": "BPKN",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 11:44:25 GMT",
+      "link": "https://arahkata.pikiran-rakyat.com/hukrim/pr-12810620337/bpkn-soroti-pelindungan-kuota-internet-dan-perdagangan-via-daring"
+    },
+    {
+      "title": "Danantara Indonesia dan Telkom Perkuat Peta Jalan Industri Satelit Nasional - Ipol.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 11:17:35 GMT",
+      "link": "https://ipol.id/2026/12/danantara-indonesia-dan-telkom-perkuat-peta-jalan-industri-satelit-nasional/"
+    },
+    {
+      "title": "Danantara Pangkas 512 Anak Cucu BUMN, Bisa Hemat dan Cuan Rp22 T - CNBC Indonesia",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 11:07:25 GMT",
+      "link": "https://www.cnbcindonesia.com/market/20261218180424-17-795504/danantara-pangkas-512-anak-cucu-bumn-bisa-hemat-dan-cuan-rp22-t"
+    },
+    {
+      "title": "mokL - waspada.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 11:02:00 GMT",
+      "link": "https://www.waspada.id/berita/danantara-indonesia-dan-telkom-perkuat-peta-jalan-industri-satelit-nasional"
+    },
+    {
+      "title": "BP BUMN dorong BSI perbesar skala bisnis - ANTARA News",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 10:56:30 GMT",
+      "link": "https://m.antaranews.com/amp/berita/5927615/bp-bumn-dorong-bsi-perbesar-skala-bisnis"
+    },
+    {
+      "title": "Kementerian Perdagangan fasilitasi pemda kegiatan ekspor - ANTARA News",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 10:38:42 GMT",
+      "link": "https://m.antaranews.com/amp/berita/5927558/kementerian-perdagangan-fasilitasi-pemda-kegiatan-ekspor"
+    },
+    {
+      "title": "DPR Minta Jadwal Pembatasan Truk Nataru Diumumkan Lebih Awal - katakini.com",
       "entity": "Darmadi Durianto",
       "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 04:45:49 GMT",
-      "link": "https://sketsindonews.com/2026/12/18/darmadi-durianto-minta-pemerintah-pastikan-distribusi-logistik-lancar-selama-nataru-2026-2027/"
+      "published": "Fri, 18 Dec 2026 10:35:00 GMT",
+      "link": "https://katakini.com/info-dpr/3071521/dpr-minta-jadwal-pembatasan-truk-nataru-diumumkan-lebih-awal/"
     },
     {
-      "title": "Live TikTok dari Gudang China Disorot Kemendag - Marketing.co.id",
-      "entity": "Kementerian Perdagangan",
+      "title": "Danantara Indonesia dan Telkom Perkuat Peta Jalan Industri Satelit Nasional - kontan.co.id",
+      "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 03:55:07 GMT",
-      "link": "https://marketing.co.id/live-tiktok-gudang-china-kemendag-umkm/"
+      "published": "Fri, 18 Dec 2026 10:23:47 GMT",
+      "link": "https://industri.kontan.co.id/news/danantara-indonesia-dan-telkom-perkuat-peta-jalan-industri-satelit-nasional"
     },
     {
-      "title": "KPPU Makassar dan TPID gelar operasi pasar di dua pasar tradisional - ANTARA News",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 03:54:30 GMT",
-      "link": "https://www.antaranews.com/berita/5926787/kppu-makassar-dan-tpid-gelar-operasi-pasar-di-dua-pasar-tradisional"
-    },
-    {
-      "title": "DPR Ingatkan BI Rate Tinggi Bisa Hambat Investasi dan Kredit UMKM - Inilah.com",
-      "entity": "Amin Ak.",
+      "title": "Anggia Erma Ingatkan BUMN Jangan Gagap Hadapi Lonjakan Nataru - katakini.com",
+      "entity": "Anggia Erma Rini",
       "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 03:43:00 GMT",
-      "link": "https://www.inilah.com/dpr-ingatkan-bi-rate-tinggi-bisa-hambat-investasi-dan-kredit-umkm"
-    },
-    {
-      "title": "Kemendag Kirim 27 Kontainer MINYAKITA ke Indonesia Timur - Niaga.Asia",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 03:01:50 GMT",
-      "link": "https://www.niaga.asia/kemendag-kirim-27-kontainer-minyakita-ke-indonesia-timur/"
-    },
-    {
-      "title": "KPPU Perketat Pengawasan di 2027, Tender hingga Dominasi Platform Digital Jadi Fokus - kanalsatu.com",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 02:59:00 GMT",
-      "link": "https://kanalsatu.com/id/post/69876/kppu-perketat-pengawasan-di-2027--tender-hingga-dominasi-platform-digital-jadi-fokus"
-    },
-    {
-      "title": "Kemendag Catat 3.207 Aduan Konsumen Sepanjang 2026 - cwibc.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 02:57:00 GMT",
-      "link": "https://cwibc.co.id/kemendag-catat-3207-aduan-konsumen-sepanjang-2026"
-    },
-    {
-      "title": "Kemendag Soroti Rendahnya Pelaporan Perusahaan MLM - Limapagi",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 02:55:51 GMT",
-      "link": "https://www.limapagi.id/kemendag-pelaporan-perusahaan-mlm"
-    },
-    {
-      "title": "Darmadi Durianto: Perusahaan Besar Boleh Tumbuh, tetapi Monopoli dan Kartel Jangan Berkuasa - gesuri.id",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 02:51:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/darmadi-durianto-perusahaan-besar-boleh-tumbuh-tetapi-monopoli-dan-kartel-jangan-berkuasa-b2qghZbkom"
-    },
-    {
-      "title": "Darmadi Durianto: Perusahaan Besar Boleh Tumbuh, tetapi Monopoli dan Kartel Jangan Berkuasa - gesuri.id",
-      "entity": "Darmadi Durianto",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 02:51:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/darmadi-durianto-perusahaan-besar-boleh-tumbuh-tetapi-monopoli-dan-kartel-jangan-berkuasa-b2qghZbkom"
-    },
-    {
-      "title": "Soroti Rencana Merger Pelita Air-Garuda, Budi Sulistyono DPR Tekankan Penyehatan Perusahaan - JPNN.com",
-      "entity": "Budi Sulistyono",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 02:26:18 GMT",
-      "link": "https://www.jpnn.com/news/soroti-rencana-merger-pelita-air-garuda-budi-sulistyono-dpr-tekankan-penyehatan-perusahaan"
+      "published": "Fri, 18 Dec 2026 10:18:22 GMT",
+      "link": "https://www.katakini.com/news/3071520/anggia-erma-ingatkan-bumn-jangan-gagap-hadapi-lonjakan-nataru/"
     }
   ]
 }
