@@ -1,22 +1,22 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-18T13:38:16.932364",
+  "generated_at": "2026-12-18T18:38:13.172562",
   "party_counts_7d": {
     "Gerindra": 29,
     "PDI-P": 12,
-    "Golkar": 27,
-    "NasDem": 9,
+    "Golkar": 26,
+    "NasDem": 10,
     "PKB": 41,
-    "PKS": 11,
+    "PKS": 12,
     "Demokrat": 1
   },
   "party_counts_30d": {
     "Gerindra": 65,
-    "PDI-P": 72,
+    "PDI-P": 73,
     "Golkar": 93,
-    "NasDem": 34,
+    "NasDem": 35,
     "PKB": 75,
-    "PKS": 30,
+    "PKS": 31,
     "PAN": 8,
     "Demokrat": 24
   },
@@ -33,16 +33,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 88,
-    "perdagangan": 20,
-    "investasi": 35,
-    "ekspor": 5,
-    "umkm": 30,
+    "bumn": 86,
+    "perdagangan": 22,
+    "umkm": 32,
+    "ekspor": 7,
     "impor": 6,
     "koperasi": 46,
     "danantara": 56,
     "ipo": 1,
-    "kartel-monopoli": 17,
+    "investasi": 34,
+    "kartel-monopoli": 15,
     "merger-akuisisi": 9
   },
   "member_counts_30d": {
@@ -54,7 +54,7 @@
     "Mulyadi": 12,
     "Adisatrya Suryo Sulisto": 4,
     "Mufti Anam": 11,
-    "Darmadi Durianto": 15,
+    "Darmadi Durianto": 16,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 3,
     "Sadarestuwati": 7,
@@ -70,7 +70,7 @@
     "Rizki Faisal": 7,
     "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
-    "I Nengah Senantara": 6,
+    "I Nengah Senantara": 7,
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 3,
     "Subardi": 3,
@@ -80,7 +80,7 @@
     "Ida Fauziyah": 17,
     "Imas Aan Ubudiah": 4,
     "Amin Ak.": 20,
-    "Rizal Bawazier": 5,
+    "Rizal Bawazier": 6,
     "Ghufran": 1,
     "Ismail": 4,
     "Abdul Hakim Bafagih": 2,
@@ -89,13 +89,41 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 38,
-    "Koperasi/UMKM": 73,
+    "Perdagangan": 40,
+    "Koperasi/UMKM": 74,
     "Hukum/Audit": 8,
-    "Kinerja BUMN": 9,
+    "Kinerja BUMN": 8,
     "Konflik Publik": 1
   },
   "top_headlines": [
+    {
+      "title": "Wali Kota Medan Minta Dukungan Kemendag Fasilitasi UMKM Medan Tembus Pasar Ekspor - edisimedan.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 15:49:34 GMT",
+      "link": "https://edisimedan.com/wali-kota-medan-minta-dukungan-kemendag-fasilitasi-umkm-medan-tembus-pasar-ekspor/"
+    },
+    {
+      "title": "Legislator: BINA harus menjadi meomentum gerakkan perdagangan nasional - Antara News jatim",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Fri, 18 Dec 2026 15:48:17 GMT",
+      "link": "https://jatim.antaranews.com/berita/1132373/legislator-bina-harus-menjadi-meomentum-gerakkan-perdagangan-nasional"
+    },
+    {
+      "title": "83 Ribu Koperasi Merah Putih Gandeng Pesantren Perkuat Ekonomi - Mozaik Islam",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 15:45:00 GMT",
+      "link": "https://mozaik.inilah.com/news/83-ribu-koperasi-merah-putih-gandeng-pesantren-perkuat-ekonomi"
+    },
+    {
+      "title": "KPPU Perketat Pengawasan Usaha 2027, Target Tender hingga AI - Suara Merdeka Surabaya - Suara Merdeka Surabaya",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 14:45:00 GMT",
+      "link": "https://surabaya.suaramerdeka.com/ekonomi/106118058773/kppu-perketat-pengawasan-usaha-2027-target-tender-hingga-ai"
+    },
     {
       "title": "Danantara dan Telkom Susun Peta Jalan Penguatan Industri Satelit Nasional - jatengpos.co.id",
       "entity": "Danantara",
@@ -123,6 +151,13 @@
       "kind": "lembaga",
       "published": "Fri, 18 Dec 2026 13:00:00 GMT",
       "link": "https://www.validnews.id/ekonomi/2026/12/18/kemendag-fasilitasi-delapan-eksportir-furnitur-tembus-pasar-korea-selatan-200000044"
+    },
+    {
+      "title": "Komisi VI DPR RI Bersama PLN Perkuat Edukasi Kelistrikan bagi Masyarakat Desa Bengkala - atnews.id",
+      "entity": "I Nengah Senantara",
+      "kind": "anggota",
+      "published": "Fri, 18 Dec 2026 12:54:54 GMT",
+      "link": "https://www.atnews.id/portal/news/36529/"
     },
     {
       "title": "Komisi VI DPR RI Bersama PLN Perkuat Edukasi Kelistrikan bagi Masyarakat Desa Bengkala - atnews.id",
@@ -165,41 +200,6 @@
       "kind": "lembaga",
       "published": "Fri, 18 Dec 2026 11:02:00 GMT",
       "link": "https://www.waspada.id/berita/danantara-indonesia-dan-telkom-perkuat-peta-jalan-industri-satelit-nasional"
-    },
-    {
-      "title": "BP BUMN dorong BSI perbesar skala bisnis - ANTARA News",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 10:56:30 GMT",
-      "link": "https://m.antaranews.com/amp/berita/5927615/bp-bumn-dorong-bsi-perbesar-skala-bisnis"
-    },
-    {
-      "title": "Kementerian Perdagangan fasilitasi pemda kegiatan ekspor - ANTARA News",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 10:38:42 GMT",
-      "link": "https://m.antaranews.com/amp/berita/5927558/kementerian-perdagangan-fasilitasi-pemda-kegiatan-ekspor"
-    },
-    {
-      "title": "DPR Minta Jadwal Pembatasan Truk Nataru Diumumkan Lebih Awal - katakini.com",
-      "entity": "Darmadi Durianto",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 10:35:00 GMT",
-      "link": "https://katakini.com/info-dpr/3071521/dpr-minta-jadwal-pembatasan-truk-nataru-diumumkan-lebih-awal/"
-    },
-    {
-      "title": "Danantara Indonesia dan Telkom Perkuat Peta Jalan Industri Satelit Nasional - kontan.co.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 10:23:47 GMT",
-      "link": "https://industri.kontan.co.id/news/danantara-indonesia-dan-telkom-perkuat-peta-jalan-industri-satelit-nasional"
-    },
-    {
-      "title": "Anggia Erma Ingatkan BUMN Jangan Gagap Hadapi Lonjakan Nataru - katakini.com",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 10:18:22 GMT",
-      "link": "https://www.katakini.com/news/3071520/anggia-erma-ingatkan-bumn-jangan-gagap-hadapi-lonjakan-nataru/"
     }
   ]
 }
