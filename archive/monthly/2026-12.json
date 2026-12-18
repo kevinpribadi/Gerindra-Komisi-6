@@ -1,12 +1,12 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-18T18:38:13.172562",
+  "generated_at": "2026-12-18T22:37:40.657438",
   "party_counts_7d": {
     "Gerindra": 29,
     "PDI-P": 12,
     "Golkar": 26,
-    "NasDem": 10,
-    "PKB": 41,
+    "NasDem": 11,
+    "PKB": 42,
     "PKS": 12,
     "Demokrat": 1
   },
@@ -14,7 +14,7 @@
     "Gerindra": 65,
     "PDI-P": 73,
     "Golkar": 93,
-    "NasDem": 35,
+    "NasDem": 36,
     "PKB": 75,
     "PKS": 31,
     "PAN": 8,
@@ -33,11 +33,11 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 86,
-    "perdagangan": 22,
-    "umkm": 32,
-    "ekspor": 7,
-    "impor": 6,
+    "bumn": 87,
+    "perdagangan": 23,
+    "umkm": 33,
+    "ekspor": 8,
+    "impor": 7,
     "koperasi": 46,
     "danantara": 56,
     "ipo": 1,
@@ -70,7 +70,7 @@
     "Rizki Faisal": 7,
     "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
-    "I Nengah Senantara": 7,
+    "I Nengah Senantara": 8,
     "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 3,
     "Subardi": 3,
@@ -89,13 +89,20 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 40,
-    "Koperasi/UMKM": 74,
+    "Perdagangan": 42,
+    "Koperasi/UMKM": 75,
     "Hukum/Audit": 8,
     "Kinerja BUMN": 8,
     "Konflik Publik": 1
   },
   "top_headlines": [
+    {
+      "title": "DPR Ingatkan Pemerintah dan BUMN Jangan Gagap Hadapi Natal dan Tahun Baru – Kalimantan Kita - Kaki News",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Fri, 18 Dec 2026 22:30:55 GMT",
+      "link": "https://kakinews.id/dpr-ingatkan-pemerintah-dan-bumn-jangan-gagap-hadapi-natal-dan-tahun-baru/"
+    },
     {
       "title": "Wali Kota Medan Minta Dukungan Kemendag Fasilitasi UMKM Medan Tembus Pasar Ekspor - edisimedan.com",
       "entity": "Kementerian Perdagangan",
@@ -153,6 +160,20 @@
       "link": "https://www.validnews.id/ekonomi/2026/12/18/kemendag-fasilitasi-delapan-eksportir-furnitur-tembus-pasar-korea-selatan-200000044"
     },
     {
+      "title": "Kemendag Dorong Peningkatan Produk UMKM - borneonews",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 12:55:00 GMT",
+      "link": "https://borneonews.co.id/berita/10006686-kemendag-dorong-peningkatan-produk-umkm"
+    },
+    {
+      "title": "Komisi VI DPR RI Bersama PLN Perkuat Edukasi Kelistrikan bagi Masyarakat Desa Bengkala - atnews.id",
+      "entity": "I Nengah Senantara",
+      "kind": "anggota",
+      "published": "Fri, 18 Dec 2026 12:54:54 GMT",
+      "link": "https://www.atnews.id/portal/news/36529/komisi-vi-dpr-ri-bersama-pln-perkuat-edukasi-kelistrikan-bagi-masyarakat-desa-bengkala"
+    },
+    {
       "title": "Komisi VI DPR RI Bersama PLN Perkuat Edukasi Kelistrikan bagi Masyarakat Desa Bengkala - atnews.id",
       "entity": "I Nengah Senantara",
       "kind": "anggota",
@@ -167,39 +188,18 @@
       "link": "https://atnews.id/portal/news/36529/"
     },
     {
+      "title": "Kemendag Fasilitasi Delapan Eksportir Furnitur Tembus Pasar Korea Selatan - Validnews",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 12:42:17 GMT",
+      "link": "https://validnews.id/ekonomi/2026/12/18/kemendag-fasilitasi-delapan-eksportir-furnitur-tembus-pasar-korea-selatan-200000044"
+    },
+    {
       "title": "BP BUMN Minta BSI Percepat Pertumbuhan Bisnis, Tingkatkan DPK dan Jumlah Nasabah - Iconomics",
       "entity": "Badan Pengaturan BUMN",
       "kind": "lembaga",
       "published": "Fri, 18 Dec 2026 11:45:04 GMT",
       "link": "https://www.theiconomics.com/art-of-execution/bp-bumn-minta-bsi-percepat-pertumbuhan-bisnis-tingkatkan-dpk-dan-jumlah-nasabah/"
-    },
-    {
-      "title": "BPKN Soroti Pelindungan Kuota Internet dan Perdagangan Via Daring - Arah Kata",
-      "entity": "BPKN",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 11:44:25 GMT",
-      "link": "https://arahkata.pikiran-rakyat.com/hukrim/pr-12810620337/bpkn-soroti-pelindungan-kuota-internet-dan-perdagangan-via-daring"
-    },
-    {
-      "title": "Danantara Indonesia dan Telkom Perkuat Peta Jalan Industri Satelit Nasional - Ipol.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 11:17:35 GMT",
-      "link": "https://ipol.id/2026/12/danantara-indonesia-dan-telkom-perkuat-peta-jalan-industri-satelit-nasional/"
-    },
-    {
-      "title": "Danantara Pangkas 512 Anak Cucu BUMN, Bisa Hemat dan Cuan Rp22 T - CNBC Indonesia",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 11:07:25 GMT",
-      "link": "https://www.cnbcindonesia.com/market/20261218180424-17-795504/danantara-pangkas-512-anak-cucu-bumn-bisa-hemat-dan-cuan-rp22-t"
-    },
-    {
-      "title": "mokL - waspada.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 11:02:00 GMT",
-      "link": "https://www.waspada.id/berita/danantara-indonesia-dan-telkom-perkuat-peta-jalan-industri-satelit-nasional"
     }
   ]
 }
