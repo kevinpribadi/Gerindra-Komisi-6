@@ -1,23 +1,23 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-17T20:56:31.019144",
+  "generated_at": "2026-12-18T00:14:01.653776",
   "party_counts_7d": {
-    "Gerindra": 24,
-    "PDI-P": 10,
-    "Golkar": 24,
+    "Gerindra": 27,
+    "PDI-P": 11,
+    "Golkar": 26,
     "NasDem": 8,
-    "PKB": 40,
+    "PKB": 41,
     "PKS": 6,
     "Demokrat": 2
   },
   "party_counts_30d": {
-    "Gerindra": 61,
+    "Gerindra": 64,
     "PDI-P": 69,
-    "Golkar": 91,
+    "Golkar": 93,
     "NasDem": 33,
     "PKB": 77,
     "PKS": 27,
-    "PAN": 8,
+    "PAN": 7,
     "Demokrat": 24
   },
   "agency_counts_30d": {
@@ -33,21 +33,21 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 83,
+    "bumn": 84,
     "perdagangan": 19,
-    "investasi": 39,
-    "umkm": 25,
+    "investasi": 37,
+    "ekspor": 3,
+    "umkm": 27,
     "koperasi": 48,
     "danantara": 54,
+    "merger-akuisisi": 8,
     "kartel-monopoli": 15,
-    "merger-akuisisi": 7,
-    "impor": 8,
-    "ekspor": 2
+    "impor": 8
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
-    "Muhammad Husein Fadlulloh": 8,
-    "Mulan Jameela": 7,
+    "Muhammad Husein Fadlulloh": 9,
+    "Mulan Jameela": 9,
     "Kawendra Lukistian": 12,
     "Unru Baso": 2,
     "Mulyadi": 12,
@@ -61,12 +61,12 @@
     "Budi Sulistyono": 3,
     "Totok Hedi Santosa": 6,
     "Nurdin Halid": 20,
-    "Gde Sumarjaya Linggih": 18,
+    "Gde Sumarjaya Linggih": 19,
     "Ahmad Labib": 15,
     "Sarifah Suraidah": 3,
     "Doni Akbar": 11,
     "Firnando Hadityo Ganinduto": 18,
-    "Rizki Faisal": 6,
+    "Rizki Faisal": 7,
     "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
     "I Nengah Senantara": 5,
@@ -82,20 +82,54 @@
     "Rizal Bawazier": 2,
     "Ghufran": 1,
     "Ismail": 4,
-    "Eko Patrio": 1,
     "Abdul Hakim Bafagih": 2,
     "Iskandar": 5,
     "Sartono": 4,
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 69,
-    "Perdagangan": 45,
-    "Hukum/Audit": 9,
-    "Kinerja BUMN": 10,
+    "Perdagangan": 44,
+    "Koperasi/UMKM": 71,
+    "Hukum/Audit": 8,
+    "Kinerja BUMN": 9,
     "Konflik Publik": 1
   },
   "top_headlines": [
+    {
+      "title": "KPPU Siapkan Pengawasan Preventif 2027, Merger hingga Kemitraan UMKM Jadi Perhatian - kabarbisnis.com",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Fri, 18 Dec 2026 00:03:48 GMT",
+      "link": "https://www.kabarbisnis.com/read/28138468/kppu-siapkan-pengawasan-preventif-2027-merger-hingga-kemitraan-umkm-jadi-perhatian"
+    },
+    {
+      "title": "Triyasa Hijau Dapat Apresiasi Kemendag, Perkuat Peran dalam Verifikasi Teknis Ekspor - Mnctrijaya.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 23:36:00 GMT",
+      "link": "https://www.mnctrijaya.com/news/detail/79142/triyasa-hijau-dapat-apresiasi-kemendag-perkuat-peran-dalam-verifikasi-teknis"
+    },
+    {
+      "title": "Kemendag Pantau Stok dan Distribusi Pangan Jelang Nataru 2027 - cwibc.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 17 Dec 2026 23:36:00 GMT",
+      "link": "https://cwibc.co.id/kemendag-pantau-stok-pangan-nataru"
+    },
+    {
+      "title": "Nasim Khan Ingatkan Bahaya Diskon Semu di BINA Great Sale 2026, UMKM Jangan Dikesampingkan - rentak.id",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Thu, 17 Dec 2026 23:30:00 GMT",
+      "link": "https://rentak.id/nasim-khan-ingatkan-bahaya-diskon-semu-di-bina-great-sale-2026-umkm-jangan-dikesampingkan/"
+    },
+    {
+      "title": "Gde Sumarjaya Linggih Desak Pemerintah Perketat Pengawasan WNA dan Benahi Tata Kelola Visa, Soroti Potensi PNBP Triliunan Rupiah - Fraksi Partai Golkar",
+      "entity": "Gde Sumarjaya Linggih",
+      "kind": "anggota",
+      "published": "Thu, 17 Dec 2026 20:23:20 GMT",
+      "link": "https://fraksigolkar.com/read/2959/gde-sumarjaya-linggih-desak-pemerintah-perketat-pengawasan-wna-dan-benahi-tata-kelola-visa-soroti-potensi-pnbp-triliunan-rupiah"
+    },
     {
       "title": "Gde Sumarjaya Linggih Desak Pemerintah Perketat Pengawasan WNA dan Benahi Tata Kelola Visa, Soroti Potensi PNBP Triliunan Rupiah - Fraksi Partai Golkar",
       "entity": "Gde Sumarjaya Linggih",
@@ -160,46 +194,11 @@
       "link": "https://twaslnews1.twaslnews.com/9793632/"
     },
     {
-      "title": "DPR Dorong Percepatan Pengembalian Dana Konsumen LRT City - MerahPutih",
+      "title": "Andre Rosiade Kawal Refund Konsumen LRT City Rp450 Miliar, Ditarget Cair Desember - Beritabuana.co",
       "entity": "Andre Rosiade",
       "kind": "anggota",
-      "published": "Thu, 17 Dec 2026 15:39:38 GMT",
-      "link": "https://www.merahputih.com/post/read/dpr-dorong-percepatan-pengembalian-dana-konsumen-apartemen-lrt-city"
-    },
-    {
-      "title": "KPPU Perkuat Pengawasan Persaingan Usaha pada 2027 - Limapagi",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Thu, 17 Dec 2026 15:17:01 GMT",
-      "link": "https://www.limapagi.id/kppu-pengawasan-persaingan-usaha-2027"
-    },
-    {
-      "title": "Soal Kenaikan BI Rate, DPR: Stabilitas Rupiah Jangan Membebani UMKM dan APBN - Beritakota",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Thu, 17 Dec 2026 15:17:00 GMT",
-      "link": "https://beritakota.id/soal-kenaikan-bi-rate-dpr-stabilitas-rupiah-jangan-membebani-umkm-dan-apbn/"
-    },
-    {
-      "title": "Kemendag Beber Masalah Konsumen dari Tiket Konser hingga Paylater - CNN Indonesia",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Thu, 17 Dec 2026 15:01:15 GMT",
-      "link": "https://www.cnnindonesia.com/ekonomi/20261217130940-92-1439986/kemendag-beber-masalah-konsumen-dari-tiket-konser-hingga-paylater"
-    },
-    {
-      "title": "KPPU Perketat Pengawasan Persaingan Usaha pada 2027 - شبكة تواصل الإخبارية",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Thu, 17 Dec 2026 14:48:33 GMT",
-      "link": "https://twaslnews1.twaslnews.com/9788164/"
-    },
-    {
-      "title": "Andre Rosiade Fasilitasi Pertemuan ADCP dengan Konsumen - jurnas.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Thu, 17 Dec 2026 14:37:04 GMT",
-      "link": "https://www.jurnas.com/news/3071454/andre-rosiade-fasilitasi-pertemuan-adcp-dengan-konsumen/"
+      "published": "Thu, 17 Dec 2026 15:55:29 GMT",
+      "link": "https://beritabuana.co/2026/12/17/andre-rosiade-kawal-refund-konsumen-lrt-city-rp450-miliar-ditarget-cair-desember/"
     }
   ]
 }
