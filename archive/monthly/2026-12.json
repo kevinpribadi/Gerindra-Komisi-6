@@ -1,21 +1,21 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-19T07:26:31.320589",
+  "generated_at": "2026-12-19T13:50:19.955513",
   "party_counts_7d": {
     "Gerindra": 29,
-    "PDI-P": 15,
+    "PDI-P": 18,
     "Golkar": 26,
     "NasDem": 11,
     "PKB": 44,
-    "PKS": 12,
+    "PKS": 11,
     "Demokrat": 1
   },
   "party_counts_30d": {
-    "Gerindra": 65,
-    "PDI-P": 71,
-    "Golkar": 92,
+    "Gerindra": 62,
+    "PDI-P": 73,
+    "Golkar": 90,
     "NasDem": 34,
-    "PKB": 75,
+    "PKB": 76,
     "PKS": 31,
     "PAN": 8,
     "Demokrat": 24
@@ -33,36 +33,36 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 87,
+    "bumn": 89,
     "perdagangan": 22,
-    "umkm": 33,
+    "umkm": 35,
     "ekspor": 11,
     "investasi": 34,
     "impor": 8,
-    "koperasi": 44,
+    "koperasi": 43,
     "danantara": 56,
     "ipo": 2,
-    "kartel-monopoli": 15,
-    "merger-akuisisi": 9
+    "kartel-monopoli": 14,
+    "merger-akuisisi": 7
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
     "Muhammad Husein Fadlulloh": 9,
-    "Mulan Jameela": 10,
+    "Mulan Jameela": 9,
     "Kawendra Lukistian": 12,
     "Unru Baso": 2,
-    "Mulyadi": 12,
+    "Mulyadi": 10,
     "Adisatrya Suryo Sulisto": 4,
     "Mufti Anam": 11,
     "Darmadi Durianto": 14,
     "Rieke Diah Pitaloka": 20,
-    "I Gusti Ngurah Kesuma Kelakan": 3,
+    "I Gusti Ngurah Kesuma Kelakan": 5,
     "Sadarestuwati": 7,
     "Ida Nurlaela": 3,
     "Budi Sulistyono": 3,
     "Totok Hedi Santosa": 6,
     "Nurdin Halid": 20,
-    "Gde Sumarjaya Linggih": 17,
+    "Gde Sumarjaya Linggih": 15,
     "Ahmad Labib": 16,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 11,
@@ -74,7 +74,7 @@
     "Rudi Hartono Bangun": 3,
     "Subardi": 3,
     "Anggia Erma Rini": 20,
-    "Rivqy Abdul Halim": 14,
+    "Rivqy Abdul Halim": 15,
     "Nasim Khan": 20,
     "Ida Fauziyah": 17,
     "Imas Aan Ubudiah": 4,
@@ -88,13 +88,90 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 45,
-    "Koperasi/UMKM": 73,
+    "Perdagangan": 46,
+    "Koperasi/UMKM": 74,
     "Kinerja BUMN": 9,
     "Hukum/Audit": 7,
     "Konflik Publik": 1
   },
   "top_headlines": [
+    {
+      "title": "Jelang Nataru, Kesuma Kelakan Minta Pemerintah Matangkan Antisipasi Lonjakan Logistik dan Transportasi - gesuri.id",
+      "entity": "I Gusti Ngurah Kesuma Kelakan",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 13:03:00 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/jelang-nataru-kesuma-kelakan-minta-pemerintah-matangkan-antisipasi-lonjakan-logistik-dan-transportasi-b2qgiZbkpx"
+    },
+    {
+      "title": "Andre Rosiade Cek Dimulainya Pembangunan Jalan Kapujan-Rimbo Data Rp 40,76 M - kumparan.com - Kumparan.com",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 12:34:00 GMT",
+      "link": "https://kumparan.com/kumparannews/andre-rosiade-cek-dimulainya-pembangunan-jalan-kapujan-rimbo-data-rp-40-76-m-28nPM5qQ5wa"
+    },
+    {
+      "title": "89,8% Pengaduan Konsumen ke Kemendag Terkait Transaksi Online, Ini Respons Pemerintah - kontan.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 12:33:00 GMT",
+      "link": "https://industri.kontan.co.id/news/898-pengaduan-konsumen-ke-kemendag-terkait-transaksi-online-ini-respons-pemerintah"
+    },
+    {
+      "title": "89,8% Pengaduan Konsumen ke Kemendag Terkait Transaksi Online, Ini Respons Pemerintah - TradingView",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 12:33:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zZ3JVOF9SZWZZdGdJakJpUFFtSXNKdl9pZmxKdFZrbHFWNVI1VEhCZ1JjZFRSeElWb3ByUDAtdElwZVk2ajRsNTRkdWFjbDZ0ZjdGNy0zOGFhYVBBTV8xc0k0ZTRPZw?oc=5"
+    },
+    {
+      "title": "Menkop Ferry Dorong Perempuan Masuk Sektor Keuangan dan Ekonomi Hijau - Inilah.com",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 12:27:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaVpxZDFZUGFBZV9SQldjdXp2R0oxQmpoNlVGRmtfV3c3YXNYVDZtUjE4WlEtaDNUbnhBWHRYLU5yUlYyVXZXbklRNXRQeHVSdHdZaDJpYVp5V3B0bFhnNmRBaUtSa25jZFI0N0wxZ29NWjhLdFRHbFdDTUQ0LTVkaGkxb1FLMlV1em9keWI3bHVuV1ZXT3NB?oc=5"
+    },
+    {
+      "title": "KPPU Surabaya Perkuat Pengawasan Pangan Jelang Natal dan Tahun Baru - majalahnurani.com",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 12:23:20 GMT",
+      "link": "https://majalahnurani.com/2026/12/19/kppu-surabaya-perkuat-pengawasan-pangan-jelang-natal-dan-tahun-baru/"
+    },
+    {
+      "title": "KPPU Surabaya Awasi Distribusi Pangan Jelang Natal dan Tahun Baru - Suara Merdeka Surabaya - Suara Merdeka Surabaya",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 11:50:00 GMT",
+      "link": "https://surabaya.suaramerdeka.com/ekonomi/106118061896/kppu-surabaya-awasi-distribusi-pangan-jelang-natal-dan-tahun-baru"
+    },
+    {
+      "title": "KSP Kawal Penguatan Tata Kelola Sampah di Bandung Raya, Dorong Ekonomi Sirkular dan Pemberdayaan Masyarakat - Kantor Staf Presiden",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 10:37:32 GMT",
+      "link": "https://www.ksp.go.id/ksp-kawal-penguatan-tata-kelola-sampah-di-bandung-raya-dorong-ekonomi-sirkular-dan-pemberdayaan-masyarakat.html"
+    },
+    {
+      "title": "Kemendag Akan Beri Sanksi ke Pelaku Usaha Minyak yang Tak Ikut Aturan - Tribratanews",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 09:40:00 GMT",
+      "link": "https://tribratanews.polri.go.id/article/kemendag-akan-beri-sanksi-ke-pelaku-usaha-minyak-yang-tak-ikut-aturan"
+    },
+    {
+      "title": "Gusti Ngurah Kesuma Kelakan Minta BUMN Siapkan Proyeksi Logistik Nataru, Bantuan UMKM Harus Cepat Cair - diksimerdeka.com",
+      "entity": "I Gusti Ngurah Kesuma Kelakan",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 07:52:49 GMT",
+      "link": "https://diksimerdeka.com/2026/12/19/gusti-ngurah-kesuma-kelakan-umkm/"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Telusuri Jejak Muhammad Yamin di Kota Solok - Go Parlement",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 07:43:00 GMT",
+      "link": "https://www.goparlement.com/2026/12/rieke-diah-pitaloka-telusuri-jejak.html"
+    },
     {
       "title": "Mangkrak 13 Tahun, Andre Rosiade: Jalan Lingkar Utara Kota Solok Rp48,8 M Dibangun kembali Prabowo - kumparan.com - Kumparan.com",
       "entity": "Andre Rosiade",
@@ -122,83 +199,6 @@
       "kind": "anggota",
       "published": "Sat, 19 Dec 2026 06:05:43 GMT",
       "link": "https://kabarpolitik.com/siap-hadapi-nataru-andre-rosiade-apresiasi-wajah-baru-bandara-minangkabau/"
-    },
-    {
-      "title": "Kementerian Perindustrian dan Perdagangan telah mengkonsolidasikan peraturan tentang tingkat risiko yang dapat diterima dalam operasi minyak dan gas, perminyakan, kimia, dan pembangkit listrik tenaga termal. - Vietnam.vn",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 05:59:08 GMT",
-      "link": "https://www.vietnam.vn/id/bo-cong-thuong-hop-nhat-quy-chuan-ve-muc-rui-ro-chap-nhan-duoc-trong-hoat-dong-dau-khi-xang-dau-hoa-chat-va-nhiet-dien"
-    },
-    {
-      "title": "Kualitas Produk Siap Bersaing, Wali Kota Medan Minta Dukungan Kemendag Fasilitasi UMKM Medan Tembus Pasar Ekspor - Heta News",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 04:59:05 GMT",
-      "link": "https://www.hetanews.com/article/313381/kualitas-produk-siap-bersaing-wali-kota-medan-minta-dukungan-kemendag-fasilitasi-umkm-medan-tembus-pasar-ekspor"
-    },
-    {
-      "title": "Menteri Maman Soroti Influencer Jualan Produk Tiongkok di TikTok: Bisa Rugikan UMKM - InvestorTrust",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 03:41:00 GMT",
-      "link": "https://investortrust.id/national/126129/menteri-maman-soroti-influencer-jualan-produk-tiongkok-di-tiktok-bisa-rugikan-umkm"
-    },
-    {
-      "title": "Wamendag Dorong Kuatkan Perlindungan Konsumen di Era Transaksi Digital - Bela Rakyat",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 03:00:13 GMT",
-      "link": "https://belarakyat.com/wamendag-dorong-kuatkan-perlindungan-konsumen-di-era-transaksi-digital/"
-    },
-    {
-      "title": "Danantara Tutup 512 Anak-Cucu BUMN, Potensi Tambahan Untung Rp22 Triliun - Digivestasi",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 02:41:07 GMT",
-      "link": "https://www.digivestasi.com/news/detail/saham_terkini/danantara-tutup-512-anak-cucu-bumn-potensi-tambahan-untung-rp22-triliun"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Pertanyakan Kasus Bos Showroom Tewas di Depok - JPNN.com",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sat, 19 Dec 2026 01:58:00 GMT",
-      "link": "https://www.jpnn.com/news/rieke-diah-pitaloka-pertanyakan-kasus-bos-showroom-tewas-di-depok"
-    },
-    {
-      "title": "Antisipasi Lonjakan Transaksi Nataru, Komisi VI Pastikan Kesiapan Himbara - Ipol.id",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Sat, 19 Dec 2026 01:45:34 GMT",
-      "link": "https://ipol.id/2026/12/antisipasi-lonjakan-transaksi-nataru-komisi-vi-pastikan-kesiapan-himbara/"
-    },
-    {
-      "title": "Kualitas Produk Siap Bersaing, Wali Kota Medan Minta Dukungan Kemendag Fasilitasi UMKM Medan Tembus Pasar Ekspor - Pewarta.co",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 01:43:11 GMT",
-      "link": "https://pewarta.co/news/medan/kualitas-produk-siap-bersaing-wali-kota-medan-minta-dukungan-kemendag-fasilitasi-umkm-medan-tembus-pasar-ekspor"
-    },
-    {
-      "title": "Produksi Beras Diproyeksi Meningkat, Bulog Siapkan Serapan 4,4 Juta Ton Tahun Depan - kontan.co.id",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 01:15:43 GMT",
-      "link": "https://nasional.kontan.co.id/news/produksi-beras-diproyeksi-meningkat-bulog-siapkan-serapan-44-juta-ton-tahun-depan"
-    },
-    {
-      "title": "Anggota DPR Rieke Diah Pitaloka Kunjungi Solok, Dalami Warisan Pemikiran Muhammad Yamin - Langgam.id",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sat, 19 Dec 2026 01:13:00 GMT",
-      "link": "https://langgam.id/anggota-dpr-rieke-diah-pitaloka-kunjungi-solok-dalami-warisan-pemikiran-muhammad-yamin/"
-    },
-    {
-      "title": "Kemendag dan Bea Cukai Integrasikan Data Ekspor-Impor, Pengawasan Perdagangan Luar Negeri Diperkuat - InfoSAWIT",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 01:05:00 GMT",
-      "link": "https://www.infosawit.com/2026/12/19/kemendag-dan-bea-cukai-integrasikan-data-ekspor-impor-pengawasan-perdagangan-luar-negeri-diperkuat/"
     }
   ]
 }
