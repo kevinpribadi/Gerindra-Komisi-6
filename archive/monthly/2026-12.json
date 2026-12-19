@@ -1,12 +1,12 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-19T13:50:19.955513",
+  "generated_at": "2026-12-19T18:04:36.435402",
   "party_counts_7d": {
     "Gerindra": 29,
-    "PDI-P": 18,
+    "PDI-P": 19,
     "Golkar": 26,
     "NasDem": 11,
-    "PKB": 44,
+    "PKB": 45,
     "PKS": 11,
     "Demokrat": 1
   },
@@ -15,7 +15,7 @@
     "PDI-P": 73,
     "Golkar": 90,
     "NasDem": 34,
-    "PKB": 76,
+    "PKB": 77,
     "PKS": 31,
     "PAN": 8,
     "Demokrat": 24
@@ -35,7 +35,7 @@
   "topic_counts_30d": {
     "bumn": 89,
     "perdagangan": 22,
-    "umkm": 35,
+    "umkm": 36,
     "ekspor": 11,
     "investasi": 34,
     "impor": 8,
@@ -77,7 +77,7 @@
     "Rivqy Abdul Halim": 15,
     "Nasim Khan": 20,
     "Ida Fauziyah": 17,
-    "Imas Aan Ubudiah": 4,
+    "Imas Aan Ubudiah": 5,
     "Amin Ak.": 20,
     "Rizal Bawazier": 6,
     "Ghufran": 1,
@@ -89,12 +89,33 @@
   },
   "early_warning_counts": {
     "Perdagangan": 46,
-    "Koperasi/UMKM": 74,
+    "Koperasi/UMKM": 75,
     "Kinerja BUMN": 9,
     "Hukum/Audit": 7,
     "Konflik Publik": 1
   },
   "top_headlines": [
+    {
+      "title": "Andre Rosiade Dorong BTS di Bukit Bais Solok Dibangun: 2027 Warga Nikmati Sinyal - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 16:38:59 GMT",
+      "link": "https://news.detik.com/berita/d-8805602/andre-rosiade-dorong-bts-di-bukit-bais-solok-dibangun-2027-warga-nikmati-sinyal"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Kunjungi Solok, Dalami Warisan Pemikiran Muhammad Yamin - PASBANA",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 15:44:00 GMT",
+      "link": "https://www.pasbana.com/2026/12/rieke-diah-pitaloka-kunjungi-solok-dalami-warisan-pemikiran-muhammad-yamin.html"
+    },
+    {
+      "title": "Jelang Nataru, Kemendag Pastikan Harga Pangan di Bawah Acuan - Inilah.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 14:23:00 GMT",
+      "link": "https://www.inilah.com/jelang-nataru-kemendag-pastikan-harga-pangan-di-bawah-acuan"
+    },
     {
       "title": "Jelang Nataru, Kesuma Kelakan Minta Pemerintah Matangkan Antisipasi Lonjakan Logistik dan Transportasi - gesuri.id",
       "entity": "I Gusti Ngurah Kesuma Kelakan",
@@ -121,14 +142,14 @@
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
       "published": "Sat, 19 Dec 2026 12:33:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zZ3JVOF9SZWZZdGdJakJpUFFtSXNKdl9pZmxKdFZrbHFWNVI1VEhCZ1JjZFRSeElWb3ByUDAtdElwZVk2ajRsNTRkdWFjbDZ0ZjdGNy0zOGFhYVBBTV8xc0k0ZTRPZw?oc=5"
+      "link": "https://id.tradingview.com/news/kontan:7a4bd517e87ea:0/"
     },
     {
       "title": "Menkop Ferry Dorong Perempuan Masuk Sektor Keuangan dan Ekonomi Hijau - Inilah.com",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
       "published": "Sat, 19 Dec 2026 12:27:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaVpxZDFZUGFBZV9SQldjdXp2R0oxQmpoNlVGRmtfV3c3YXNYVDZtUjE4WlEtaDNUbnhBWHRYLU5yUlYyVXZXbklRNXRQeHVSdHdZaDJpYVp5V3B0bFhnNmRBaUtSa25jZFI0N0wxZ29NWjhLdFRHbFdDTUQ0LTVkaGkxb1FLMlV1em9keWI3bHVuV1ZXT3NB?oc=5"
+      "link": "https://www.inilah.com/menkop-ferry-dorong-perempuan-masuk-sektor-keuangan-dan-ekonomi-hijau"
     },
     {
       "title": "KPPU Surabaya Perkuat Pengawasan Pangan Jelang Natal dan Tahun Baru - majalahnurani.com",
@@ -136,6 +157,13 @@
       "kind": "lembaga",
       "published": "Sat, 19 Dec 2026 12:23:20 GMT",
       "link": "https://majalahnurani.com/2026/12/19/kppu-surabaya-perkuat-pengawasan-pangan-jelang-natal-dan-tahun-baru/"
+    },
+    {
+      "title": "BP BUMN Tutup 400 Perusahaan, dan Ditargetkan Capai 512 hingga Akhir 2026 - Iconomics",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 12:10:16 GMT",
+      "link": "https://www.theiconomics.com/art-of-execution/bp-bumn-tutup-400-perusahaan-dan-ditargetkan-capai-512-hingga-akhir-2026/"
     },
     {
       "title": "KPPU Surabaya Awasi Distribusi Pangan Jelang Natal dan Tahun Baru - Suara Merdeka Surabaya - Suara Merdeka Surabaya",
@@ -171,34 +199,6 @@
       "kind": "anggota",
       "published": "Sat, 19 Dec 2026 07:43:00 GMT",
       "link": "https://www.goparlement.com/2026/12/rieke-diah-pitaloka-telusuri-jejak.html"
-    },
-    {
-      "title": "Mangkrak 13 Tahun, Andre Rosiade: Jalan Lingkar Utara Kota Solok Rp48,8 M Dibangun kembali Prabowo - kumparan.com - Kumparan.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sat, 19 Dec 2026 07:04:00 GMT",
-      "link": "https://kumparan.com/kumparannews/mangkrak-13-tahun-andre-rosiade-jalan-lingkar-utara-kota-solok-rp48-8-m-dibangun-kembali-prabowo-28nJiWGBb8y"
-    },
-    {
-      "title": "Nataru 2027 Makin Dekat, DPR Minta Himbara Pastikan E-Banking dan ATM di Bali Lancar Jaya - diksimerdeka.com",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Sat, 19 Dec 2026 06:50:21 GMT",
-      "link": "https://diksimerdeka.com/2026/12/19/nataru-2027-himbara-atm-bali/"
-    },
-    {
-      "title": "Andre Rosiade: Pembangunan Jembatan Sikabu Dimulai, Target Rampung Oktober 2027 - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sat, 19 Dec 2026 06:20:22 GMT",
-      "link": "https://news.detik.com/berita/d-8804963/andre-rosiade-pembangunan-jembatan-sikabu-dimulai-target-rampung-oktober-2027"
-    },
-    {
-      "title": "Siap Hadapi Nataru, Andre Rosiade Apresiasi Wajah Baru Bandara Minangkabau - Kabarpolitik.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sat, 19 Dec 2026 06:05:43 GMT",
-      "link": "https://kabarpolitik.com/siap-hadapi-nataru-andre-rosiade-apresiasi-wajah-baru-bandara-minangkabau/"
     }
   ]
 }
