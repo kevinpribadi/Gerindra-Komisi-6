@@ -1,20 +1,20 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-19T01:53:30.797691",
+  "generated_at": "2026-12-19T07:26:31.320589",
   "party_counts_7d": {
     "Gerindra": 29,
-    "PDI-P": 13,
+    "PDI-P": 15,
     "Golkar": 26,
     "NasDem": 11,
-    "PKB": 43,
+    "PKB": 44,
     "PKS": 12,
     "Demokrat": 1
   },
   "party_counts_30d": {
     "Gerindra": 65,
     "PDI-P": 71,
-    "Golkar": 93,
-    "NasDem": 36,
+    "Golkar": 92,
+    "NasDem": 34,
     "PKB": 75,
     "PKS": 31,
     "PAN": 8,
@@ -33,15 +33,15 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 86,
+    "bumn": 87,
     "perdagangan": 22,
     "umkm": 33,
-    "ekspor": 10,
+    "ekspor": 11,
+    "investasi": 34,
     "impor": 8,
-    "koperasi": 46,
+    "koperasi": 44,
     "danantara": 56,
     "ipo": 2,
-    "investasi": 34,
     "kartel-monopoli": 15,
     "merger-akuisisi": 9
   },
@@ -62,8 +62,8 @@
     "Budi Sulistyono": 3,
     "Totok Hedi Santosa": 6,
     "Nurdin Halid": 20,
-    "Gde Sumarjaya Linggih": 19,
-    "Ahmad Labib": 15,
+    "Gde Sumarjaya Linggih": 17,
+    "Ahmad Labib": 16,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 11,
     "Firnando Hadityo Ganinduto": 19,
@@ -71,7 +71,6 @@
     "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
     "I Nengah Senantara": 8,
-    "Randi Zulmariadi": 2,
     "Rudi Hartono Bangun": 3,
     "Subardi": 3,
     "Anggia Erma Rini": 20,
@@ -89,13 +88,83 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 44,
-    "Koperasi/UMKM": 75,
-    "Hukum/Audit": 8,
-    "Kinerja BUMN": 8,
+    "Perdagangan": 45,
+    "Koperasi/UMKM": 73,
+    "Kinerja BUMN": 9,
+    "Hukum/Audit": 7,
     "Konflik Publik": 1
   },
   "top_headlines": [
+    {
+      "title": "Mangkrak 13 Tahun, Andre Rosiade: Jalan Lingkar Utara Kota Solok Rp48,8 M Dibangun kembali Prabowo - kumparan.com - Kumparan.com",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 07:04:00 GMT",
+      "link": "https://kumparan.com/kumparannews/mangkrak-13-tahun-andre-rosiade-jalan-lingkar-utara-kota-solok-rp48-8-m-dibangun-kembali-prabowo-28nJiWGBb8y"
+    },
+    {
+      "title": "Nataru 2027 Makin Dekat, DPR Minta Himbara Pastikan E-Banking dan ATM di Bali Lancar Jaya - diksimerdeka.com",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 06:50:21 GMT",
+      "link": "https://diksimerdeka.com/2026/12/19/nataru-2027-himbara-atm-bali/"
+    },
+    {
+      "title": "Andre Rosiade: Pembangunan Jembatan Sikabu Dimulai, Target Rampung Oktober 2027 - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 06:20:22 GMT",
+      "link": "https://news.detik.com/berita/d-8804963/andre-rosiade-pembangunan-jembatan-sikabu-dimulai-target-rampung-oktober-2027"
+    },
+    {
+      "title": "Siap Hadapi Nataru, Andre Rosiade Apresiasi Wajah Baru Bandara Minangkabau - Kabarpolitik.com",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 06:05:43 GMT",
+      "link": "https://kabarpolitik.com/siap-hadapi-nataru-andre-rosiade-apresiasi-wajah-baru-bandara-minangkabau/"
+    },
+    {
+      "title": "Kementerian Perindustrian dan Perdagangan telah mengkonsolidasikan peraturan tentang tingkat risiko yang dapat diterima dalam operasi minyak dan gas, perminyakan, kimia, dan pembangkit listrik tenaga termal. - Vietnam.vn",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 05:59:08 GMT",
+      "link": "https://www.vietnam.vn/id/bo-cong-thuong-hop-nhat-quy-chuan-ve-muc-rui-ro-chap-nhan-duoc-trong-hoat-dong-dau-khi-xang-dau-hoa-chat-va-nhiet-dien"
+    },
+    {
+      "title": "Kualitas Produk Siap Bersaing, Wali Kota Medan Minta Dukungan Kemendag Fasilitasi UMKM Medan Tembus Pasar Ekspor - Heta News",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 04:59:05 GMT",
+      "link": "https://www.hetanews.com/article/313381/kualitas-produk-siap-bersaing-wali-kota-medan-minta-dukungan-kemendag-fasilitasi-umkm-medan-tembus-pasar-ekspor"
+    },
+    {
+      "title": "Menteri Maman Soroti Influencer Jualan Produk Tiongkok di TikTok: Bisa Rugikan UMKM - InvestorTrust",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 03:41:00 GMT",
+      "link": "https://investortrust.id/national/126129/menteri-maman-soroti-influencer-jualan-produk-tiongkok-di-tiktok-bisa-rugikan-umkm"
+    },
+    {
+      "title": "Wamendag Dorong Kuatkan Perlindungan Konsumen di Era Transaksi Digital - Bela Rakyat",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 03:00:13 GMT",
+      "link": "https://belarakyat.com/wamendag-dorong-kuatkan-perlindungan-konsumen-di-era-transaksi-digital/"
+    },
+    {
+      "title": "Danantara Tutup 512 Anak-Cucu BUMN, Potensi Tambahan Untung Rp22 Triliun - Digivestasi",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 02:41:07 GMT",
+      "link": "https://www.digivestasi.com/news/detail/saham_terkini/danantara-tutup-512-anak-cucu-bumn-potensi-tambahan-untung-rp22-triliun"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Pertanyakan Kasus Bos Showroom Tewas di Depok - JPNN.com",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 01:58:00 GMT",
+      "link": "https://www.jpnn.com/news/rieke-diah-pitaloka-pertanyakan-kasus-bos-showroom-tewas-di-depok"
+    },
     {
       "title": "Antisipasi Lonjakan Transaksi Nataru, Komisi VI Pastikan Kesiapan Himbara - Ipol.id",
       "entity": "Anggia Erma Rini",
@@ -118,88 +187,18 @@
       "link": "https://nasional.kontan.co.id/news/produksi-beras-diproyeksi-meningkat-bulog-siapkan-serapan-44-juta-ton-tahun-depan"
     },
     {
+      "title": "Anggota DPR Rieke Diah Pitaloka Kunjungi Solok, Dalami Warisan Pemikiran Muhammad Yamin - Langgam.id",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 01:13:00 GMT",
+      "link": "https://langgam.id/anggota-dpr-rieke-diah-pitaloka-kunjungi-solok-dalami-warisan-pemikiran-muhammad-yamin/"
+    },
+    {
       "title": "Kemendag dan Bea Cukai Integrasikan Data Ekspor-Impor, Pengawasan Perdagangan Luar Negeri Diperkuat - InfoSAWIT",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
       "published": "Sat, 19 Dec 2026 01:05:00 GMT",
       "link": "https://www.infosawit.com/2026/12/19/kemendag-dan-bea-cukai-integrasikan-data-ekspor-impor-pengawasan-perdagangan-luar-negeri-diperkuat/"
-    },
-    {
-      "title": "Bersama Danantara Indonesia, Telkom Memperkuat Peta Jalan Industri Satelit Nasional - JPNN.com",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 00:30:03 GMT",
-      "link": "https://www.jpnn.com/news/bersama-danantara-indonesia-telkom-memperkuat-peta-jalan-industri-satelit-nasional"
-    },
-    {
-      "title": "DPR Ingatkan Pemerintah dan BUMN Jangan Gagap Hadapi Natal dan Tahun Baru – Kalimantan Kita - Kaki News",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 22:30:55 GMT",
-      "link": "https://kakinews.id/dpr-ingatkan-pemerintah-dan-bumn-jangan-gagap-hadapi-natal-dan-tahun-baru/"
-    },
-    {
-      "title": "Rieke Minta Polisi Ungkap Kronologi Kematian Steven: Dalami Kaitannya dengan Pemilik Rumah - kumparan.com - Kumparan.com",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 21:30:00 GMT",
-      "link": "https://kumparan.com/kumparannews/rieke-minta-polisi-ungkap-kronologi-kematian-steven-dalami-kaitannya-dengan-pemilik-rumah-28n7LbShQAu"
-    },
-    {
-      "title": "Wali Kota Medan Minta Dukungan Kemendag Fasilitasi UMKM Medan Tembus Pasar Ekspor - edisimedan.com",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 15:49:34 GMT",
-      "link": "https://edisimedan.com/wali-kota-medan-minta-dukungan-kemendag-fasilitasi-umkm-medan-tembus-pasar-ekspor/"
-    },
-    {
-      "title": "Legislator: BINA harus menjadi meomentum gerakkan perdagangan nasional - Antara News jatim",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 15:48:17 GMT",
-      "link": "https://jatim.antaranews.com/berita/1132373/legislator-bina-harus-menjadi-meomentum-gerakkan-perdagangan-nasional"
-    },
-    {
-      "title": "83 Ribu Koperasi Merah Putih Gandeng Pesantren Perkuat Ekonomi - Mozaik Islam",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 15:45:00 GMT",
-      "link": "https://mozaik.inilah.com/news/83-ribu-koperasi-merah-putih-gandeng-pesantren-perkuat-ekonomi"
-    },
-    {
-      "title": "KPPU Perketat Pengawasan Usaha 2027, Target Tender hingga AI - Suara Merdeka Surabaya - Suara Merdeka Surabaya",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 14:45:00 GMT",
-      "link": "https://surabaya.suaramerdeka.com/ekonomi/106118058773/kppu-perketat-pengawasan-usaha-2027-target-tender-hingga-ai"
-    },
-    {
-      "title": "Danantara dan Telkom Susun Peta Jalan Penguatan Industri Satelit Nasional - jatengpos.co.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 13:12:28 GMT",
-      "link": "https://jatengpos.co.id/ekonomi/2026/12/18/danantara-dan-telkom-susun-peta-jalan-penguatan-industri-satelit-nasional/"
-    },
-    {
-      "title": "Menteri PKP dan BP BUMN Kawal Penyelesaian Apartemen LRT City Ciracas, 2.400 Konsumen Jadi Prioritas - Siaga Indonesia",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 13:03:00 GMT",
-      "link": "https://siagaindonesia.id/menteri-pkp-dan-bp-bumn-kawal-penyelesaian-apartemen-lrt-city-ciracas-2-400-konsumen-jadi-prioritas"
-    },
-    {
-      "title": "Jelang Nataru, Darmadi Durianto Minta Pemerintah Umumkan Jadwal Pembatasan Truk Lebih Awal - gesuri.id",
-      "entity": "Darmadi Durianto",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 13:03:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/jelang-nataru-darmadi-durianto-minta-pemerintah-umumkan-jadwal-pembatasan-truk-lebih-awal-b2qghZbkoA"
-    },
-    {
-      "title": "Kemendag Fasilitasi Delapan Eksportir Furnitur Tembus Pasar Korea Selatan - Validnews",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 13:00:00 GMT",
-      "link": "https://www.validnews.id/ekonomi/2026/12/18/kemendag-fasilitasi-delapan-eksportir-furnitur-tembus-pasar-korea-selatan-200000044"
     }
   ]
 }
