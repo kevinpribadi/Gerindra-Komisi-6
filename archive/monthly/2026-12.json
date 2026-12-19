@@ -1,18 +1,18 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-18T22:37:40.657438",
+  "generated_at": "2026-12-19T01:53:30.797691",
   "party_counts_7d": {
     "Gerindra": 29,
-    "PDI-P": 12,
+    "PDI-P": 13,
     "Golkar": 26,
     "NasDem": 11,
-    "PKB": 42,
+    "PKB": 43,
     "PKS": 12,
     "Demokrat": 1
   },
   "party_counts_30d": {
     "Gerindra": 65,
-    "PDI-P": 73,
+    "PDI-P": 71,
     "Golkar": 93,
     "NasDem": 36,
     "PKB": 75,
@@ -33,14 +33,14 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 87,
-    "perdagangan": 23,
+    "bumn": 86,
+    "perdagangan": 22,
     "umkm": 33,
-    "ekspor": 8,
-    "impor": 7,
+    "ekspor": 10,
+    "impor": 8,
     "koperasi": 46,
     "danantara": 56,
-    "ipo": 1,
+    "ipo": 2,
     "investasi": 34,
     "kartel-monopoli": 15,
     "merger-akuisisi": 9
@@ -54,7 +54,7 @@
     "Mulyadi": 12,
     "Adisatrya Suryo Sulisto": 4,
     "Mufti Anam": 11,
-    "Darmadi Durianto": 16,
+    "Darmadi Durianto": 14,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 3,
     "Sadarestuwati": 7,
@@ -89,7 +89,7 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 42,
+    "Perdagangan": 44,
     "Koperasi/UMKM": 75,
     "Hukum/Audit": 8,
     "Kinerja BUMN": 8,
@@ -97,11 +97,53 @@
   },
   "top_headlines": [
     {
+      "title": "Antisipasi Lonjakan Transaksi Nataru, Komisi VI Pastikan Kesiapan Himbara - Ipol.id",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Sat, 19 Dec 2026 01:45:34 GMT",
+      "link": "https://ipol.id/2026/12/antisipasi-lonjakan-transaksi-nataru-komisi-vi-pastikan-kesiapan-himbara/"
+    },
+    {
+      "title": "Kualitas Produk Siap Bersaing, Wali Kota Medan Minta Dukungan Kemendag Fasilitasi UMKM Medan Tembus Pasar Ekspor - Pewarta.co",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 01:43:11 GMT",
+      "link": "https://pewarta.co/news/medan/kualitas-produk-siap-bersaing-wali-kota-medan-minta-dukungan-kemendag-fasilitasi-umkm-medan-tembus-pasar-ekspor"
+    },
+    {
+      "title": "Produksi Beras Diproyeksi Meningkat, Bulog Siapkan Serapan 4,4 Juta Ton Tahun Depan - kontan.co.id",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 01:15:43 GMT",
+      "link": "https://nasional.kontan.co.id/news/produksi-beras-diproyeksi-meningkat-bulog-siapkan-serapan-44-juta-ton-tahun-depan"
+    },
+    {
+      "title": "Kemendag dan Bea Cukai Integrasikan Data Ekspor-Impor, Pengawasan Perdagangan Luar Negeri Diperkuat - InfoSAWIT",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 01:05:00 GMT",
+      "link": "https://www.infosawit.com/2026/12/19/kemendag-dan-bea-cukai-integrasikan-data-ekspor-impor-pengawasan-perdagangan-luar-negeri-diperkuat/"
+    },
+    {
+      "title": "Bersama Danantara Indonesia, Telkom Memperkuat Peta Jalan Industri Satelit Nasional - JPNN.com",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 00:30:03 GMT",
+      "link": "https://www.jpnn.com/news/bersama-danantara-indonesia-telkom-memperkuat-peta-jalan-industri-satelit-nasional"
+    },
+    {
       "title": "DPR Ingatkan Pemerintah dan BUMN Jangan Gagap Hadapi Natal dan Tahun Baru – Kalimantan Kita - Kaki News",
       "entity": "Anggia Erma Rini",
       "kind": "anggota",
       "published": "Fri, 18 Dec 2026 22:30:55 GMT",
       "link": "https://kakinews.id/dpr-ingatkan-pemerintah-dan-bumn-jangan-gagap-hadapi-natal-dan-tahun-baru/"
+    },
+    {
+      "title": "Rieke Minta Polisi Ungkap Kronologi Kematian Steven: Dalami Kaitannya dengan Pemilik Rumah - kumparan.com - Kumparan.com",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Fri, 18 Dec 2026 21:30:00 GMT",
+      "link": "https://kumparan.com/kumparannews/rieke-minta-polisi-ungkap-kronologi-kematian-steven-dalami-kaitannya-dengan-pemilik-rumah-28n7LbShQAu"
     },
     {
       "title": "Wali Kota Medan Minta Dukungan Kemendag Fasilitasi UMKM Medan Tembus Pasar Ekspor - edisimedan.com",
@@ -158,48 +200,6 @@
       "kind": "lembaga",
       "published": "Fri, 18 Dec 2026 13:00:00 GMT",
       "link": "https://www.validnews.id/ekonomi/2026/12/18/kemendag-fasilitasi-delapan-eksportir-furnitur-tembus-pasar-korea-selatan-200000044"
-    },
-    {
-      "title": "Kemendag Dorong Peningkatan Produk UMKM - borneonews",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 12:55:00 GMT",
-      "link": "https://borneonews.co.id/berita/10006686-kemendag-dorong-peningkatan-produk-umkm"
-    },
-    {
-      "title": "Komisi VI DPR RI Bersama PLN Perkuat Edukasi Kelistrikan bagi Masyarakat Desa Bengkala - atnews.id",
-      "entity": "I Nengah Senantara",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 12:54:54 GMT",
-      "link": "https://www.atnews.id/portal/news/36529/komisi-vi-dpr-ri-bersama-pln-perkuat-edukasi-kelistrikan-bagi-masyarakat-desa-bengkala"
-    },
-    {
-      "title": "Komisi VI DPR RI Bersama PLN Perkuat Edukasi Kelistrikan bagi Masyarakat Desa Bengkala - atnews.id",
-      "entity": "I Nengah Senantara",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 12:54:54 GMT",
-      "link": "https://www.atnews.id/portal/news/36529/"
-    },
-    {
-      "title": "Komisi VI DPR RI Bersama PLN Perkuat Edukasi Kelistrikan bagi Masyarakat Desa Bengkala - atnews.id",
-      "entity": "I Nengah Senantara",
-      "kind": "anggota",
-      "published": "Fri, 18 Dec 2026 12:54:54 GMT",
-      "link": "https://atnews.id/portal/news/36529/"
-    },
-    {
-      "title": "Kemendag Fasilitasi Delapan Eksportir Furnitur Tembus Pasar Korea Selatan - Validnews",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 12:42:17 GMT",
-      "link": "https://validnews.id/ekonomi/2026/12/18/kemendag-fasilitasi-delapan-eksportir-furnitur-tembus-pasar-korea-selatan-200000044"
-    },
-    {
-      "title": "BP BUMN Minta BSI Percepat Pertumbuhan Bisnis, Tingkatkan DPK dan Jumlah Nasabah - Iconomics",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Fri, 18 Dec 2026 11:45:04 GMT",
-      "link": "https://www.theiconomics.com/art-of-execution/bp-bumn-minta-bsi-percepat-pertumbuhan-bisnis-tingkatkan-dpk-dan-jumlah-nasabah/"
     }
   ]
 }
