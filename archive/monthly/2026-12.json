@@ -1,10 +1,10 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-20T16:48:42.070742",
+  "generated_at": "2026-12-20T20:26:42.404864",
   "party_counts_7d": {
     "Gerindra": 30,
-    "PDI-P": 22,
-    "Golkar": 28,
+    "PDI-P": 24,
+    "Golkar": 24,
     "NasDem": 11,
     "PKB": 43,
     "PKS": 11,
@@ -12,7 +12,7 @@
     "Demokrat": 1
   },
   "party_counts_30d": {
-    "Gerindra": 62,
+    "Gerindra": 61,
     "PDI-P": 74,
     "Golkar": 91,
     "NasDem": 35,
@@ -37,10 +37,10 @@
     "bumn": 88,
     "perdagangan": 24,
     "investasi": 35,
-    "ekspor": 12,
+    "ekspor": 11,
     "umkm": 35,
     "impor": 7,
-    "koperasi": 44,
+    "koperasi": 46,
     "danantara": 54,
     "ipo": 2,
     "kartel-monopoli": 14,
@@ -50,7 +50,7 @@
     "Andre Rosiade": 20,
     "Muhammad Husein Fadlulloh": 9,
     "Mulan Jameela": 8,
-    "Kawendra Lukistian": 12,
+    "Kawendra Lukistian": 11,
     "Unru Baso": 2,
     "Mulyadi": 11,
     "Adisatrya Suryo Sulisto": 5,
@@ -89,12 +89,33 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 47,
-    "Koperasi/UMKM": 77,
+    "Perdagangan": 48,
+    "Koperasi/UMKM": 79,
     "Kinerja BUMN": 10,
     "Hukum/Audit": 8
   },
   "top_headlines": [
+    {
+      "title": "Politikus PDIP Rieke minta Komisi III DPR kawal ketat Polri tangani tragedi tewasnya Steven Stefanus - lensaindonesia",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sun, 20 Dec 2026 18:49:47 GMT",
+      "link": "https://www.lensaindonesia.com/politikus-pdip-rieke-minta-komisi-iii-dpr-kawal-ketat-polri-tangani-tragedi-tewasnya-steven-stevanus/"
+    },
+    {
+      "title": "Wali Kota Helldy Diusulkan Menerima Penghargaan “Tokoh Penggerak Koperasi Utama - Berita Cilegon",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 17:46:44 GMT",
+      "link": "https://berita.cilegon.go.id/baca/Wali-Kota-Helldy-Diusulkan-Menerima-Penghargaan-%E2%80%9CTokoh-Penggerak-Koperasi-Utama/20261221/MTEyNg%3D%3D"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Sambangi Solok, Dorong Pelestarian Warisan Pemikiran Muhammad Yamin - gesuri.id",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sun, 20 Dec 2026 16:57:00 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-sambangi-solok-dorong-pelestarian-warisan-pemikiran-muhammad-yamin-b2qgjZbkrp"
+    },
     {
       "title": "Kemendag Apresiasi Kontribusi Surveyor dalam Verifikasi Teknis Ekspor - investor.id",
       "entity": "Kementerian Perdagangan",
@@ -178,27 +199,6 @@
       "kind": "anggota",
       "published": "Sun, 20 Dec 2026 12:48:50 GMT",
       "link": "https://kabarpolitik.com/kebijakan-hapus-tagih-utang-i-nengah-senantara-minta-transparansi-perbankan/"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Desak Polisi Transparan Usut Kematian Pengusaha Showroom Mobil di Depok - gesuri.id",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 12:33:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-desak-polisi-transparan-usut-kematian-pengusaha-showroom-mobil-di-depok-b2qgjZbkqY"
-    },
-    {
-      "title": "Menkop Dorong Keterlibatan Gen Z agar Koperasi Lebih Relevan dengan Anak Muda - Suara.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 11:46:35 GMT",
-      "link": "https://www.suara.com/news/2026/12/20/184635/menkop-dorong-keterlibatan-gen-z-agar-koperasi-lebih-relevan-dengan-anak-muda"
-    },
-    {
-      "title": "Prabowo Bawa Peluang Investasi Besar untuk Indonesia. - Kompasiana.com",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 11:16:59 GMT",
-      "link": "https://www.kompasiana.com/wilsonabraham1309/6b27b92bc925c46a851564b7/prabowo-bawa-peluang-investasi-besar-untuk-indonesia"
     }
   ]
 }
