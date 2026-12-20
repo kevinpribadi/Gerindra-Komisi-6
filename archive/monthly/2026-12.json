@@ -1,6 +1,6 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-19T21:52:30.555418",
+  "generated_at": "2026-12-20T00:27:04.041922",
   "party_counts_7d": {
     "Gerindra": 29,
     "PDI-P": 19,
@@ -39,7 +39,7 @@
     "ekspor": 11,
     "investasi": 34,
     "impor": 8,
-    "koperasi": 43,
+    "koperasi": 42,
     "danantara": 56,
     "ipo": 2,
     "kartel-monopoli": 14,
@@ -89,12 +89,19 @@
   },
   "early_warning_counts": {
     "Perdagangan": 46,
-    "Koperasi/UMKM": 75,
+    "Koperasi/UMKM": 74,
     "Kinerja BUMN": 9,
     "Hukum/Audit": 7,
     "Konflik Publik": 1
   },
   "top_headlines": [
+    {
+      "title": "Pengurus Dekopinda Kota Cilegon Periode 2026–2031 Resmi Dilantik - Berita Cilegon",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Sat, 19 Dec 2026 21:56:21 GMT",
+      "link": "https://berita.cilegon.go.id/baca/Pengurus-Dekopinda-Kota-Cilegon-Periode-2026%E2%80%932031-Resmi-Dilantik/20261220/Mjk5MTUy"
+    },
     {
       "title": "Andre Rosiade Dorong BTS di Bukit Bais Solok Dibangun: 2027 Warga Nikmati Sinyal - detikNews",
       "entity": "Andre Rosiade",
@@ -192,13 +199,6 @@
       "kind": "anggota",
       "published": "Sat, 19 Dec 2026 07:52:49 GMT",
       "link": "https://diksimerdeka.com/2026/12/19/gusti-ngurah-kesuma-kelakan-umkm/"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Telusuri Jejak Muhammad Yamin di Kota Solok - Go Parlement",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sat, 19 Dec 2026 07:43:00 GMT",
-      "link": "https://www.goparlement.com/2026/12/rieke-diah-pitaloka-telusuri-jejak.html"
     }
   ]
 }
