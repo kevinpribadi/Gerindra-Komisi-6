@@ -1,24 +1,24 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-20T11:37:23.779402",
+  "generated_at": "2026-12-20T16:48:42.070742",
   "party_counts_7d": {
     "Gerindra": 30,
     "PDI-P": 22,
     "Golkar": 28,
     "NasDem": 11,
-    "PKB": 44,
+    "PKB": 43,
     "PKS": 11,
-    "PAN": 2,
+    "PAN": 3,
     "Demokrat": 1
   },
   "party_counts_30d": {
     "Gerindra": 62,
     "PDI-P": 74,
     "Golkar": 91,
-    "NasDem": 34,
+    "NasDem": 35,
     "PKB": 76,
     "PKS": 30,
-    "PAN": 9,
+    "PAN": 10,
     "Demokrat": 24
   },
   "agency_counts_30d": {
@@ -36,11 +36,11 @@
   "topic_counts_30d": {
     "bumn": 88,
     "perdagangan": 24,
-    "umkm": 36,
-    "ekspor": 11,
-    "investasi": 34,
-    "impor": 8,
-    "koperasi": 41,
+    "investasi": 35,
+    "ekspor": 12,
+    "umkm": 35,
+    "impor": 7,
+    "koperasi": 44,
     "danantara": 54,
     "ipo": 2,
     "kartel-monopoli": 14,
@@ -71,7 +71,7 @@
     "Rizki Faisal": 7,
     "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
-    "I Nengah Senantara": 8,
+    "I Nengah Senantara": 9,
     "Rudi Hartono Bangun": 3,
     "Subardi": 3,
     "Anggia Erma Rini": 20,
@@ -83,123 +83,122 @@
     "Rizal Bawazier": 6,
     "Ghufran": 1,
     "Ismail": 3,
-    "Abdul Hakim Bafagih": 4,
+    "Abdul Hakim Bafagih": 5,
     "Iskandar": 5,
     "Sartono": 4,
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 48,
-    "Koperasi/UMKM": 73,
-    "Kinerja BUMN": 9,
-    "Hukum/Audit": 8,
-    "Konflik Publik": 1
+    "Perdagangan": 47,
+    "Koperasi/UMKM": 77,
+    "Kinerja BUMN": 10,
+    "Hukum/Audit": 8
   },
   "top_headlines": [
+    {
+      "title": "Kemendag Apresiasi Kontribusi Surveyor dalam Verifikasi Teknis Ekspor - investor.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 16:27:00 GMT",
+      "link": "https://investor.id/business/466586/kemendag-apresiasi-kontribusi-surveyor-dalam-verifikasi-teknis-ekspor"
+    },
+    {
+      "title": "Andre Rosiade: Alokasi IJD Tanah Datar 2026 Terbesar di Sumatera Barat - Go Parlement",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sun, 20 Dec 2026 15:50:00 GMT",
+      "link": "https://www.goparlement.com/2026/12/andre-rosiade-alokasi-ijd-tanah-datar.html"
+    },
+    {
+      "title": "Andre Rosiade Cek Perbaikan Jalan Payakumbuh-Batusangkar, Targetkan Mulus 2027 - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sun, 20 Dec 2026 14:58:00 GMT",
+      "link": "https://news.detik.com/berita/d-8806613/andre-rosiade-cek-perbaikan-jalan-payakumbuh-batusangkar-targetkan-mulus-2027"
+    },
+    {
+      "title": "DEKOPIN Gelar Rapimnas di Cibubur, Usung Semangat Koperasi Next Level - RM.ID",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 14:17:00 GMT",
+      "link": "https://rm.id/baca-berita/ekonomi-bisnis/339857/dekopin-gelar-rapimnas-di-cibubur-usung-semangat-koperasi-next-level"
+    },
+    {
+      "title": "DEKOPIN Gelar Rapimnas di Cibubur, Usung Semangat Koperasi Next Level - RM.ID",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 14:17:00 GMT",
+      "link": "https://rm.id/baca-berita/ekonomi-bisnis/339857/dekopin-gelar-rapimnas-di-cibubur-usung-semangat-koperasi-next-level"
+    },
+    {
+      "title": "Rapimnas 2026, DEKOPIN Siapkan Transformasi Koperasi Berbasis Digital dan Gen Z - Siaga Indonesia",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 14:05:00 GMT",
+      "link": "https://siagaindonesia.id/rapimnas-2026-dekopin-siapkan-transformasi-koperasi-berbasis-digital-dan-gen-z"
+    },
+    {
+      "title": "Rapimnas 2026, DEKOPIN Siapkan Transformasi Koperasi Berbasis Digital dan Gen Z - Siaga Indonesia",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 14:05:00 GMT",
+      "link": "https://siagaindonesia.id/rapimnas-2026-dekopin-siapkan-transformasi-koperasi-berbasis-digital-dan-gen-z"
+    },
+    {
+      "title": "Danantara dan Telkom Perkuat Industri Satelit Nasional, Dorong Kedaulatan Digital Indonesia - KilasJatim.com",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 13:40:08 GMT",
+      "link": "https://kilasjatim.com/2026/12/20/danantara-dan-telkom-perkuat-industri-satelit-nasional-dorong-kedaulatan-digital-indonesia/"
+    },
+    {
+      "title": "Menkop Ferry Dorong Dekopin Perkuat Ekosistem Bisnis Koperasi Nasional - Inilah.com",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 13:37:00 GMT",
+      "link": "https://www.inilah.com/menkop-ferry-dorong-dekopin-perkuat-ekosistem-bisnis-koperasi-nasional"
+    },
+    {
+      "title": "Menkop Ferry Dorong Dekopin Perkuat Ekosistem Bisnis Koperasi Nasional - Inilah.com",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 13:37:00 GMT",
+      "link": "https://www.inilah.com/menkop-ferry-dorong-dekopin-perkuat-ekosistem-bisnis-koperasi-nasional"
+    },
+    {
+      "title": "Revitalisasi Pabrik Gula Jadi Perhatian, Abdul Hakim Bafagih Soroti Pembiayaan PT Garam - Kabarpolitik.com",
+      "entity": "Abdul Hakim Bafagih",
+      "kind": "anggota",
+      "published": "Sun, 20 Dec 2026 12:51:08 GMT",
+      "link": "https://kabarpolitik.com/revitalisasi-pabrik-gula-jadi-perhatian-abdul-hakim-bafagih-soroti-pembiayaan-pt-garam/"
+    },
+    {
+      "title": "Kebijakan Hapus Tagih Utang, I Nengah Senantara Minta Transparansi Perbankan - Kabarpolitik.com",
+      "entity": "I Nengah Senantara",
+      "kind": "anggota",
+      "published": "Sun, 20 Dec 2026 12:48:50 GMT",
+      "link": "https://kabarpolitik.com/kebijakan-hapus-tagih-utang-i-nengah-senantara-minta-transparansi-perbankan/"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Desak Polisi Transparan Usut Kematian Pengusaha Showroom Mobil di Depok - gesuri.id",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sun, 20 Dec 2026 12:33:00 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-desak-polisi-transparan-usut-kematian-pengusaha-showroom-mobil-di-depok-b2qgjZbkqY"
+    },
+    {
+      "title": "Menkop Dorong Keterlibatan Gen Z agar Koperasi Lebih Relevan dengan Anak Muda - Suara.com",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 11:46:35 GMT",
+      "link": "https://www.suara.com/news/2026/12/20/184635/menkop-dorong-keterlibatan-gen-z-agar-koperasi-lebih-relevan-dengan-anak-muda"
+    },
     {
       "title": "Prabowo Bawa Peluang Investasi Besar untuk Indonesia. - Kompasiana.com",
       "entity": "Danantara",
       "kind": "lembaga",
       "published": "Sun, 20 Dec 2026 11:16:59 GMT",
       "link": "https://www.kompasiana.com/wilsonabraham1309/6b27b92bc925c46a851564b7/prabowo-bawa-peluang-investasi-besar-untuk-indonesia"
-    },
-    {
-      "title": "Siapkan Dana Refund Rp456 Miliar, Danantara Janji Tuntaskan Masalah LRT City – Kalimantan Kita - kakinews.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 10:23:46 GMT",
-      "link": "https://kakinews.id/siapkan-dana-refund-rp456-miliar-danantara-janji-tuntaskan-masalah-lrt-city/"
-    },
-    {
-      "title": "Ferry Dorong Perempuan Pimpin Sektor Keuangan dan Lingkungan - Limapagi",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 10:13:59 GMT",
-      "link": "https://www.limapagi.id/ferry-dorong-perempuan-sektor-strategis"
-    },
-    {
-      "title": "Andre Rosiade Tinjau Proyek Jalan Tanah Datar Rp 15,98 M, Terbesar di Sumbar - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 09:57:27 GMT",
-      "link": "https://news.detik.com/berita/d-8806281/andre-rosiade-tinjau-proyek-jalan-tanah-datar-rp-15-98-m-terbesar-di-sumbar"
-    },
-    {
-      "title": "Menkop: Koperasi Modern Alternatif Karier Lulusan Perguruan Tinggi - Inilah.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 09:51:00 GMT",
-      "link": "https://www.inilah.com/menkop-koperasi-modern-alternatif-karier-lulusan-perguruan-tinggi"
-    },
-    {
-      "title": "Komisi III DPR RI Apresiasi Polri Tetapkan Edy Mulyadi Sebagai Tersangka Kasus Dugaan Penghinaan IKN Baru - Tribratanews",
-      "entity": "Mulyadi",
-      "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 09:27:33 GMT",
-      "link": "https://tribratanews.polri.go.id/article/komisi-iii-dpr-ri-apresiasi-polri-tetapkan-edy-mulyadi-sebagai-tersangka-kasus-dugaan-penghinaan-ikn-baru"
-    },
-    {
-      "title": "Penguatan Perlindungan Diyakini Efektif Cegah Penipuan Digital - MetroTVNews.com",
-      "entity": "BPKN",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 08:57:07 GMT",
-      "link": "https://www.metrotvnews.com/read/K5nC14Ez-penguatan-perlindungan-diyakini-efektif-cegah-penipuan-digital"
-    },
-    {
-      "title": "Andre Rosiade Ungkap 179 Sekolah di Tanah Datar Direvitalisasi pada 2026 - kumparan.com - Kumparan.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 08:02:00 GMT",
-      "link": "https://kumparan.com/kumparannews/andre-rosiade-ungkap-179-sekolah-di-tanah-datar-direvitalisasi-pada-2026-28njFu0bZhu"
-    },
-    {
-      "title": "Menkop: Koperasi modern bisa jadi pilihan bekerja bagi anak muda - ANTARA News",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 07:48:06 GMT",
-      "link": "https://www.antaranews.com/berita/5929634/menkop-koperasi-modern-bisa-jadi-pilihan-bekerja-bagi-anak-muda"
-    },
-    {
-      "title": "Kompas.com Mengulas Perjalanan Kami dari Media Lokal Bekasi Menuju Publikasi Digital Nasional - Mediapatriot.co.id",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 07:39:15 GMT",
-      "link": "https://www.mediapatriot.co.id/2026/12/20/rapimnas-dekopin-2026-di-kabupaten-bogor-bambang-haryadi-serukan-hentikan-ego-sektoral-menkop-ferry-juliantono-paparkan-capaian-kopdes-merah-putih/"
-    },
-    {
-      "title": "179 Sekolah di Tanah Datar Direvitalisasi, Andre Rosiade: Komitmen Presiden - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 07:36:31 GMT",
-      "link": "https://news.detik.com/berita/d-8806118/179-sekolah-di-tanah-datar-direvitalisasi-andre-rosiade-komitmen-presiden"
-    },
-    {
-      "title": "Mengawal Pertumbuhan Ekonomi, KPPU Fokus pada Persaingan Usaha di Sektor Strategis - indoposco.id",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 07:06:36 GMT",
-      "link": "https://indoposco.id/2026/12/20/mengawal-pertumbuhan-ekonomi-kppu-fokus-pada-persaingan-usaha-di-sektor-strategis/"
-    },
-    {
-      "title": "Gde Sumarjaya Linggih: Calon Pekerja Migran Harus Mendapat Kemudahan Pelayanan - Fraksi Partai Golkar",
-      "entity": "Gde Sumarjaya Linggih",
-      "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 07:00:37 GMT",
-      "link": "https://www.fraksigolkar.com/read/2969/gde-sumarjaya-linggih-calon-pekerja-migran-harus-mendapat-kemudahan-pelayanan"
-    },
-    {
-      "title": "Anggota DPR Usulkan BPKP Lakukan Audit untuk Buktikan Klaim Beroperasinya 13 Ribuan KDKMP - Suara Surabaya",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 06:58:02 GMT",
-      "link": "https://www.suarasurabaya.net/kelanakota/2026/anggota-dpr-usulkan-bpkp-lakukan-audit-untuk-buktikan-klaim-beroperasinya-13-ribuan-kdkmp/"
-    },
-    {
-      "title": "Pengusaha Mobil Mewah Meninggal Kena Tembak di Rumah Anak Eks Kapolri, DPR RI: Keluarga Polisi Juga Sipil, Jangan Kebal! - CATRAWARTA",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 05:20:00 GMT",
-      "link": "https://www.catrawarta.com/warta/pengusaha-mobil-mewah-meninggal-kena-tembak-di-rumah-anak-eks-kapolri-dpr-ri-keluarga-polisi-juga-sipil-jangan-kebal/"
     }
   ]
 }
