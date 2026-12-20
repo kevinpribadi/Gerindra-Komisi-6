@@ -1,23 +1,24 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-20T00:27:04.041922",
+  "generated_at": "2026-12-20T05:53:42.050313",
   "party_counts_7d": {
     "Gerindra": 29,
-    "PDI-P": 19,
-    "Golkar": 26,
+    "PDI-P": 22,
+    "Golkar": 27,
     "NasDem": 11,
-    "PKB": 45,
+    "PKB": 44,
     "PKS": 11,
+    "PAN": 1,
     "Demokrat": 1
   },
   "party_counts_30d": {
     "Gerindra": 62,
-    "PDI-P": 73,
+    "PDI-P": 74,
     "Golkar": 90,
     "NasDem": 34,
-    "PKB": 77,
+    "PKB": 76,
     "PKS": 31,
-    "PAN": 8,
+    "PAN": 9,
     "Demokrat": 24
   },
   "agency_counts_30d": {
@@ -33,14 +34,14 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 89,
-    "perdagangan": 22,
+    "bumn": 88,
+    "perdagangan": 24,
     "umkm": 36,
     "ekspor": 11,
-    "investasi": 34,
+    "investasi": 33,
     "impor": 8,
     "koperasi": 42,
-    "danantara": 56,
+    "danantara": 55,
     "ipo": 2,
     "kartel-monopoli": 14,
     "merger-akuisisi": 7
@@ -52,14 +53,14 @@
     "Kawendra Lukistian": 12,
     "Unru Baso": 2,
     "Mulyadi": 10,
-    "Adisatrya Suryo Sulisto": 4,
+    "Adisatrya Suryo Sulisto": 5,
     "Mufti Anam": 11,
-    "Darmadi Durianto": 14,
+    "Darmadi Durianto": 13,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 5,
     "Sadarestuwati": 7,
     "Ida Nurlaela": 3,
-    "Budi Sulistyono": 3,
+    "Budi Sulistyono": 4,
     "Totok Hedi Santosa": 6,
     "Nurdin Halid": 20,
     "Gde Sumarjaya Linggih": 15,
@@ -76,25 +77,60 @@
     "Anggia Erma Rini": 20,
     "Rivqy Abdul Halim": 15,
     "Nasim Khan": 20,
-    "Ida Fauziyah": 17,
+    "Ida Fauziyah": 16,
     "Imas Aan Ubudiah": 5,
     "Amin Ak.": 20,
     "Rizal Bawazier": 6,
     "Ghufran": 1,
     "Ismail": 4,
-    "Abdul Hakim Bafagih": 2,
+    "Abdul Hakim Bafagih": 3,
     "Iskandar": 6,
     "Sartono": 4,
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 46,
+    "Perdagangan": 48,
     "Koperasi/UMKM": 74,
     "Kinerja BUMN": 9,
     "Hukum/Audit": 7,
     "Konflik Publik": 1
   },
   "top_headlines": [
+    {
+      "title": "Pengusaha Mobil Mewah Meninggal Kena Tembak di Rumah Anak Eks Kapolri, DPR RI: Keluarga Polisi Juga Sipil, Jangan Kebal! - CATRAWARTA",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sun, 20 Dec 2026 05:20:00 GMT",
+      "link": "https://www.catrawarta.com/warta/pengusaha-mobil-mewah-meninggal-kena-tembak-di-rumah-anak-eks-kapolri-dpr-ri-keluarga-polisi-juga-sipil-jangan-kebal/"
+    },
+    {
+      "title": "Revitalisasi Pabrik Gula Jadi Perhatian, Hakim Bafagih Soroti Pembiayaan PT Garam - DPR RI",
+      "entity": "Abdul Hakim Bafagih",
+      "kind": "anggota",
+      "published": "Sun, 20 Dec 2026 05:02:46 GMT",
+      "link": "https://www.dpr.go.id/kegiatan-dpr/berita/Revitalisasi-Pabrik-Gula-Jadi-Perhatian-Hakim-Bafagih-Soroti-Pembiayaan-PT-Garam-71970"
+    },
+    {
+      "title": "Adisatrya Suryo Tekankan Peran Strategis PT SGN dan PT Garam Sebagai Off-Taker dan Pendamping Petani - www.gesuri.id",
+      "entity": "Adisatrya Suryo Sulisto",
+      "kind": "anggota",
+      "published": "Sun, 20 Dec 2026 04:37:51 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/adisatrya-suryo-tekankan-peran-strategis-pt-sgn-dan-pt-garam-sebagai-off-taker-dan-pendamping-petani-b2qgjZbkq2"
+    },
+    {
+      "title": "Serial Best Practise Koperasi Indonesia 2026 : Koperasi Astra, Membangun Kesejahteraan Anggota Melalui Ekosistem Bisnis dan Profesionalisme Manajemen - Berita Koperasi",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 04:28:00 GMT",
+      "link": "https://www.beritakoperasi.com/koperasi-astra-best-practise-koperasi-indonesia/"
+    },
+    {
+      "title": "Airin Rico Waas dan Wamen Perdagangan Pantau Bahan Pokok di Pasar Sukaramai, Harga dan Stok Relatif Aman - Ini Medan Bung",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 20 Dec 2026 01:21:06 GMT",
+      "link": "https://www.inimedanbung.com/medan/airin-rico-waas-dan-wamen-perdagangan-pantau-bahan-pokok-di-pasar-sukaramai-harga-dan-stok-relatif-aman/56015/"
+    },
     {
       "title": "Pengurus Dekopinda Kota Cilegon Periode 2026–2031 Resmi Dilantik - Berita Cilegon",
       "entity": "Dekopin",
@@ -164,41 +200,6 @@
       "kind": "lembaga",
       "published": "Sat, 19 Dec 2026 12:23:20 GMT",
       "link": "https://majalahnurani.com/2026/12/19/kppu-surabaya-perkuat-pengawasan-pangan-jelang-natal-dan-tahun-baru/"
-    },
-    {
-      "title": "BP BUMN Tutup 400 Perusahaan, dan Ditargetkan Capai 512 hingga Akhir 2026 - Iconomics",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 12:10:16 GMT",
-      "link": "https://www.theiconomics.com/art-of-execution/bp-bumn-tutup-400-perusahaan-dan-ditargetkan-capai-512-hingga-akhir-2026/"
-    },
-    {
-      "title": "KPPU Surabaya Awasi Distribusi Pangan Jelang Natal dan Tahun Baru - Suara Merdeka Surabaya - Suara Merdeka Surabaya",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 11:50:00 GMT",
-      "link": "https://surabaya.suaramerdeka.com/ekonomi/106118061896/kppu-surabaya-awasi-distribusi-pangan-jelang-natal-dan-tahun-baru"
-    },
-    {
-      "title": "KSP Kawal Penguatan Tata Kelola Sampah di Bandung Raya, Dorong Ekonomi Sirkular dan Pemberdayaan Masyarakat - Kantor Staf Presiden",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 10:37:32 GMT",
-      "link": "https://www.ksp.go.id/ksp-kawal-penguatan-tata-kelola-sampah-di-bandung-raya-dorong-ekonomi-sirkular-dan-pemberdayaan-masyarakat.html"
-    },
-    {
-      "title": "Kemendag Akan Beri Sanksi ke Pelaku Usaha Minyak yang Tak Ikut Aturan - Tribratanews",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sat, 19 Dec 2026 09:40:00 GMT",
-      "link": "https://tribratanews.polri.go.id/article/kemendag-akan-beri-sanksi-ke-pelaku-usaha-minyak-yang-tak-ikut-aturan"
-    },
-    {
-      "title": "Gusti Ngurah Kesuma Kelakan Minta BUMN Siapkan Proyeksi Logistik Nataru, Bantuan UMKM Harus Cepat Cair - diksimerdeka.com",
-      "entity": "I Gusti Ngurah Kesuma Kelakan",
-      "kind": "anggota",
-      "published": "Sat, 19 Dec 2026 07:52:49 GMT",
-      "link": "https://diksimerdeka.com/2026/12/19/gusti-ngurah-kesuma-kelakan-umkm/"
     }
   ]
 }
