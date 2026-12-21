@@ -1,20 +1,20 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-21T06:51:33.650579",
+  "generated_at": "2026-12-21T16:37:03.275672",
   "party_counts_7d": {
     "Gerindra": 29,
-    "PDI-P": 28,
-    "Golkar": 21,
+    "PDI-P": 31,
+    "Golkar": 20,
     "NasDem": 13,
-    "PKB": 49,
-    "PKS": 12,
+    "PKB": 40,
+    "PKS": 13,
     "PAN": 4
   },
   "party_counts_30d": {
-    "Gerindra": 61,
-    "PDI-P": 77,
-    "Golkar": 88,
-    "NasDem": 38,
+    "Gerindra": 58,
+    "PDI-P": 79,
+    "Golkar": 83,
+    "NasDem": 40,
     "PKB": 77,
     "PKS": 30,
     "PAN": 11,
@@ -35,20 +35,20 @@
   "topic_counts_30d": {
     "bumn": 90,
     "perdagangan": 25,
-    "impor": 8,
-    "investasi": 35,
-    "ekspor": 10,
-    "umkm": 34,
-    "koperasi": 45,
+    "impor": 7,
+    "investasi": 36,
+    "ekspor": 4,
+    "koperasi": 43,
     "danantara": 54,
     "ipo": 3,
     "merger-akuisisi": 8,
-    "kartel-monopoli": 12
+    "kartel-monopoli": 12,
+    "umkm": 26
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
     "Muhammad Husein Fadlulloh": 9,
-    "Mulan Jameela": 8,
+    "Mulan Jameela": 5,
     "Kawendra Lukistian": 11,
     "Unru Baso": 2,
     "Mulyadi": 11,
@@ -56,21 +56,21 @@
     "Mufti Anam": 11,
     "Darmadi Durianto": 15,
     "Rieke Diah Pitaloka": 20,
-    "I Gusti Ngurah Kesuma Kelakan": 6,
+    "I Gusti Ngurah Kesuma Kelakan": 9,
     "Sadarestuwati": 7,
     "Ida Nurlaela": 3,
-    "Budi Sulistyono": 4,
+    "Budi Sulistyono": 3,
     "Totok Hedi Santosa": 6,
     "Nurdin Halid": 20,
     "Gde Sumarjaya Linggih": 16,
-    "Ahmad Labib": 13,
-    "Sarifah Suraidah": 2,
+    "Ahmad Labib": 9,
+    "Sarifah Suraidah": 1,
     "Doni Akbar": 11,
     "Firnando Hadityo Ganinduto": 19,
     "Rizki Faisal": 7,
     "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
-    "I Nengah Senantara": 12,
+    "I Nengah Senantara": 14,
     "Rudi Hartono Bangun": 3,
     "Subardi": 3,
     "Anggia Erma Rini": 20,
@@ -88,116 +88,116 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Hukum/Audit": 10,
-    "Perdagangan": 49,
-    "Koperasi/UMKM": 79,
-    "Kinerja BUMN": 12
+    "Hukum/Audit": 9,
+    "Perdagangan": 41,
+    "Koperasi/UMKM": 70,
+    "Kinerja BUMN": 14
   },
   "top_headlines": [
     {
-      "title": "Kesuma Kelakan Minta Edukasi Literasi Keuangan dan Digital Diperluas Hingga Tingkat Desa dan Desa Adat - gesuri.id",
-      "entity": "I Gusti Ngurah Kesuma Kelakan",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 06:03:30 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/kesuma-kelakan-minta-edukasi-literasi-keuangan-dan-digital-diperluas-hingga-tingkat-desa-dan-desa-adat-b2qgkZbkrL"
+      "title": "BP BUMN bidik tram Bali beroperasi awal 2030 - ANTARA News",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 14:46:40 GMT",
+      "link": "https://www.antaranews.com/berita/5931701/bp-bumn-bidik-tram-bali-beroperasi-awal-2030"
     },
     {
-      "title": "Sopir Truk Blokade Pelabuhan Ketapang-Gilimanuk, DPR Desak Pemerintah Atasi Gangguan Distribusi Logistik - Aktual.com",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 06:00:21 GMT",
-      "link": "https://aktual.com/sopir-truk-blokade-pelabuhan-ketapang-gilimanuk-dpr-desak-pemerintah-atasi-gangguan-distribusi-logistik/"
-    },
-    {
-      "title": "Gandeng Gen Z, DEKOPIN Siapkan Gebrakan Besar untuk Koperasi Indonesia - JPNN.com",
+      "title": "Yolanda Maria Kenalkan Koperasi kepada Generasi Z - www.suaralandak.co.id",
       "entity": "Dekopin",
       "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 05:48:00 GMT",
-      "link": "https://www.jpnn.com/news/gandeng-gen-z-dekopin-siapkan-gebrakan-besar-untuk-koperasi-indonesia"
+      "published": "Mon, 21 Dec 2026 14:33:42 GMT",
+      "link": "https://www.suaralandak.co.id/yolanda-maria-koperasi-gen-z"
     },
     {
-      "title": "Stok Melimpah Tak Cukup, Nasim Khan Minta Bulog Pastikan Harga Gabah Petani Tetap Aman pada 2027 - Afederasi",
-      "entity": "Nasim Khan",
+      "title": "Didampingi Bupati Benny, Andre Rosiade Bantu Warga Terdampak Banjir Di IV Nagari Sijunjung - Jurnal Sumbar",
+      "entity": "Andre Rosiade",
       "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 05:47:00 GMT",
-      "link": "https://afederasi.com/stok-melimpah-tak-cukup-nasim-khan-minta-bulog-pastikan-harga-gabah-petani-tetap-aman-pada-2027"
+      "published": "Mon, 21 Dec 2026 14:00:34 GMT",
+      "link": "https://jurnalsumbar.com/2026/12/didampingi-bupati-benny-andre-rosiade-bantu-warga-terdampak-banjir-di-iv-nagari-sijunjung/"
     },
     {
-      "title": "Menko Pangan Zulhas Bantah Isu 13 Ribu Kopdes Belum Beroperasi, Ini Data SIMKOPDES - MetroTVNews.com",
+      "title": "Jelang TPR WTO ke-8, Kemendag Libatkan 27 K/L Evaluasi Kebijakan Dagang - kontan.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 13:23:08 GMT",
+      "link": "https://industri.kontan.co.id/news/jelang-tpr-wto-ke-8-kemendag-libatkan-27-kl-evaluasi-kebijakan-dagang"
+    },
+    {
+      "title": "Menkop: KDKMP butuh basis data untuk awasi distribusi barang subsidi - ANTARA News",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 05:30:28 GMT",
-      "link": "https://www.metrotvnews.com/read/KYVC0JAL-menko-pangan-zulhas-bantah-isu-13-ribu-kopdes-belum-beroperasi-ini-data-simkopdes"
+      "published": "Mon, 21 Dec 2026 13:05:58 GMT",
+      "link": "https://www.antaranews.com/berita/5931467/menkop-kdkmp-butuh-basis-data-untuk-awasi-distribusi-barang-subsidi"
     },
     {
-      "title": "Stok Beras 4,1 Juta Ton, Nasim Khan: Bulog Harus Pastikan Serapan Petani Optimal - FPKB DPR RI",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 05:15:59 GMT",
-      "link": "https://www.fraksipkb.com/2026/12/21/stok-beras-41-juta-ton-nasim-khan-bulog-harus-pastikan-serapan-petani-optimal/"
-    },
-    {
-      "title": "Andre Rosiade Tinjau Revitalisasi Sekolah di Tanah Datar, Dorong Peningkatan Kualitas Infrastruktur Pendidikan - fraksi gerindra dpr-ri",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 05:14:28 GMT",
-      "link": "https://www.fraksigerindra.id/andre-rosiade-tinjau-revitalisasi-sekolah-di-tanah-datar-dorong-peningkatan-kualitas-infrastruktur-pendidikan/"
-    },
-    {
-      "title": "Koperasi Masuk Era Digital, Gen Z Disiapkan Jadi Penggerak Transformasi - iNews.ID",
-      "entity": "Dekopin",
+      "title": "Kemendag Dorong Kopi hingga Sagu Papua Tembus Pasar Nasional - Kompas.com",
+      "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 05:12:00 GMT",
-      "link": "https://www.inews.id/techno/internet/koperasi-masuk-era-digital-gen-z-disiapkan-jadi-penggerak-transformasi"
+      "published": "Mon, 21 Dec 2026 12:41:00 GMT",
+      "link": "https://money.kompas.com/read/2026/12/21/194100026/kemendag-dorong-kopi-hingga-sagu-papua-tembus-pasar-nasional"
     },
     {
-      "title": "OTT di Kaltim: KPPU Buka Peluang Telaah Dugaan Pengaturan Tender, Ini Batas Kewenangannya - Kaltim Post",
-      "entity": "KPPU",
+      "title": "Menkop Bangun Kolaborasi Riset Bersama BRIN untuk Perkuat Operasionalisasi KDKMP - indoposco.id",
+      "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 04:56:54 GMT",
-      "link": "https://kaltimpost.jawapos.com/utama/2612210029/ott-di-kaltim-kppu-buka-peluang-telaah-dugaan-pengaturan-tender-ini-batas-kewenangannya"
+      "published": "Mon, 21 Dec 2026 12:19:34 GMT",
+      "link": "https://indoposco.id/2026/12/21/menkop-bangun-kolaborasi-riset-bersama-brin-untuk-perkuat-operasionalisasi-kdkmp/"
     },
     {
-      "title": "IEU-CEPA Mulai 2027, Amin Ak: Dorong Pemerintah Siapkan Peta Jalan Industri dan UMKM Siap Tembus Pasar Eropa - Fraksi PKS",
-      "entity": "Amin Ak.",
+      "title": "Nengah Senantara Desak Transparansi Kebijakan Penghapusan Utang - Partai NasDem",
+      "entity": "I Nengah Senantara",
       "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 04:51:57 GMT",
-      "link": "https://fraksi.pks.id/2026/12/21/ieu-cepa-mulai-2027-amin-ak-dorong-pemerintah-siapkan-peta-jalan-industri-dan-umkm-siap-tembus-pasar-eropa/"
+      "published": "Mon, 21 Dec 2026 12:15:08 GMT",
+      "link": "https://partainasdem.id/2026/12/21/nengah-senantara-desak-transparansi-kebijakan-penghapusan-utang/"
     },
     {
-      "title": "Jelang Nataru, DPR Minta Pemerintah Segera Atasi Blokade Pelabuhan Ketapang - RM.ID",
-      "entity": "Anggia Erma Rini",
+      "title": "Pengamanan Nataru, PLN UID Bali Siagakan 71 Posko - Bali Ekbis",
+      "entity": "I Gusti Ngurah Kesuma Kelakan",
       "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 04:39:29 GMT",
-      "link": "https://rm.id/baca-berita/parlemen/339929/jelang-nataru-dpr-minta-pemerintah-segera-atasi-blokade-pelabuhan-ketapang"
+      "published": "Mon, 21 Dec 2026 12:12:08 GMT",
+      "link": "https://www.baliekbis.com/pengamanan-nataru-pln-uid-bali-siagakan-71-posko/"
     },
     {
-      "title": "Blokade Pelabuhan Ketapang Ganggu Distribusi Logistik, Ketua Komisi VI DPR Anggia Minta Pemerintah Bergerak Cepat - Suara Investor",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 04:27:49 GMT",
-      "link": "https://www.suarainvestor.com/blokade-pelabuhan-ketapang-ganggu-distribusi-logistik-ketua-komisi-vi-dpr-anggia-minta-pemerintah-bergerak-cepat/"
-    },
-    {
-      "title": "Andre Rosiade Tinjau Proyek Jalan Rp19 Miliar, Dorong Percepatan Perbaikan Jalur Payakumbuh–Batusangkar - fraksi gerindra dpr-ri",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 04:27:26 GMT",
-      "link": "https://www.fraksigerindra.id/andre-rosiade-tinjau-proyek-jalan-rp19-miliar-dorong-percepatan-perbaikan-jalur-payakumbuh-batusangkar/"
-    },
-    {
-      "title": "Pastikan Transformasi BUMN Pangan Berjalan Baik, Komisi VI DPR Soroti Revitalisasi Pabrik Gula dan Pembiayaan PT Garam - Ipol.id",
-      "entity": "Abdul Hakim Bafagih",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 04:10:04 GMT",
-      "link": "https://ipol.id/2026/12/pastikan-transformasi-bumn-pangan-berjalan-baik-komisi-vi-dpr-soroti-revitalisasi-pabrik-gula-dan-pembiayaan-pt-garam/"
-    },
-    {
-      "title": "KPPU Tetapkan Persetujuan Bersyarat atas Akuisisi Schroder oleh Manulife - Media Indonesia",
-      "entity": "KPPU",
+      "title": "Kemendag Musnahkan Barang Tak Sesuai Ketentuan Senilai Rp50,5 Miliar Sepanjang 2026 - Bisnis.com - Ekonomi",
+      "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 03:51:00 GMT",
-      "link": "https://mediaindonesia.com/ekonomi/969707/kppu-tetapkan-persetujuan-bersyarat-atas-akuisisi-schroder-oleh-manulife"
+      "published": "Mon, 21 Dec 2026 12:00:00 GMT",
+      "link": "https://ekonomi.bisnis.com/read/20261221/12/2031291/kemendag-musnahkan-barang-tak-sesuai-ketentuan-senilai-rp505-miliar-sepanjang-2026"
+    },
+    {
+      "title": "Kecepatan Rilis LK Perkuat Posisi Danantara di Mata Investor Global - benang.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 11:56:15 GMT",
+      "link": "https://benang.id/kecepatan-rilis-lk-perkuat-posisi-danantara-di-mata-investor-global/"
+    },
+    {
+      "title": "PLN Pastikan Kesiapan Pasokan Listrik Bali Selama Libur Nataru - Balipuspanews.com",
+      "entity": "I Gusti Ngurah Kesuma Kelakan",
+      "kind": "anggota",
+      "published": "Mon, 21 Dec 2026 11:43:42 GMT",
+      "link": "https://www.balipuspanews.com/pln-pastikan-kesiapan-pasokan-listrik-bali-selama-libur-nataru.html"
+    },
+    {
+      "title": "Kementerian Perdagangan Terbitkan 3 Permendag Baru, Ini Penjelasan Mendag - indoposco.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 11:18:05 GMT",
+      "link": "https://indoposco.id/2026/12/21/kementerian-perdagangan-terbitkan-3-permendag-baru-ini-penjelasan-mendag/"
+    },
+    {
+      "title": "Kemendag Siap Revitalisasi 5 Pasar Papua Pascakonflik Awal Desember - Validnews.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 11:03:00 GMT",
+      "link": "https://validnews.id/ekonomi/2026/12/21/kemendag-siap-revitalisasi-5-pasar-papua-pascakonflik-awal-desember-180300157"
+    },
+    {
+      "title": "Komitmen Lindungi Konsumen, Pemkab Bekasi Raih Penghargaan Daerah Tertib Ukur 2026 - bekasikab",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 10:25:46 GMT",
+      "link": "https://www.bekasikab.go.id/komitmen-lindungi-konsumen-pemkab-bekasi-raih-penghargaan-daerah-tertib-ukur-2026"
     }
   ]
 }
