@@ -1,24 +1,23 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-21T00:10:56.046505",
+  "generated_at": "2026-12-21T06:51:33.650579",
   "party_counts_7d": {
-    "Gerindra": 30,
-    "PDI-P": 25,
-    "Golkar": 24,
-    "NasDem": 11,
-    "PKB": 43,
-    "PKS": 11,
-    "PAN": 3,
-    "Demokrat": 1
+    "Gerindra": 29,
+    "PDI-P": 28,
+    "Golkar": 21,
+    "NasDem": 13,
+    "PKB": 49,
+    "PKS": 12,
+    "PAN": 4
   },
   "party_counts_30d": {
     "Gerindra": 61,
-    "PDI-P": 75,
-    "Golkar": 91,
-    "NasDem": 35,
-    "PKB": 76,
+    "PDI-P": 77,
+    "Golkar": 88,
+    "NasDem": 38,
+    "PKB": 77,
     "PKS": 30,
-    "PAN": 10,
+    "PAN": 11,
     "Demokrat": 24
   },
   "agency_counts_30d": {
@@ -29,22 +28,22 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 18,
+    "BPK Sabang": 19,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 88,
-    "perdagangan": 24,
+    "bumn": 90,
+    "perdagangan": 25,
+    "impor": 8,
     "investasi": 35,
-    "ekspor": 11,
+    "ekspor": 10,
     "umkm": 34,
-    "impor": 7,
-    "koperasi": 46,
+    "koperasi": 45,
     "danantara": 54,
-    "ipo": 2,
-    "kartel-monopoli": 14,
-    "merger-akuisisi": 7
+    "ipo": 3,
+    "merger-akuisisi": 8,
+    "kartel-monopoli": 12
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
@@ -55,150 +54,150 @@
     "Mulyadi": 11,
     "Adisatrya Suryo Sulisto": 5,
     "Mufti Anam": 11,
-    "Darmadi Durianto": 14,
+    "Darmadi Durianto": 15,
     "Rieke Diah Pitaloka": 20,
-    "I Gusti Ngurah Kesuma Kelakan": 5,
+    "I Gusti Ngurah Kesuma Kelakan": 6,
     "Sadarestuwati": 7,
     "Ida Nurlaela": 3,
     "Budi Sulistyono": 4,
     "Totok Hedi Santosa": 6,
     "Nurdin Halid": 20,
     "Gde Sumarjaya Linggih": 16,
-    "Ahmad Labib": 16,
+    "Ahmad Labib": 13,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 11,
     "Firnando Hadityo Ganinduto": 19,
     "Rizki Faisal": 7,
     "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
-    "I Nengah Senantara": 9,
+    "I Nengah Senantara": 12,
     "Rudi Hartono Bangun": 3,
     "Subardi": 3,
     "Anggia Erma Rini": 20,
     "Rivqy Abdul Halim": 15,
     "Nasim Khan": 20,
-    "Ida Fauziyah": 16,
+    "Ida Fauziyah": 17,
     "Imas Aan Ubudiah": 5,
     "Amin Ak.": 20,
     "Rizal Bawazier": 6,
     "Ghufran": 1,
     "Ismail": 3,
-    "Abdul Hakim Bafagih": 5,
+    "Abdul Hakim Bafagih": 6,
     "Iskandar": 5,
     "Sartono": 4,
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Perdagangan": 48,
+    "Hukum/Audit": 10,
+    "Perdagangan": 49,
     "Koperasi/UMKM": 79,
-    "Kinerja BUMN": 10,
-    "Hukum/Audit": 8
+    "Kinerja BUMN": 12
   },
   "top_headlines": [
     {
-      "title": "Rapimnas II 2026, Dekopin Pacu Transformasi Koperasi: Digitalisasi dan Gen Z Jadi Kekuatan Baru - Papuanewsonline.com",
+      "title": "Kesuma Kelakan Minta Edukasi Literasi Keuangan dan Digital Diperluas Hingga Tingkat Desa dan Desa Adat - gesuri.id",
+      "entity": "I Gusti Ngurah Kesuma Kelakan",
+      "kind": "anggota",
+      "published": "Mon, 21 Dec 2026 06:03:30 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/kesuma-kelakan-minta-edukasi-literasi-keuangan-dan-digital-diperluas-hingga-tingkat-desa-dan-desa-adat-b2qgkZbkrL"
+    },
+    {
+      "title": "Sopir Truk Blokade Pelabuhan Ketapang-Gilimanuk, DPR Desak Pemerintah Atasi Gangguan Distribusi Logistik - Aktual.com",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Mon, 21 Dec 2026 06:00:21 GMT",
+      "link": "https://aktual.com/sopir-truk-blokade-pelabuhan-ketapang-gilimanuk-dpr-desak-pemerintah-atasi-gangguan-distribusi-logistik/"
+    },
+    {
+      "title": "Gandeng Gen Z, DEKOPIN Siapkan Gebrakan Besar untuk Koperasi Indonesia - JPNN.com",
       "entity": "Dekopin",
       "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 23:53:54 GMT",
-      "link": "https://papuanewsonline.com/rapimnas-ii-2026-dekopin-pacu-transformasi-koperasi-digitalisasi-dan-gen-z-jadi-kekuatan-baru"
+      "published": "Mon, 21 Dec 2026 05:48:00 GMT",
+      "link": "https://www.jpnn.com/news/gandeng-gen-z-dekopin-siapkan-gebrakan-besar-untuk-koperasi-indonesia"
     },
     {
-      "title": "Hingga Oktober 2026, BNI Catat Laba Rp 18,28 Triliun - RM.ID",
-      "entity": "Darmadi Durianto",
+      "title": "Stok Melimpah Tak Cukup, Nasim Khan Minta Bulog Pastikan Harga Gabah Petani Tetap Aman pada 2027 - Afederasi",
+      "entity": "Nasim Khan",
       "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 23:44:33 GMT",
-      "link": "https://rm.id/baca-berita/ekonomi-bisnis/339877/diapresiasi-parlemen-hingga-oktober-2026-bni-catat-laba-rp-1828-triliun"
+      "published": "Mon, 21 Dec 2026 05:47:00 GMT",
+      "link": "https://afederasi.com/stok-melimpah-tak-cukup-nasim-khan-minta-bulog-pastikan-harga-gabah-petani-tetap-aman-pada-2027"
     },
     {
-      "title": "Rapimnas II 2026, Dekopin Perkuat Transformasi Koperasi Melalui Digitalisasi dan Regenerasi Gen Z - detik suara rakyat",
-      "entity": "Dekopin",
+      "title": "Menko Pangan Zulhas Bantah Isu 13 Ribu Kopdes Belum Beroperasi, Ini Data SIMKOPDES - MetroTVNews.com",
+      "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 23:23:52 GMT",
-      "link": "https://www.detiksuararakyat.id/rapimnas-ii-2026-dekopin-perkuat-transformasi-koperasi-melalui-digitalisasi-dan-regenerasi-gen-z/"
+      "published": "Mon, 21 Dec 2026 05:30:28 GMT",
+      "link": "https://www.metrotvnews.com/read/KYVC0JAL-menko-pangan-zulhas-bantah-isu-13-ribu-kopdes-belum-beroperasi-ini-data-simkopdes"
     },
     {
-      "title": "Politikus PDIP Rieke minta Komisi III DPR kawal ketat Polri tangani tragedi tewasnya Steven Stefanus - lensaindonesia",
-      "entity": "Rieke Diah Pitaloka",
+      "title": "Stok Beras 4,1 Juta Ton, Nasim Khan: Bulog Harus Pastikan Serapan Petani Optimal - FPKB DPR RI",
+      "entity": "Nasim Khan",
       "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 18:49:47 GMT",
-      "link": "https://www.lensaindonesia.com/politikus-pdip-rieke-minta-komisi-iii-dpr-kawal-ketat-polri-tangani-tragedi-tewasnya-steven-stevanus/"
+      "published": "Mon, 21 Dec 2026 05:15:59 GMT",
+      "link": "https://www.fraksipkb.com/2026/12/21/stok-beras-41-juta-ton-nasim-khan-bulog-harus-pastikan-serapan-petani-optimal/"
     },
     {
-      "title": "Wali Kota Helldy Diusulkan Menerima Penghargaan “Tokoh Penggerak Koperasi Utama - Berita Cilegon",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 17:46:44 GMT",
-      "link": "https://berita.cilegon.go.id/baca/Wali-Kota-Helldy-Diusulkan-Menerima-Penghargaan-%E2%80%9CTokoh-Penggerak-Koperasi-Utama/20261221/MTEyNg%3D%3D"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Sambangi Solok, Dorong Pelestarian Warisan Pemikiran Muhammad Yamin - gesuri.id",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 16:57:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-sambangi-solok-dorong-pelestarian-warisan-pemikiran-muhammad-yamin-b2qgjZbkrp"
-    },
-    {
-      "title": "Kemendag Apresiasi Kontribusi Surveyor dalam Verifikasi Teknis Ekspor - investor.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 16:27:00 GMT",
-      "link": "https://investor.id/business/466586/kemendag-apresiasi-kontribusi-surveyor-dalam-verifikasi-teknis-ekspor"
-    },
-    {
-      "title": "Andre Rosiade: Alokasi IJD Tanah Datar 2026 Terbesar di Sumatera Barat - Go Parlement",
+      "title": "Andre Rosiade Tinjau Revitalisasi Sekolah di Tanah Datar, Dorong Peningkatan Kualitas Infrastruktur Pendidikan - fraksi gerindra dpr-ri",
       "entity": "Andre Rosiade",
       "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 15:50:00 GMT",
-      "link": "https://www.goparlement.com/2026/12/andre-rosiade-alokasi-ijd-tanah-datar.html"
+      "published": "Mon, 21 Dec 2026 05:14:28 GMT",
+      "link": "https://www.fraksigerindra.id/andre-rosiade-tinjau-revitalisasi-sekolah-di-tanah-datar-dorong-peningkatan-kualitas-infrastruktur-pendidikan/"
     },
     {
-      "title": "Andre Rosiade Cek Perbaikan Jalan Payakumbuh-Batusangkar, Targetkan Mulus 2027 - detikNews",
+      "title": "Koperasi Masuk Era Digital, Gen Z Disiapkan Jadi Penggerak Transformasi - iNews.ID",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 05:12:00 GMT",
+      "link": "https://www.inews.id/techno/internet/koperasi-masuk-era-digital-gen-z-disiapkan-jadi-penggerak-transformasi"
+    },
+    {
+      "title": "OTT di Kaltim: KPPU Buka Peluang Telaah Dugaan Pengaturan Tender, Ini Batas Kewenangannya - Kaltim Post",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 04:56:54 GMT",
+      "link": "https://kaltimpost.jawapos.com/utama/2612210029/ott-di-kaltim-kppu-buka-peluang-telaah-dugaan-pengaturan-tender-ini-batas-kewenangannya"
+    },
+    {
+      "title": "IEU-CEPA Mulai 2027, Amin Ak: Dorong Pemerintah Siapkan Peta Jalan Industri dan UMKM Siap Tembus Pasar Eropa - Fraksi PKS",
+      "entity": "Amin Ak.",
+      "kind": "anggota",
+      "published": "Mon, 21 Dec 2026 04:51:57 GMT",
+      "link": "https://fraksi.pks.id/2026/12/21/ieu-cepa-mulai-2027-amin-ak-dorong-pemerintah-siapkan-peta-jalan-industri-dan-umkm-siap-tembus-pasar-eropa/"
+    },
+    {
+      "title": "Jelang Nataru, DPR Minta Pemerintah Segera Atasi Blokade Pelabuhan Ketapang - RM.ID",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Mon, 21 Dec 2026 04:39:29 GMT",
+      "link": "https://rm.id/baca-berita/parlemen/339929/jelang-nataru-dpr-minta-pemerintah-segera-atasi-blokade-pelabuhan-ketapang"
+    },
+    {
+      "title": "Blokade Pelabuhan Ketapang Ganggu Distribusi Logistik, Ketua Komisi VI DPR Anggia Minta Pemerintah Bergerak Cepat - Suara Investor",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Mon, 21 Dec 2026 04:27:49 GMT",
+      "link": "https://www.suarainvestor.com/blokade-pelabuhan-ketapang-ganggu-distribusi-logistik-ketua-komisi-vi-dpr-anggia-minta-pemerintah-bergerak-cepat/"
+    },
+    {
+      "title": "Andre Rosiade Tinjau Proyek Jalan Rp19 Miliar, Dorong Percepatan Perbaikan Jalur Payakumbuh–Batusangkar - fraksi gerindra dpr-ri",
       "entity": "Andre Rosiade",
       "kind": "anggota",
-      "published": "Sun, 20 Dec 2026 14:58:00 GMT",
-      "link": "https://news.detik.com/berita/d-8806613/andre-rosiade-cek-perbaikan-jalan-payakumbuh-batusangkar-targetkan-mulus-2027"
+      "published": "Mon, 21 Dec 2026 04:27:26 GMT",
+      "link": "https://www.fraksigerindra.id/andre-rosiade-tinjau-proyek-jalan-rp19-miliar-dorong-percepatan-perbaikan-jalur-payakumbuh-batusangkar/"
     },
     {
-      "title": "DEKOPIN Gelar Rapimnas di Cibubur, Usung Semangat Koperasi Next Level - RM.ID",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 14:17:00 GMT",
-      "link": "https://rm.id/baca-berita/ekonomi-bisnis/339857/dekopin-gelar-rapimnas-di-cibubur-usung-semangat-koperasi-next-level"
+      "title": "Pastikan Transformasi BUMN Pangan Berjalan Baik, Komisi VI DPR Soroti Revitalisasi Pabrik Gula dan Pembiayaan PT Garam - Ipol.id",
+      "entity": "Abdul Hakim Bafagih",
+      "kind": "anggota",
+      "published": "Mon, 21 Dec 2026 04:10:04 GMT",
+      "link": "https://ipol.id/2026/12/pastikan-transformasi-bumn-pangan-berjalan-baik-komisi-vi-dpr-soroti-revitalisasi-pabrik-gula-dan-pembiayaan-pt-garam/"
     },
     {
-      "title": "DEKOPIN Gelar Rapimnas di Cibubur, Usung Semangat Koperasi Next Level - RM.ID",
-      "entity": "Dekopin",
+      "title": "KPPU Tetapkan Persetujuan Bersyarat atas Akuisisi Schroder oleh Manulife - Media Indonesia",
+      "entity": "KPPU",
       "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 14:17:00 GMT",
-      "link": "https://rm.id/baca-berita/ekonomi-bisnis/339857/dekopin-gelar-rapimnas-di-cibubur-usung-semangat-koperasi-next-level"
-    },
-    {
-      "title": "Rapimnas 2026, DEKOPIN Siapkan Transformasi Koperasi Berbasis Digital dan Gen Z - Siaga Indonesia",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 14:05:00 GMT",
-      "link": "https://siagaindonesia.id/rapimnas-2026-dekopin-siapkan-transformasi-koperasi-berbasis-digital-dan-gen-z"
-    },
-    {
-      "title": "Rapimnas 2026, DEKOPIN Siapkan Transformasi Koperasi Berbasis Digital dan Gen Z - Siaga Indonesia",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 14:05:00 GMT",
-      "link": "https://siagaindonesia.id/rapimnas-2026-dekopin-siapkan-transformasi-koperasi-berbasis-digital-dan-gen-z"
-    },
-    {
-      "title": "Danantara dan Telkom Perkuat Industri Satelit Nasional, Dorong Kedaulatan Digital Indonesia - KilasJatim.com",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 13:40:08 GMT",
-      "link": "https://kilasjatim.com/2026/12/20/danantara-dan-telkom-perkuat-industri-satelit-nasional-dorong-kedaulatan-digital-indonesia/"
-    },
-    {
-      "title": "Menkop Ferry Dorong Dekopin Perkuat Ekosistem Bisnis Koperasi Nasional - Inilah.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sun, 20 Dec 2026 13:37:00 GMT",
-      "link": "https://www.inilah.com/menkop-ferry-dorong-dekopin-perkuat-ekosistem-bisnis-koperasi-nasional"
+      "published": "Mon, 21 Dec 2026 03:51:00 GMT",
+      "link": "https://mediaindonesia.com/ekonomi/969707/kppu-tetapkan-persetujuan-bersyarat-atas-akuisisi-schroder-oleh-manulife"
     }
   ]
 }
