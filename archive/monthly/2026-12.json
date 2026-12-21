@@ -1,19 +1,19 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-21T16:37:03.275672",
+  "generated_at": "2026-12-21T23:26:46.305361",
   "party_counts_7d": {
     "Gerindra": 29,
     "PDI-P": 31,
-    "Golkar": 20,
+    "Golkar": 21,
     "NasDem": 13,
-    "PKB": 40,
+    "PKB": 41,
     "PKS": 13,
     "PAN": 4
   },
   "party_counts_30d": {
     "Gerindra": 58,
     "PDI-P": 79,
-    "Golkar": 83,
+    "Golkar": 84,
     "NasDem": 40,
     "PKB": 77,
     "PKS": 30,
@@ -28,18 +28,18 @@
     "BPKN": 20,
     "KPPU": 20,
     "BP Batam": 20,
-    "BPK Sabang": 19,
+    "BPK Sabang": 20,
     "Dekopin": 20,
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
     "bumn": 90,
-    "perdagangan": 25,
+    "perdagangan": 24,
     "impor": 7,
     "investasi": 36,
     "ekspor": 4,
-    "koperasi": 43,
-    "danantara": 54,
+    "koperasi": 41,
+    "danantara": 55,
     "ipo": 3,
     "merger-akuisisi": 8,
     "kartel-monopoli": 12,
@@ -64,7 +64,7 @@
     "Nurdin Halid": 20,
     "Gde Sumarjaya Linggih": 16,
     "Ahmad Labib": 9,
-    "Sarifah Suraidah": 1,
+    "Sarifah Suraidah": 2,
     "Doni Akbar": 11,
     "Firnando Hadityo Ganinduto": 19,
     "Rizki Faisal": 7,
@@ -89,11 +89,60 @@
   },
   "early_warning_counts": {
     "Hukum/Audit": 9,
-    "Perdagangan": 41,
-    "Koperasi/UMKM": 70,
+    "Perdagangan": 39,
+    "Koperasi/UMKM": 68,
     "Kinerja BUMN": 14
   },
   "top_headlines": [
+    {
+      "title": "Barang Ilegal Rp 50,5 Miliar Dimusnahkan - KONTAN",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 23:07:42 GMT",
+      "link": "https://insight.kontan.co.id/news/barang-ilegal-rp-505-miliar-dimusnahkan"
+    },
+    {
+      "title": "Kolaborasi Riset Kemenkop dan BRIN untuk Perkuat Operasionalisasi KDKMP - Bisnistoday",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 21:59:00 GMT",
+      "link": "https://bisnistoday.co.id/kolaborasi-riset-kemenkop-dan-brin-untuk-perkuat-operasionalisasi-kdkmp/"
+    },
+    {
+      "title": "Kemendag Siapkan Revitalisasi 5 Pasar Pascakonflik di Papua - CNN Indonesia",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 20:45:41 GMT",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261221203432-92-1441584/kemendag-siapkan-revitalisasi-5-pasar-pascakonflik-di-papua"
+    },
+    {
+      "title": "Wamendag Ungkap Masih Banyak Barang Yang Beredar Tidak Sesuai Dengan Ketentuan - Pasardana",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 17:20:00 GMT",
+      "link": "https://pasardana.id/news/2026/12/22/wamendag-ungkap-masih-banyak-barang-yang-beredar-tidak-sesuai-dengan-ketentuan"
+    },
+    {
+      "title": "Sarifah Suraidah Rampungkan Studi Hukum pada 2026 - www.suaralandak.co.id",
+      "entity": "Sarifah Suraidah",
+      "kind": "anggota",
+      "published": "Mon, 21 Dec 2026 17:16:00 GMT",
+      "link": "https://www.suaralandak.co.id/sarifah-suraidah-lulus-hukum"
+    },
+    {
+      "title": "Danantara dan BP BUMN Targetkan Trem Bali Beroperasi 2030 - BeritaSatu.com",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 16:37:18 GMT",
+      "link": "https://www.beritasatu.com/bali/3050312/danantara-dan-bp-bumn-targetkan-trem-bali-beroperasi-2030"
+    },
+    {
+      "title": "KDKMP Butuh Basis Data Terintegrasi Awasi Barang Subsidi - borneonews",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 15:50:00 GMT",
+      "link": "https://borneonews.co.id/berita/10007033-kdkmp-butuh-basis-data-terintegrasi-awasi-barang-subsidi"
+    },
     {
       "title": "BP BUMN bidik tram Bali beroperasi awal 2030 - ANTARA News",
       "entity": "Badan Pengaturan BUMN",
@@ -123,6 +172,20 @@
       "link": "https://industri.kontan.co.id/news/jelang-tpr-wto-ke-8-kemendag-libatkan-27-kl-evaluasi-kebijakan-dagang"
     },
     {
+      "title": "Riyadh - Portal Kemlu",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 21 Dec 2026 13:14:48 GMT",
+      "link": "https://kemlu.go.id/id/riyadh/berita/berita/kolaborasi-kbri-riyadh-kjri-jeddah-dan-kemendag-fasilitasi-10-perusahaan-indonesia-di-saudi-fashion--tex-expo-2026?type=publication"
+    },
+    {
+      "title": "Bupati Benny Apresiasi Dukungan dan Perhatian Andre Rosiade Terhadap Masyarakat Sijunjung - Jurnal Sumbar",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Mon, 21 Dec 2026 13:11:28 GMT",
+      "link": "https://jurnalsumbar.com/2026/12/bupati-benny-apresiasi-dukungan-dan-perhatian-andre-rosiade-terhadap-masyarakat-sijunjung/"
+    },
+    {
       "title": "Menkop: KDKMP butuh basis data untuk awasi distribusi barang subsidi - ANTARA News",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
@@ -135,69 +198,6 @@
       "kind": "lembaga",
       "published": "Mon, 21 Dec 2026 12:41:00 GMT",
       "link": "https://money.kompas.com/read/2026/12/21/194100026/kemendag-dorong-kopi-hingga-sagu-papua-tembus-pasar-nasional"
-    },
-    {
-      "title": "Menkop Bangun Kolaborasi Riset Bersama BRIN untuk Perkuat Operasionalisasi KDKMP - indoposco.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 12:19:34 GMT",
-      "link": "https://indoposco.id/2026/12/21/menkop-bangun-kolaborasi-riset-bersama-brin-untuk-perkuat-operasionalisasi-kdkmp/"
-    },
-    {
-      "title": "Nengah Senantara Desak Transparansi Kebijakan Penghapusan Utang - Partai NasDem",
-      "entity": "I Nengah Senantara",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 12:15:08 GMT",
-      "link": "https://partainasdem.id/2026/12/21/nengah-senantara-desak-transparansi-kebijakan-penghapusan-utang/"
-    },
-    {
-      "title": "Pengamanan Nataru, PLN UID Bali Siagakan 71 Posko - Bali Ekbis",
-      "entity": "I Gusti Ngurah Kesuma Kelakan",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 12:12:08 GMT",
-      "link": "https://www.baliekbis.com/pengamanan-nataru-pln-uid-bali-siagakan-71-posko/"
-    },
-    {
-      "title": "Kemendag Musnahkan Barang Tak Sesuai Ketentuan Senilai Rp50,5 Miliar Sepanjang 2026 - Bisnis.com - Ekonomi",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 12:00:00 GMT",
-      "link": "https://ekonomi.bisnis.com/read/20261221/12/2031291/kemendag-musnahkan-barang-tak-sesuai-ketentuan-senilai-rp505-miliar-sepanjang-2026"
-    },
-    {
-      "title": "Kecepatan Rilis LK Perkuat Posisi Danantara di Mata Investor Global - benang.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 11:56:15 GMT",
-      "link": "https://benang.id/kecepatan-rilis-lk-perkuat-posisi-danantara-di-mata-investor-global/"
-    },
-    {
-      "title": "PLN Pastikan Kesiapan Pasokan Listrik Bali Selama Libur Nataru - Balipuspanews.com",
-      "entity": "I Gusti Ngurah Kesuma Kelakan",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 11:43:42 GMT",
-      "link": "https://www.balipuspanews.com/pln-pastikan-kesiapan-pasokan-listrik-bali-selama-libur-nataru.html"
-    },
-    {
-      "title": "Kementerian Perdagangan Terbitkan 3 Permendag Baru, Ini Penjelasan Mendag - indoposco.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 11:18:05 GMT",
-      "link": "https://indoposco.id/2026/12/21/kementerian-perdagangan-terbitkan-3-permendag-baru-ini-penjelasan-mendag/"
-    },
-    {
-      "title": "Kemendag Siap Revitalisasi 5 Pasar Papua Pascakonflik Awal Desember - Validnews.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 11:03:00 GMT",
-      "link": "https://validnews.id/ekonomi/2026/12/21/kemendag-siap-revitalisasi-5-pasar-papua-pascakonflik-awal-desember-180300157"
-    },
-    {
-      "title": "Komitmen Lindungi Konsumen, Pemkab Bekasi Raih Penghargaan Daerah Tertib Ukur 2026 - bekasikab",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 10:25:46 GMT",
-      "link": "https://www.bekasikab.go.id/komitmen-lindungi-konsumen-pemkab-bekasi-raih-penghargaan-daerah-tertib-ukur-2026"
     }
   ]
 }
