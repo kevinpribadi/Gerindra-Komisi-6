@@ -1,14 +1,15 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-21T23:26:46.305361",
+  "generated_at": "2026-12-22T05:31:10.243700",
   "party_counts_7d": {
-    "Gerindra": 29,
+    "Gerindra": 30,
     "PDI-P": 31,
     "Golkar": 21,
     "NasDem": 13,
-    "PKB": 41,
-    "PKS": 13,
-    "PAN": 4
+    "PKB": 37,
+    "PKS": 14,
+    "PAN": 5,
+    "Demokrat": 1
   },
   "party_counts_30d": {
     "Gerindra": 58,
@@ -16,9 +17,9 @@
     "Golkar": 84,
     "NasDem": 40,
     "PKB": 77,
-    "PKS": 30,
-    "PAN": 11,
-    "Demokrat": 24
+    "PKS": 31,
+    "PAN": 12,
+    "Demokrat": 25
   },
   "agency_counts_30d": {
     "Kementerian BUMN": 20,
@@ -33,25 +34,25 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 90,
+    "bumn": 91,
+    "danantara": 56,
+    "impor": 8,
     "perdagangan": 24,
-    "impor": 7,
     "investasi": 36,
     "ekspor": 4,
-    "koperasi": 41,
-    "danantara": 55,
+    "koperasi": 42,
     "ipo": 3,
     "merger-akuisisi": 8,
-    "kartel-monopoli": 12,
+    "kartel-monopoli": 11,
     "umkm": 26
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
     "Muhammad Husein Fadlulloh": 9,
-    "Mulan Jameela": 5,
+    "Mulan Jameela": 6,
     "Kawendra Lukistian": 11,
     "Unru Baso": 2,
-    "Mulyadi": 11,
+    "Mulyadi": 10,
     "Adisatrya Suryo Sulisto": 5,
     "Mufti Anam": 11,
     "Darmadi Durianto": 15,
@@ -81,19 +82,89 @@
     "Amin Ak.": 20,
     "Rizal Bawazier": 6,
     "Ghufran": 1,
-    "Ismail": 3,
-    "Abdul Hakim Bafagih": 6,
+    "Ismail": 4,
+    "Abdul Hakim Bafagih": 7,
     "Iskandar": 5,
-    "Sartono": 4,
+    "Sartono": 5,
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
     "Hukum/Audit": 9,
-    "Perdagangan": 39,
-    "Koperasi/UMKM": 68,
+    "Perdagangan": 40,
+    "Koperasi/UMKM": 69,
     "Kinerja BUMN": 14
   },
   "top_headlines": [
+    {
+      "title": "Rakercab Demokrat Boalemo Bulat Dorong Erwinsyah Ismail Maju DPR RI 2029 - read.id",
+      "entity": "Ismail",
+      "kind": "anggota",
+      "published": "Tue, 22 Dec 2026 05:23:50 GMT",
+      "link": "https://read.id/rakercab-demokrat-boalemo-bulat-dorong-erwinsyah-ismail-maju-dpr-ri-2029/"
+    },
+    {
+      "title": "Mulan Jameela Minta BUMN Perkebunan Perkuat Hilirisasi Teh Nasional - detikNews",
+      "entity": "Mulan Jameela",
+      "kind": "anggota",
+      "published": "Tue, 22 Dec 2026 04:30:56 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWQ3cGR5YnN1UVI2SWw1ajdIQVlWdzRQSUUtanZjdnRTUmY1SDE2LWRrTHZ3M2U1SEdQTnVWRXp0YWJHTERBQm5fN2ZYWkRrZEw0R1hVT0Q1UFZ4TXpHaC1fOVU0bGdocVd4MTBScWtMcngwSkxqWnpLUFFFMVNndVQ2NDdoMVlSSm03RHJNZDEzUHk4TGRJcWxtaWhndzh4WlpJeDljdjlCV1nSAbABQVVfeXFMT3g1U0RzVFU5QWZRdVlWeEllTkk1THpvVlpldDVuNmxyX3BkdjVpRWE3TUpqd0ZOU0ZNWjF4RWEwM2lGdWZ1bVZIRl9WcU15NEh5VHBIWXFrcU9KREdMTHVEMEx6aEZVNmxIeFFEZXZHY1E5NlhDSEhxOXpnd0dkRkpyc3ZkczEzcVJyUWp4QVk4UE1IcHFFMU5pd2FWREZDVS1CMkFfU3pTQXhCSy15ZzU?oc=5"
+    },
+    {
+      "title": "Jelang Nataru, KPPU Surabaya Perketat Pengawasan Distribusi & Ketersediaan Pangan - pena rakyat news",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 04:15:40 GMT",
+      "link": "https://penarakyatnews.id/2026/12/22/jelang-nataru-kppu-surabaya-perketat-pengawasan-distribusi-ketersediaan-pangan/"
+    },
+    {
+      "title": "Banjir Sumbar Meluas, Andre Rosiade Perjuangkan Tambahan Rp 1,337 Triliun untuk Penanganan 7 Sungai - kumparan.com - Kumparan.com",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Tue, 22 Dec 2026 04:14:00 GMT",
+      "link": "https://kumparan.com/kumparannews/banjir-sumbar-meluas-andre-rosiade-perjuangkan-tambahan-rp-1-337-triliun-untuk-penanganan-7-sungai-28oSSGFie58"
+    },
+    {
+      "title": "Andre Rosiade Beri 250 Paket Sembako ke Pasukan Kebersihan & Petugas LPS Kota Padang - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Tue, 22 Dec 2026 03:44:07 GMT",
+      "link": "https://news.detik.com/berita/d-8808639/andre-rosiade-beri-250-paket-sembako-ke-pasukan-kebersihan-petugas-lps-kota-padang"
+    },
+    {
+      "title": "Andre Rosiade Serahkan 30 Becak Motor untuk Pemko Padang, Targetkan 100 Unit - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Tue, 22 Dec 2026 03:31:22 GMT",
+      "link": "https://news.detik.com/berita/d-8808621/andre-rosiade-serahkan-30-becak-motor-untuk-pemko-padang-targetkan-100-unit"
+    },
+    {
+      "title": "Soal Harga BBM, Legislator Minta Pemerintah Pertimbangkan Kondisi Ekonomi dan Daya Beli Masyarakat - Kedai Pena",
+      "entity": "Sartono",
+      "kind": "anggota",
+      "published": "Tue, 22 Dec 2026 03:24:31 GMT",
+      "link": "https://www.kedaipena.com/soal-harga-bbm-legislator-minta-pemerintah-pertimbangkan-kondisi-ekonomi-dan-daya-beli-masyarakat/"
+    },
+    {
+      "title": "DEKOPIN Siapkan Strategi Pengembangan Koperasi Hadapi Tantangan 2027 - kontan.co.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 02:34:26 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkRxRkpoSGFzNnY0Ym9rQ2dEMXRpby12QS1rTm1CaGFZU2N5Mk9pRXVrWGJnYVFZY0Z2b2kwTUJUUnZMS2NYalBzSGMzLVV1a2NIMFdwUzcwdk0xei0xckFKaEVEbFB6QUlkUk5fdlYzTnFXZG5vdjYtaFhkaUhNRlhreTQzNktOQzJyVDlVdll5bzBPZVZ0emtyU1FPSFVlNVhZWThn0gGfAUFVX3lxTE1uamVBaHlZNnVOYzNFQThnRHAzTGhIc1kxcFdlOFJsQkZqNTVzQVlueTQzVTZQS1R5Tmc3SHpEN09paTE2VEpJOUV1V3ctRnVEU0xvTzA2TEh0V2t3SFg2TzdDY09qa2tNT1UwVDZxU2huUVNUWVhZMmNsWVVWZXVnLU9yZUtIN0lsVlRuY2dwTUtLdUxIazRUMTk0ekF0VQ?oc=5"
+    },
+    {
+      "title": "DEKOPIN Siapkan Strategi Pengembangan Koperasi Hadapi Tantangan 2027 - kontan.co.id",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 02:34:26 GMT",
+      "link": "https://industri.kontan.co.id/news/dekopin-siapkan-strategi-pengembangan-koperasi-hadapi-tantangan-2027"
+    },
+    {
+      "title": "Dekopin Bidik Transformasi Koperasi, Siapkan Strategi Besar pada 2027 - IDN Times",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 01:33:00 GMT",
+      "link": "https://www.idntimes.com/business/economy/dekopin-bidik-transformasi-koperasi-siapkan-strategi-besar-pada-2027-00-gshdq-v4xg8b"
+    },
     {
       "title": "Barang Ilegal Rp 50,5 Miliar Dimusnahkan - KONTAN",
       "entity": "Kementerian Perdagangan",
@@ -128,76 +199,6 @@
       "kind": "anggota",
       "published": "Mon, 21 Dec 2026 17:16:00 GMT",
       "link": "https://www.suaralandak.co.id/sarifah-suraidah-lulus-hukum"
-    },
-    {
-      "title": "Danantara dan BP BUMN Targetkan Trem Bali Beroperasi 2030 - BeritaSatu.com",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 16:37:18 GMT",
-      "link": "https://www.beritasatu.com/bali/3050312/danantara-dan-bp-bumn-targetkan-trem-bali-beroperasi-2030"
-    },
-    {
-      "title": "KDKMP Butuh Basis Data Terintegrasi Awasi Barang Subsidi - borneonews",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 15:50:00 GMT",
-      "link": "https://borneonews.co.id/berita/10007033-kdkmp-butuh-basis-data-terintegrasi-awasi-barang-subsidi"
-    },
-    {
-      "title": "BP BUMN bidik tram Bali beroperasi awal 2030 - ANTARA News",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 14:46:40 GMT",
-      "link": "https://www.antaranews.com/berita/5931701/bp-bumn-bidik-tram-bali-beroperasi-awal-2030"
-    },
-    {
-      "title": "Yolanda Maria Kenalkan Koperasi kepada Generasi Z - www.suaralandak.co.id",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 14:33:42 GMT",
-      "link": "https://www.suaralandak.co.id/yolanda-maria-koperasi-gen-z"
-    },
-    {
-      "title": "Didampingi Bupati Benny, Andre Rosiade Bantu Warga Terdampak Banjir Di IV Nagari Sijunjung - Jurnal Sumbar",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 14:00:34 GMT",
-      "link": "https://jurnalsumbar.com/2026/12/didampingi-bupati-benny-andre-rosiade-bantu-warga-terdampak-banjir-di-iv-nagari-sijunjung/"
-    },
-    {
-      "title": "Jelang TPR WTO ke-8, Kemendag Libatkan 27 K/L Evaluasi Kebijakan Dagang - kontan.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 13:23:08 GMT",
-      "link": "https://industri.kontan.co.id/news/jelang-tpr-wto-ke-8-kemendag-libatkan-27-kl-evaluasi-kebijakan-dagang"
-    },
-    {
-      "title": "Riyadh - Portal Kemlu",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 13:14:48 GMT",
-      "link": "https://kemlu.go.id/id/riyadh/berita/berita/kolaborasi-kbri-riyadh-kjri-jeddah-dan-kemendag-fasilitasi-10-perusahaan-indonesia-di-saudi-fashion--tex-expo-2026?type=publication"
-    },
-    {
-      "title": "Bupati Benny Apresiasi Dukungan dan Perhatian Andre Rosiade Terhadap Masyarakat Sijunjung - Jurnal Sumbar",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Mon, 21 Dec 2026 13:11:28 GMT",
-      "link": "https://jurnalsumbar.com/2026/12/bupati-benny-apresiasi-dukungan-dan-perhatian-andre-rosiade-terhadap-masyarakat-sijunjung/"
-    },
-    {
-      "title": "Menkop: KDKMP butuh basis data untuk awasi distribusi barang subsidi - ANTARA News",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 13:05:58 GMT",
-      "link": "https://www.antaranews.com/berita/5931467/menkop-kdkmp-butuh-basis-data-untuk-awasi-distribusi-barang-subsidi"
-    },
-    {
-      "title": "Kemendag Dorong Kopi hingga Sagu Papua Tembus Pasar Nasional - Kompas.com",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 21 Dec 2026 12:41:00 GMT",
-      "link": "https://money.kompas.com/read/2026/12/21/194100026/kemendag-dorong-kopi-hingga-sagu-papua-tembus-pasar-nasional"
     }
   ]
 }
