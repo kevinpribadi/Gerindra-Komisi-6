@@ -1,12 +1,12 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-22T13:28:25.420250",
+  "generated_at": "2026-12-22T20:11:56.513605",
   "party_counts_7d": {
     "Gerindra": 30,
     "PDI-P": 33,
-    "Golkar": 18,
+    "Golkar": 17,
     "NasDem": 13,
-    "PKB": 36,
+    "PKB": 38,
     "PKS": 16,
     "PAN": 5,
     "Demokrat": 1
@@ -34,17 +34,17 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 91,
+    "bumn": 92,
     "danantara": 56,
-    "impor": 7,
+    "impor": 8,
     "perdagangan": 19,
-    "ekspor": 6,
-    "koperasi": 42,
-    "investasi": 35,
+    "investasi": 38,
+    "ekspor": 7,
+    "koperasi": 44,
     "ipo": 3,
     "merger-akuisisi": 8,
     "kartel-monopoli": 10,
-    "umkm": 26
+    "umkm": 25
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
@@ -90,11 +90,67 @@
   },
   "early_warning_counts": {
     "Hukum/Audit": 10,
-    "Perdagangan": 43,
-    "Koperasi/UMKM": 70,
+    "Perdagangan": 45,
+    "Koperasi/UMKM": 71,
     "Kinerja BUMN": 14
   },
   "top_headlines": [
+    {
+      "title": "Andre Rosiade Bantah Semen Padang FC Dipakai untuk Politik - www.suaralandak.co.id",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Tue, 22 Dec 2026 16:53:43 GMT",
+      "link": "https://www.suaralandak.co.id/andre-rosiade-bantah-isu-politik"
+    },
+    {
+      "title": "Pemko Padang Terima 30 Unit Bentor TJSL BUMN, Andre Rosiade Siapkan Total 100 Unit pada 2027 - Padangkita.com",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Tue, 22 Dec 2026 15:44:06 GMT",
+      "link": "https://padangkita.com/pemko-padang-terima-30-unit-bentor-tjsl-bumn-andre-rosiade-siapkan-total-100-unit-pada-2027/"
+    },
+    {
+      "title": "BP BUMN Targetkan Penyelesaian Trem Bali pada 2030, Progresnya Mulai Tahun Depan - Iconomics",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 15:03:34 GMT",
+      "link": "https://www.theiconomics.com/art-of-execution/bp-bumn-targetkan-penyelesaian-trem-bali-pada-2030-progresnya-mulai-tahun-depan/"
+    },
+    {
+      "title": "Harta Kekayaan Dinilai tak Wajar, Wakil Kepala BP BUMN Dilaporkan ke Kejagung - Suara Pembaharuan",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 14:50:00 GMT",
+      "link": "https://www.suarapembaharuan.com/2026/12/harta-kekayaan-dinilai-tak-wajar-wakil.html"
+    },
+    {
+      "title": "Stok Beras Bulog Tembus 4,1 Juta Ton, Nasim Khan Minta Penyerapan Petani 2027 Dimaksimalkan - Liputan Jatim",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Tue, 22 Dec 2026 14:27:02 GMT",
+      "link": "https://liputanjatim.com/berita/stok-beras-bulog-tembus-41-juta-ton-nasim-khan-minta-penyerapan-petani-2027-dimaksimalkan"
+    },
+    {
+      "title": "Menteri Perdagangan Terbitkan Aturan Baru Ekspor Batu Bara, CPO, dan Paduan Besi - InvestorTrust",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 13:30:00 GMT",
+      "link": "https://investortrust.id/business/126428/menteri-perdagangan-terbitkan-aturan-baru-ekspor-batu-bara-cpo-dan-paduan-besi"
+    },
+    {
+      "title": "DEKOPIN Bidik Gen Z, Koperasi Disiapkan Naik Kelas pada 2027 - investor.id",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 13:20:43 GMT",
+      "link": "https://investor.id/macroeconomy/466896/dekopin-bidik-gen-z-koperasi-disiapkan-naik-kelas-pada-2027"
+    },
+    {
+      "title": "Rapimnas 2026, Dekopin Perkuat Transformasi Koperasi melalui Digitalisasi dan Regenerasi Gen Z - republika.co.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 13:18:00 GMT",
+      "link": "https://rejogja.republika.co.id/berita/tqg55w291/rapimnas-2026-dekopin-perkuat-transformasi-koperasi-melalui-digitalisasi-dan-regenerasi-gen-z"
+    },
     {
       "title": "Rapimnas 2026, Dekopin Perkuat Transformasi Koperasi melalui Digitalisasi dan Regenerasi Gen Z - republika.co.id",
       "entity": "Dekopin",
@@ -143,62 +199,6 @@
       "kind": "anggota",
       "published": "Tue, 22 Dec 2026 11:08:00 GMT",
       "link": "https://kumparan.com/kumparannews/andre-rosiade-serahkan-ambulans-untuk-warga-lambung-bukit-padang-28oX0ghZgq4"
-    },
-    {
-      "title": "Sadarestuwati Soroti Penurunan Kandungan Unsur Hara Pupuk NPK Bersubsidi - gesuri.id",
-      "entity": "Sadarestuwati",
-      "kind": "anggota",
-      "published": "Tue, 22 Dec 2026 11:02:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/sadarestuwati-soroti-penurunan-kandungan-unsur-hara-pupuk-npk-bersubsidi-b2qglZbkt3"
-    },
-    {
-      "title": "Bukan Sekadar Janji, Andre Rosiade Bantu Renovasi Mushola dan Bagikan Sembako di Sijunjung - Kabarpolitik.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Tue, 22 Dec 2026 10:57:09 GMT",
-      "link": "https://kabarpolitik.com/bukan-sekadar-janji-andre-rosiade-bantu-renovasi-mushola-dan-bagikan-sembako-di-sijunjung/"
-    },
-    {
-      "title": "Kemendag Catat Indeks Keberdayaan Konsumen Naik, tetapi Masih Masuk Kategori Kritis - kontan.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 22 Dec 2026 10:29:00 GMT",
-      "link": "https://industri.kontan.co.id/news/kemendag-catat-indeks-keberdayaan-konsumen-naik-tetapi-masih-masuk-kategori-kritis"
-    },
-    {
-      "title": "Andre Rosiade Bantu 30 Bentor Kebersihan Padang - BentengSumbar.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Tue, 22 Dec 2026 10:18:32 GMT",
-      "link": "https://www.bentengsumbar.com/2026/12/andre-rosiade-bantu-30-bentor.html"
-    },
-    {
-      "title": "Peringati Hari Ibu 2026, Demer: Kasih Sayang Ibu Tak Ternilai, Perempuan Berdaya Jadi Kekuatan Menuju Indonesia Emas 2045 - Fraksi Partai Golkar",
-      "entity": "Gde Sumarjaya Linggih",
-      "kind": "anggota",
-      "published": "Tue, 22 Dec 2026 10:08:25 GMT",
-      "link": "https://www.fraksigolkar.com/read/2976/peringati-hari-ibu-2026-demer-kasih-sayang-ibu-tak-ternilai-perempuan-berdaya-jadi-kekuatan-menuju-indonesia-emas-2045"
-    },
-    {
-      "title": "Menkop Gandeng BRIN Perkuat Riset dan Inovasi Program Koperasi Merah Putih - Biz Kompas",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 22 Dec 2026 09:22:00 GMT",
-      "link": "https://biz.kompas.com/read/2026/12/22/162257428/menkop-gandeng-brin-perkuat-riset-dan-inovasi-program-koperasi-merah-putih"
-    },
-    {
-      "title": "Rizal Bawazier: Ibu Adalah Sekolah Pertama yang Tak Pernah Libur - Emsatunews",
-      "entity": "Rizal Bawazier",
-      "kind": "anggota",
-      "published": "Tue, 22 Dec 2026 08:04:30 GMT",
-      "link": "https://emsatunews.co.id/2026/12/rizal-bawazier-ibu-adalah-sekolah-pertama-yang-tak-pernah-libur.html"
-    },
-    {
-      "title": "Banjir di Sumbar Meluas, Andre Rosiade Perjuangkan Tambahan Rp 1,3 T untuk Tangani 7 Sungai - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Tue, 22 Dec 2026 08:00:07 GMT",
-      "link": "https://news.detik.com/berita/d-8808778/banjir-di-sumbar-meluas-andre-rosiade-perjuangkan-tambahan-rp-1-3-t-untuk-tangani-7-sungai"
     }
   ]
 }
