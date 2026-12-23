@@ -1,12 +1,12 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-22T20:11:56.513605",
+  "generated_at": "2026-12-23T01:00:38.028774",
   "party_counts_7d": {
     "Gerindra": 30,
     "PDI-P": 33,
     "Golkar": 17,
     "NasDem": 13,
-    "PKB": 38,
+    "PKB": 37,
     "PKS": 16,
     "PAN": 5,
     "Demokrat": 1
@@ -14,7 +14,7 @@
   "party_counts_30d": {
     "Gerindra": 57,
     "PDI-P": 79,
-    "Golkar": 85,
+    "Golkar": 86,
     "NasDem": 40,
     "PKB": 77,
     "PKS": 33,
@@ -36,9 +36,9 @@
   "topic_counts_30d": {
     "bumn": 92,
     "danantara": 56,
-    "impor": 8,
-    "perdagangan": 19,
-    "investasi": 38,
+    "impor": 9,
+    "perdagangan": 18,
+    "investasi": 39,
     "ekspor": 7,
     "koperasi": 44,
     "ipo": 3,
@@ -67,7 +67,7 @@
     "Ahmad Labib": 8,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 11,
-    "Firnando Hadityo Ganinduto": 19,
+    "Firnando Hadityo Ganinduto": 20,
     "Rizki Faisal": 7,
     "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
@@ -90,11 +90,39 @@
   },
   "early_warning_counts": {
     "Hukum/Audit": 10,
-    "Perdagangan": 45,
+    "Perdagangan": 48,
     "Koperasi/UMKM": 71,
     "Kinerja BUMN": 14
   },
   "top_headlines": [
+    {
+      "title": "Andre Rosiade Geram, Bantah Keras Tunggangi Suporter Demi Kursi DPR - Inilah.com",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Tue, 22 Dec 2026 23:12:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRXJLUVdjV1NNdXdHQjNDakw0S1FzZjFkU0U5UHp1ekxYcWVPT2NhdDhEbVlGMTVyNk15R2lMd1NuWk8wWkZFcGF5N0E0V3h5X2hXbFNNTHFTT3l0WFlSWkdzLWNreGhnRWwyRlo0bTZUMjdvd3BCX0VnSUhuMDFtODlIN0pUQU93S1hEbWdtcWpULXM?oc=5"
+    },
+    {
+      "title": "Pertamina Pangkas 63 Anak Usaha, Fokus Bisnis Inti - borneonews",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 23:06:09 GMT",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSUMxTHpyLWpCelI5bS1UUlVVajRRY3NudGVRQ1p6R0ZNeWpNMjRybUFGSW5ubnAzRFl0eG5QRm9Md3ZUUnZtcmhDdWJscm9ROFk2YTV5U2NpQnlNXzItNjJmZ05BMkF1amVwSDg4VGFyNmpwR2t5ZVdFSmZMSC1scVF4cTUzR21FMEliN3FPYnBuNV9H?oc=5"
+    },
+    {
+      "title": "Mendag Buka Suara soal Harga Tepung Tapioka Melonjak - kontan.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 22:15:10 GMT",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHdGSjRKVUNJSjRGZnBMTk01eXZwVlFHWmRDek1VS1FDcmF0R2dmRXhralRRWnc2NXBiV3BXcUtOUVI1a0Y3dVZham1qMzdwN3VjMU5sUVhMb3FkUlpFS3VNTWNyNjR5WnI4M0lWVzZCcmx6cWlKVmctc2ZNWDJYZWgwNHVvYTliUEhXNVhRbm3SAYoBQVVfeXFMTmxmOTVfNEd4UXl2YXM4TmhfWFF3amt2MlozdUdoY3lFd205aE5QaGdGYmFwaHZialdkeWFodDJzdi1XSXIxS1BNUkpDRzdCSGtCZnBOWXhVSEN4LTd2Y1JWTDJEU0hEUEFFNkcyYnlrYXpJRF9BMVE3RklBcm1LR0pxOUJpYWNPNnN3?oc=5"
+    },
+    {
+      "title": "Polri Koordinasi dengan Kemendag untuk Tindak Bisnis Impor Pakaian Bekas - Tribratanews",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 22 Dec 2026 21:12:03 GMT",
+      "link": "https://tribratanews.polri.go.id/article/polri-koordinasi-dengan-kemendag-untuk-tindak-bisnis-impor-pakaian-bekas"
+    },
     {
       "title": "Andre Rosiade Bantah Semen Padang FC Dipakai untuk Politik - www.suaralandak.co.id",
       "entity": "Andre Rosiade",
@@ -171,34 +199,6 @@
       "kind": "lembaga",
       "published": "Tue, 22 Dec 2026 11:41:18 GMT",
       "link": "https://www.suara.com/news/2026/12/22/184118/aktivis-anti-korupsi-laporkan-waka-bp-bumn-ke-kejagung-sebut-harta-kekayaan-naik-tak-wajar"
-    },
-    {
-      "title": "Menkop Ferry Juliantono Dorong Ekonomi Syariah Lewat Koperasi Hijau dan Energi Terbarukan - indoposco.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 22 Dec 2026 11:38:15 GMT",
-      "link": "https://indoposco.id/2026/12/22/menkop-ferry-juliantono-dorong-ekonomi-syariah-lewat-koperasi-hijau-dan-energi-terbarukan/"
-    },
-    {
-      "title": "Danantara dan Telkom Susun Peta Jalan Industri Satelit Nasional, Ini Targetnya - InvestorTrust",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Tue, 22 Dec 2026 11:29:00 GMT",
-      "link": "https://investortrust.id/national/126408/danantara-dan-telkom-susun-peta-jalan-industri-satelit-nasional-ini-targetnya"
-    },
-    {
-      "title": "Ferry Juliantono Dorong Penguatan Ekonomi Syariah melalui Koperasi Hijau - Siaran Indonesia",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 22 Dec 2026 11:13:00 GMT",
-      "link": "https://www.siaranindonesia.com/baca/20261222/ferry-juliantono-dorong-penguatan-ekonomi-syariah-melalui-koperasi-hijau.html"
-    },
-    {
-      "title": "Andre Rosiade Serahkan Ambulans untuk Warga Lambung Bukit Padang - kumparan.com - Kumparan.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Tue, 22 Dec 2026 11:08:00 GMT",
-      "link": "https://kumparan.com/kumparannews/andre-rosiade-serahkan-ambulans-untuk-warga-lambung-bukit-padang-28oX0ghZgq4"
     }
   ]
 }
