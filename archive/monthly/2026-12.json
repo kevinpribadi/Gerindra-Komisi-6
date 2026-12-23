@@ -1,13 +1,13 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-23T08:18:23.732963",
+  "generated_at": "2026-12-23T16:16:33.163150",
   "party_counts_7d": {
-    "Gerindra": 30,
-    "PDI-P": 35,
-    "Golkar": 13,
-    "NasDem": 12,
-    "PKB": 33,
-    "PKS": 14,
+    "Gerindra": 29,
+    "PDI-P": 34,
+    "Golkar": 12,
+    "NasDem": 11,
+    "PKB": 32,
+    "PKS": 15,
     "PAN": 5,
     "Demokrat": 2
   },
@@ -34,12 +34,12 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 90,
-    "danantara": 53,
+    "bumn": 88,
+    "danantara": 54,
     "impor": 9,
     "perdagangan": 19,
-    "ekspor": 10,
-    "investasi": 38,
+    "ekspor": 11,
+    "investasi": 35,
     "koperasi": 44,
     "ipo": 3,
     "merger-akuisisi": 8,
@@ -89,116 +89,116 @@
   },
   "early_warning_counts": {
     "Hukum/Audit": 10,
-    "Perdagangan": 50,
+    "Perdagangan": 51,
     "Konflik Publik": 1,
-    "Koperasi/UMKM": 71,
+    "Koperasi/UMKM": 72,
     "Kinerja BUMN": 14
   },
   "top_headlines": [
+    {
+      "title": "Penguatan Koperasi Merah Putih dalam Membangun Ekosistem Ekonomi Perdesaan - PT Suara Dewata Media",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 16:06:12 GMT",
+      "link": "https://www.suaradewata.com/berita/202405220119/penguatan-koperasi-merah-putih-dalam-membangun-ekosistem-ekonomi-perdesaan"
+    },
+    {
+      "title": "Potensi Pelabuhan Karimun Masih “Tidur”, Al Muzzammil Yusuf Dorong Penguatan Kelembagaan BP Karimun - kutipan.co",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 14:06:48 GMT",
+      "link": "https://kutipan.co/potensi-pelabuhan-karimun-masih-tidur-al-muzzammil-yusuf-dorong-penguatan-kelembagaan-bp-karimun/"
+    },
+    {
+      "title": "BP BUMN: Pertamina Telah Pangkas 63 Anak Usaha, 14 Lagi Selesai Akhir Desember Ini - Iconomics",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 13:11:58 GMT",
+      "link": "https://www.theiconomics.com/art-of-execution/bp-bumn-pertamina-telah-pangkas-63-anak-usaha-14-lagi-selesai-akhir-desember-ini/"
+    },
+    {
+      "title": "BP BUMN Janjikan Refund Apartemen LRT City Segera Rampung - Bisnis.com - Ekonomi",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 13:05:00 GMT",
+      "link": "https://ekonomi.bisnis.com/read/20261223/47/2031863/bp-bumn-janjikan-refund-apartemen-lrt-city-segera-rampung"
+    },
+    {
+      "title": "Menkop Ferry Dorong Koperasi Hijau Berbasis Syariah - TVRI News",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 12:52:33 GMT",
+      "link": "https://ekonomi.tvrinews.com/berita/tsqw66w-menkop-ferry-dorong-koperasi-hijau-berbasis-syariah"
+    },
+    {
+      "title": "Kemendag Atur Pengecualian Pemeriksaan Barang Ekspor Paduan Besi - Media Nikel Indonesia",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 12:17:19 GMT",
+      "link": "https://nikel.co.id/2026/12/23/kemendag-atur-pengecualian-pemeriksaan-barang-ekspor-paduan-besi/"
+    },
+    {
+      "title": "Warga Batam Ajukan Euthanasia ke Pengadilan karena Terhimpit Kemiskinan - acehimage.com",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 12:14:33 GMT",
+      "link": "https://www.acehimage.com/warga-batam-ajukan-euthanasia-ke-pengadilan-karena-terhimpit-kemiskinan/index.html"
+    },
+    {
+      "title": "Danantara Dorong Pengembalian Dana Konsumen LRT City 100 Persen - MOST 1058",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 11:19:23 GMT",
+      "link": "https://most1058fm.com/2026/12/danantara-dorong-pengembalian-dana-konsumen-lrt-city-100-persen/"
+    },
+    {
+      "title": "Danantara dan Rekin Turun Tangan Kaji Teknologi Pengolahan Sampah Sesuai Kebutuhan Daerah - MetroTVNews.com",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 10:10:03 GMT",
+      "link": "https://www.metrotvnews.com/play/NnjCR47Q-danantara-dan-rekin-turun-tangan-kaji-teknologi-pengolahan-sampah-sesuai-kebutuhan-daerah"
+    },
+    {
+      "title": "Menteri Erick Thohir Sebut Konsolidasi Danantara Jadi Prioritas - Tribratanews",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 10:09:43 GMT",
+      "link": "https://tribratanews.polri.go.id/article/menteri-erick-thohir-sebut-konsolidasi-danantara-jadi-prioritas"
+    },
+    {
+      "title": "Pemkab Kudus teruskan aspirasi produsen krupuk ke Kemendag RI - ANTARA News",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 09:53:44 GMT",
+      "link": "https://www.antaranews.com/berita/5934581/pemkab-kudus-teruskan-aspirasi-produsen-krupuk-ke-kemendag-ri"
+    },
+    {
+      "title": "Presiden PKS Dorong Percepatan Penguatan Kelembagaan BP Kawasan Karimun - gokepri",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 09:53:00 GMT",
+      "link": "https://gokepri.com/presiden-pks-dorong-percepatan-penguatan-kelembagaan-bp-kawasan-karimun/"
+    },
+    {
+      "title": "APBN 2027 Dihadang Gejolak Global, Amin Ak Minta Pemerintah Siapkan Bantalan Sejak Sekarang - Fraksi PKS",
+      "entity": "Amin Ak.",
+      "kind": "anggota",
+      "published": "Wed, 23 Dec 2026 09:20:18 GMT",
+      "link": "https://fraksi.pks.id/2026/12/23/apbn-2027-dihadang-gejolak-global-amin-ak-minta-pemerintah-siapkan-bantalan-sejak-sekarang/"
+    },
+    {
+      "title": "RAT Koperasi IJP Maju Sejahtera, Dinas Koperasi Lampung Ingatkan Pentingnya Akuntabilitas - netizenku.com",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 08:34:00 GMT",
+      "link": "https://netizenku.com/rat-koperasi-ijp-maju-sejahtera-dinas-koperasi-lampung-ingatkan-pentingnya-akuntabilitas/"
+    },
     {
       "title": "Ekspor Tempe RI Melonjak 191%, Kemendag Perluas Pasar - kontan.co.id",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
       "published": "Wed, 23 Dec 2026 08:05:09 GMT",
       "link": "https://industri.kontan.co.id/news/ekspor-tempe-ri-melonjak-191-kemendag-perluas-pasar"
-    },
-    {
-      "title": "Tempe Jadi Warisan Budaya Unesco - TopBusiness.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 08:04:00 GMT",
-      "link": "https://www.topbusiness.id/142876/tempe-jadi-warisan-budaya-unesco.html"
-    },
-    {
-      "title": "Divestasi Saham BRIDS, BBRI Raup Rp770,5 Miliar - Lotus Andalan Sekuritas",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 07:38:30 GMT",
-      "link": "https://lotussekuritas.com/news/195793/Divestasi-Saham-BRIDS,-BBRI-Raup-Rp770,5-Miliar"
-    },
-    {
-      "title": "Penguatan BPSK, Komitmen Pemprov Banten Lindungi Hak Konsumen Berbuah Penghargaan DPPK 2026 - Pemerintah Provinsi Banten",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 07:34:12 GMT",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHdGeVFhTnJaQW9zWnJLOGJURTRsNTd4TE14REdSZGhvdHp4MnFRMDVoMmxMTkMwcU1TSU4yTjlGREs1eWtjZG1OUEpfbDEzR2JHRUQtRDg2M1cyM1Z3c3didlU0QU01WTVMb2RiUDU3V3RXbUNPM0FjOGtTWXZWemROOUZ2UXBqZk1TQ2xvQUJBa09Gcm5vcEx0WHpZNjBCdTZnV01USk1keFVhSGtlNXFqbnNjel9DdTRmaE9sNA?oc=5"
-    },
-    {
-      "title": "2027 Dihadang Gejolak Global, Amin Ak Minta Pemerintah Siapkan Bantalan Sejak Sekarang - Bela Rakyat",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Wed, 23 Dec 2026 07:28:29 GMT",
-      "link": "https://belarakyat.com/2027-dihadang-gejolak-global-amin-ak-minta-pemerintah-siapkan-bantalan-sejak-sekarang/"
-    },
-    {
-      "title": "Pemprov Lampung Ingatkan Koperasi untuk Tertib Gelar RAT - Kupas Tuntas",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 07:19:00 GMT",
-      "link": "https://kupastuntas.co/2026/12/23/pemprov-lampung-ingatkan-koperasi-untuk-tertib-gelar-rat"
-    },
-    {
-      "title": "Danantara Dorong Pertamina Perkuat Hulu Migas & Ketahanan Energi - Validnews.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 06:40:00 GMT",
-      "link": "https://validnews.id/ekonomi/2026/12/23/danantara-dorong-pertamina-perkuat-hulu-migas-ketahanan-energi-134000288"
-    },
-    {
-      "title": "Andre Rosiade Bantu Perbaikan Jalan 2 Km di Simanau Solok, Perjuangkan Jaringan BTS - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Wed, 23 Dec 2026 06:34:11 GMT",
-      "link": "https://news.detik.com/berita/d-8810699/andre-rosiade-bantu-perbaikan-jalan-2-km-di-simanau-solok-perjuangkan-jaringan-bts"
-    },
-    {
-      "title": "China Protes AS Perketat Ekspor Cip AI, Khawatirkan Gangguan Perdagangan Global - Jawa Pos",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 06:31:08 GMT",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaGN6THQxaWt4WkQ5bFVBTGlISG5rTEMwb3pWZUVGNUs3bExmREpmTzhqVndPZUFXMm5Pb3FZdHN2TkJHRmpCU05zNzVENWNKWkZPaENHWWhIZkxnVUFjZU1DdmF3Vmx2dVJ4OWozQzJfZ2dJY2hCMWU3Y3ZBbVBkWDc5dGVvY3ZZZndhbEJtdmlhNmsxV3BLYk4ycUVSYjdOSUJPUXBCbzVjRDNweVhVaGE5OF9CTkdHZ0FhYWQ3aHZtdmlCenNKQml5NTLSAdIBQVVfeXFMUF80bjNzWnY4cjEzdndud3pFeEpSTml5eHdLTzhKczdIelJPS2E2eVhJQWdodHZMQ0FaU1NQaVk5Snl0VHkwNWFnLW5oMnBxUWdtOTg2aWw1c3pES3NrSHhBYW9WVGlTajVnUWJNaWRmZVljVURXa243VHhEQldNbVBuanV2TjJ5V1p4RE5UaDlxVUlaMzRDdUYtYmdhc0VZcGQ5YTI4Y0U4aUg2OU9yWjY3bVRtZ1VxTzN5a0Nha1NzMDU1c2F3S1lpeTZOQ21neE13?oc=5"
-    },
-    {
-      "title": "BP BUMN Dorong Penguatan Kinerja dan Transformasi Perum Menuju 2027 - TopBusiness.id",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 06:05:00 GMT",
-      "link": "https://www.topbusiness.id/142847/bp-bumn-dorong-penguatan-kinerja-dan-transformasi-perum-menuju-2027.html"
-    },
-    {
-      "title": "Alex Indra Lukman PDIP soal Keluhan Nelayan KNMP Padang, Kementerian Koperasi Disentil - GenPI.co - GenPI.co",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 05:36:35 GMT",
-      "link": "https://www.genpi.co/polhukam/296119/alex-indra-lukman-pdip-soal-keluhan-nelayan-knmp-padang-kementerian-koperasi-disentil"
-    },
-    {
-      "title": "Kemendag Atur Dua Kriteria NPI dalam Kebijakan Ekspor Paduan Besi - Media Nikel Indonesia",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 05:18:50 GMT",
-      "link": "https://nikel.co.id/2026/12/23/kemendag-atur-dua-kriteria-npi-dalam-kebijakan-ekspor-paduan-besi/"
-    },
-    {
-      "title": "Ida Nurlaela Wiradinata Kembali Salurkan Bantuan Perkuat Sarana Prasarana Balawista Pangandaran - gesuri.id",
-      "entity": "Ida Nurlaela",
-      "kind": "anggota",
-      "published": "Wed, 23 Dec 2026 05:15:53 GMT",
-      "link": "https://www.gesuri.id/kerakyatan/ida-nurlaela-wiradinata-kembali-salurkan-bantuan-perkuat-sarana-prasarana-balawista-pangandaran-b2qgmZbkvf"
-    },
-    {
-      "title": "Bulog Gandeng BRI-BNI Perkuat Digitalisasi Pengelolaan Pangan Nasional - CNN Indonesia",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 05:07:40 GMT",
-      "link": "https://www.cnnindonesia.com/nasional/20261223120351-293-1442210/bulog-gandeng-bri-bni-perkuat-digitalisasi-pengelolaan-pangan-nasional"
-    },
-    {
-      "title": "Sapa Warga Kebonagung, Anggota DPR RI Sartono Bantu Pompa Air untuk Irigasi Petani - Detik Kasus",
-      "entity": "Sartono",
-      "kind": "anggota",
-      "published": "Wed, 23 Dec 2026 04:47:40 GMT",
-      "link": "https://detikkasus.com/sapa-warga-kebonagung-anggota-dpr-ri-sartono-bantu-pompa-air-untuk-irigasi-petani/"
     }
   ]
 }
