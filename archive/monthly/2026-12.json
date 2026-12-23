@@ -1,9 +1,9 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-23T16:16:33.163150",
+  "generated_at": "2026-12-23T21:48:44.477077",
   "party_counts_7d": {
-    "Gerindra": 29,
-    "PDI-P": 34,
+    "Gerindra": 28,
+    "PDI-P": 35,
     "Golkar": 12,
     "NasDem": 11,
     "PKB": 32,
@@ -13,7 +13,7 @@
   },
   "party_counts_30d": {
     "Gerindra": 55,
-    "PDI-P": 79,
+    "PDI-P": 80,
     "Golkar": 85,
     "NasDem": 40,
     "PKB": 75,
@@ -40,7 +40,7 @@
     "perdagangan": 19,
     "ekspor": 11,
     "investasi": 35,
-    "koperasi": 44,
+    "koperasi": 43,
     "ipo": 3,
     "merger-akuisisi": 8,
     "kartel-monopoli": 10,
@@ -59,7 +59,7 @@
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 9,
     "Sadarestuwati": 8,
-    "Ida Nurlaela": 4,
+    "Ida Nurlaela": 5,
     "Budi Sulistyono": 3,
     "Totok Hedi Santosa": 3,
     "Nurdin Halid": 20,
@@ -91,16 +91,51 @@
     "Hukum/Audit": 10,
     "Perdagangan": 51,
     "Konflik Publik": 1,
-    "Koperasi/UMKM": 72,
+    "Koperasi/UMKM": 71,
     "Kinerja BUMN": 14
   },
   "top_headlines": [
+    {
+      "title": "JAMPPER Desak Evaluasi Mars Ega, Soroti Tata Kelola Pertamina Patra Niaga - Ruang Politik",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 18:33:41 GMT",
+      "link": "https://ruangpolitik.com/2026/12/24/jampper-desak-evaluasi-mars-ega-soroti-tata-kelola-pertamina-patra-niaga/"
+    },
+    {
+      "title": "Tiga Warga Ajukan Permohonan Euthanasia di PN Batam, Minta Disaksikan Presiden dan Wali Kota - Gudangberita.co.id",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 18:00:00 GMT",
+      "link": "https://gudangberita.co.id/tiga-warga-ajukan-permohonan-euthanasia-pn-batam/"
+    },
+    {
+      "title": "Pengurus Dekopinda Kota Cilegon Periode 2026–2031 Resmi Dilantik - Berita Cilegon",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 17:06:33 GMT",
+      "link": "https://berita.cilegon.go.id/baca/Pengurus-Dekopinda-Kota-Cilegon-Periode-2026%E2%80%932031-Resmi-Dilantik/20261224/Mjk5MTUy"
+    },
     {
       "title": "Penguatan Koperasi Merah Putih dalam Membangun Ekosistem Ekonomi Perdesaan - PT Suara Dewata Media",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
       "published": "Wed, 23 Dec 2026 16:06:12 GMT",
       "link": "https://www.suaradewata.com/berita/202405220119/penguatan-koperasi-merah-putih-dalam-membangun-ekosistem-ekonomi-perdesaan"
+    },
+    {
+      "title": "Andre Rosiade Kirim Bantuan 2.000 Paket Sembako ke Korban Banjir dan Longsor di Limapuluh Kota - kumparan.com - Kumparan.com",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Wed, 23 Dec 2026 14:54:00 GMT",
+      "link": "https://kumparan.com/kumparannews/andre-rosiade-kirim-bantuan-2-000-paket-sembako-ke-korban-banjir-dan-longsor-di-limapuluh-kota-28p1sDUF85f"
+    },
+    {
+      "title": "Andre Rosiade Kirim 3 Alat Berat untuk Penanganan Banjir-Longsor di Sumbar - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Wed, 23 Dec 2026 14:32:29 GMT",
+      "link": "https://news.detik.com/berita/d-8811429/andre-rosiade-kirim-3-alat-berat-untuk-penanganan-banjir-longsor-di-sumbar"
     },
     {
       "title": "Potensi Pelabuhan Karimun Masih “Tidur”, Al Muzzammil Yusuf Dorong Penguatan Kelembagaan BP Karimun - kutipan.co",
@@ -152,53 +187,18 @@
       "link": "https://most1058fm.com/2026/12/danantara-dorong-pengembalian-dana-konsumen-lrt-city-100-persen/"
     },
     {
+      "title": "BNPB dan Danantara Jajaki Kolaborasi Penguatan Teknologi Kebencanaan - InfoPublik",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 10:33:06 GMT",
+      "link": "https://infopublik.id/index.php/kategori/bencana/1000993/bnpb-dan-danantara-jajaki-kolaborasi-penguatan-teknologi-kebencanaan"
+    },
+    {
       "title": "Danantara dan Rekin Turun Tangan Kaji Teknologi Pengolahan Sampah Sesuai Kebutuhan Daerah - MetroTVNews.com",
       "entity": "Danantara",
       "kind": "lembaga",
       "published": "Wed, 23 Dec 2026 10:10:03 GMT",
       "link": "https://www.metrotvnews.com/play/NnjCR47Q-danantara-dan-rekin-turun-tangan-kaji-teknologi-pengolahan-sampah-sesuai-kebutuhan-daerah"
-    },
-    {
-      "title": "Menteri Erick Thohir Sebut Konsolidasi Danantara Jadi Prioritas - Tribratanews",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 10:09:43 GMT",
-      "link": "https://tribratanews.polri.go.id/article/menteri-erick-thohir-sebut-konsolidasi-danantara-jadi-prioritas"
-    },
-    {
-      "title": "Pemkab Kudus teruskan aspirasi produsen krupuk ke Kemendag RI - ANTARA News",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 09:53:44 GMT",
-      "link": "https://www.antaranews.com/berita/5934581/pemkab-kudus-teruskan-aspirasi-produsen-krupuk-ke-kemendag-ri"
-    },
-    {
-      "title": "Presiden PKS Dorong Percepatan Penguatan Kelembagaan BP Kawasan Karimun - gokepri",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 09:53:00 GMT",
-      "link": "https://gokepri.com/presiden-pks-dorong-percepatan-penguatan-kelembagaan-bp-kawasan-karimun/"
-    },
-    {
-      "title": "APBN 2027 Dihadang Gejolak Global, Amin Ak Minta Pemerintah Siapkan Bantalan Sejak Sekarang - Fraksi PKS",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Wed, 23 Dec 2026 09:20:18 GMT",
-      "link": "https://fraksi.pks.id/2026/12/23/apbn-2027-dihadang-gejolak-global-amin-ak-minta-pemerintah-siapkan-bantalan-sejak-sekarang/"
-    },
-    {
-      "title": "RAT Koperasi IJP Maju Sejahtera, Dinas Koperasi Lampung Ingatkan Pentingnya Akuntabilitas - netizenku.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 08:34:00 GMT",
-      "link": "https://netizenku.com/rat-koperasi-ijp-maju-sejahtera-dinas-koperasi-lampung-ingatkan-pentingnya-akuntabilitas/"
-    },
-    {
-      "title": "Ekspor Tempe RI Melonjak 191%, Kemendag Perluas Pasar - kontan.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 08:05:09 GMT",
-      "link": "https://industri.kontan.co.id/news/ekspor-tempe-ri-melonjak-191-kemendag-perluas-pasar"
     }
   ]
 }
