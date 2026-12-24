@@ -1,13 +1,13 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-24T17:00:10.508499",
+  "generated_at": "2026-12-24T21:55:50.015012",
   "party_counts_7d": {
     "Gerindra": 24,
     "PDI-P": 34,
-    "Golkar": 8,
+    "Golkar": 6,
     "NasDem": 9,
     "PKB": 32,
-    "PKS": 14,
+    "PKS": 13,
     "PAN": 6,
     "Demokrat": 3
   },
@@ -35,8 +35,8 @@
   },
   "topic_counts_30d": {
     "bumn": 85,
-    "danantara": 56,
-    "impor": 10,
+    "danantara": 57,
+    "impor": 9,
     "perdagangan": 19,
     "ekspor": 11,
     "investasi": 38,
@@ -89,46 +89,74 @@
   },
   "early_warning_counts": {
     "Hukum/Audit": 10,
-    "Perdagangan": 47,
+    "Perdagangan": 46,
     "Konflik Publik": 1,
     "Koperasi/UMKM": 71,
     "Kinerja BUMN": 14
   },
   "top_headlines": [
     {
+      "title": "Dana Balik, Konsumen LRT City Apresiasi Pemerintah, BP BUMN-Danantara, dan DPR - JPNN.com",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 18:30:25 GMT",
+      "link": "https://www.jpnn.com/news/dana-balik-konsumen-lrt-city-apresiasi-pemerintah-bp-bumn-danantara-dan-dpr"
+    },
+    {
+      "title": "Wali Kota Helldy Diusulkan Menerima Penghargaan “Tokoh Penggerak Koperasi Utama - Berita Cilegon",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 17:20:28 GMT",
+      "link": "https://berita.cilegon.go.id/baca/Wali-Kota-Helldy-Diusulkan-Menerima-Penghargaan-%E2%80%9CTokoh-Penggerak-Koperasi-Utama/20261225/MTEyNg%3D%3D"
+    },
+    {
+      "title": "Dukung Program Presiden Prabowo, Kelurahan Ciwaduk Gelar Muskel Pembentukan Koperasi Merah Putih - Berita Cilegon",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 17:12:31 GMT",
+      "link": "https://berita.cilegon.go.id/baca/Dukung-Program-Presiden-Prabowo,-Kelurahan-Ciwaduk-Gelar-Muskel-Pembentukan-Koperasi-Merah-Putih/20261225/Mjc0NDQ0"
+    },
+    {
+      "title": "Konsumen LRT City Ciracas Terima Refund 100 Persen, Apresiasi Danantara dan BP BUMN - nwonline.or.id",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 17:10:33 GMT",
+      "link": "https://nwonline.or.id/refund-lrt-city-ciracas-100-persen-danantara/"
+    },
+    {
       "title": "Konsumen LRT City Terima Refund 100 Persen, Apresiasi Danantara - CNN Indonesia",
       "entity": "Badan Pengaturan BUMN",
       "kind": "lembaga",
       "published": "Thu, 24 Dec 2026 15:35:04 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDI2eWxZUFJuV2g2SVVOVkU1eWo5czBfSktydElzblJERmYyME1yS3BIWTY0Qlo5T0RDYVVMczJJNHowcmNrcUdaV0xmZElHQnRFZ05ZYUVyX210NEpNVmFWZjNvUm9kdXNuZ3BOTHJsLWpZbVN2bnNVdnpjUzV5Qy1JR0dvVU9veHdJN05XRDFNQ3UxcHZQZHRfV3lUVWczZFJINWo1REIyaW5rdGl1RThCdUJxN0l2bXBRUDNUWU5SSDTSAcgBQVVfeXFMUG9pMnYydFVLMHl5aXBGQ0ZSdWs4ejMxVU9zNDV1UHVsQ3U5U244TGRmVkduXzBJa2RQYzBDOEk5SzZtMU1la2VmRHpkQlRycDU3c3Y0OVQyRk5kdnd4OUFFa0c4cll0dlZIczdMZ1E5V0JvcTFNQjZlRGpIYkhBV1FNc05aOHgwejZDQ1BQYl80enNOb1pwdlVOTGRyclUyQ1ZIVUQ4Ti1KNXpTU3paWkhnY0toR21oamFKVFQ0bXZYcUNWc053c28?oc=5"
+      "link": "https://www.cnnindonesia.com/ekonomi/20261224223145-92-1442778/konsumen-lrt-city-terima-refund-100-persen-apresiasi-danantara"
     },
     {
       "title": "AyahTekos Sosial Meninggal Dunia, Kapolres Situbondo dan Anggota DPR RI Datang Sampaikan Belasungkawa - Penarakyat.Com",
       "entity": "Nasim Khan",
       "kind": "anggota",
       "published": "Thu, 24 Dec 2026 15:19:01 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRmQ1NzRNZ3RUdUJmR2RGN2daRmpxNFdQWFpHbngxX28zb1hFNDhUZk84TnRjZjEzSkUySjJoNUtnZFZHSzQxeExlSDZjcGY0NmlIQ05WUnZoU3BneXVjd3hoVDFaSkdQRW5OaWpoZ1hvY1pMbXVQc2poVktoMzQ2TnF6TThPazE2WWpYVThQa281Q3FmUjZxZ1dILV9xZUx5YldPaWhRYnVkbFVfVUxTaGVXZmJTX0ljaUJRYU1GbVZZdw?oc=5"
+      "link": "https://penarakyat.com/ayahtekos-sosial-meninggal-dunia-kapolres-situbondo-dan-anggota-dpr-ri-datang-sampaikan-belasungkawa/"
     },
     {
       "title": "BP BUMN-Danantara Targetkan Refund Konsumen LRT City Mulai Pekan Depan - MetroTVNews.com",
       "entity": "Badan Pengaturan BUMN",
       "kind": "lembaga",
       "published": "Thu, 24 Dec 2026 15:00:50 GMT",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmFucE1TaEs4RU12SC15aS02eUZWY050a2RTdzBZMjFtWks1X2oxTzl4QnFHWG1oZzRXalZsdXlNbGtlVzFhNHZpREQ4VkdfVVBrSHhtSlFCamgzQzBVemlpeFZOMDFNOTIxZU9YamFFMG9ncE05ZDRCX3pKM2czMDJ3ZE05X3QyQUdfX2xyYU94OUY1YUt1S0hlSElSNllHblhLcEhXVHNNd25NdjhSR1Jn?oc=5"
+      "link": "https://www.metrotvnews.com/read/ba4Cvmq2-bp-bumn-danantara-targetkan-refund-konsumen-lrt-city-mulai-pekan-depan"
     },
     {
       "title": "Pemerintah Perkuat Investasi Produktif untuk Dorong Pertumbuhan Ekonomi Nasional - PT Suara Dewata Media",
       "entity": "Danantara",
       "kind": "lembaga",
       "published": "Thu, 24 Dec 2026 12:02:29 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMzRick1GUTFaTDhWSE8ybnVHTzZ5Y09kTmZSWnVRSDhBVEc0NGpBa3dMZlF6Q0pVOVdCcklQdmxFRDBvMHFoYlF3NXBFTVkzWU9vUkpVd09FWTVZRG1jalFIYTlfUzdRZThlTzFSZko1OU1VWnVHcl9GWEt0MEg4M3lVU1dOUmh0RW5saXdXNVpHSVp2YU9UZURtOExLcnJVT1pfQzN4T1J3Q3B0RDhkOVNzM2JWM2ttM2dEeDlpczQ3S1hialMxMU9tWQ?oc=5"
+      "link": "https://www.suaradewata.com/berita/202405220120/pemerintah-perkuat-investasi-produktif-untuk-dorong-pertumbuhan-ekonomi-nasional%7D"
     },
     {
       "title": "Penguatan Koperasi Merah Putih dalam Membangun Ekosistem Ekonomi Perdesaan - PT Suara Dewata Media",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
       "published": "Thu, 24 Dec 2026 12:02:21 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeUxwSm9PQUJZNzV0UkFHU1VhZkhZSzJaV2hDUThJeGUtWFNNblhRUDJROGViaWZLUEVqb085RzBiMWdEazc4YWhvaklRY0hibnZFTGM1ZXNvcGJMdHdNTXVfelZ3V2ZHWWEyVlJldmNjTXRfSWNfOXpmQ1dhRkpKRGxDaWJ2T2RKcTBLWUNHT1pfQ0RnZXVlMzhsVHZiaEVsVDViNHg3SDFmcHU3ZTdSUHlvSHIxdHdBSE01QXlmLVNiWFk?oc=5"
+      "link": "https://www.suaradewata.com/berita/202405220119/penguatan-koperasi-merah-putih-dalam-membangun-ekosistem-ekonomi-perdesaan%7D"
     },
     {
       "title": "Kemendag Atur Masa Berlaku Persetujuan Ekspor Komoditas SDA Strategis - Media Nikel Indonesia",
@@ -142,7 +170,7 @@
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
       "published": "Thu, 24 Dec 2026 10:43:50 GMT",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb2RpdURhUFpwc0RNQTg1X0ZQUDhRMTlHTUhubG93NW01TW1JN1V3NUdGcWdabENmdHl2MHc1eU9WUmhlNHVMV01BelktNTFYX0lzZEFYcmQ5NV9EWTJEM014cDZBMmRwLTUxTkZFYjJ0R0xybDNsSHNsV2tiVzlBRWhHNlJkWGVka2NMbHl4Ykp6SWlVWUlmZnFUSQ?oc=5"
+      "link": "http://www.agrofarm.co.id/2026/12/kemendag-tegaskan-eksportir-tetap-wajib-penuhi-dmo-minyakita/"
     },
     {
       "title": "Alex Indra Lukman Sentil Kementerian Koperasi Soal Keluhan Nelayan KNMP Padang - gesuri.id",
@@ -156,7 +184,7 @@
       "entity": "Badan Pengaturan BUMN",
       "kind": "lembaga",
       "published": "Thu, 24 Dec 2026 10:28:31 GMT",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelVqV0MwY3ZpVDV6R3RhemNBQ2dxcTM1YUxwLUgyWUZTMjhMQUJHOXlXTjRNeWhuNlFtaXJtVk43elZpWVJGbVNYM2hyU1N3QWlxZ25uMGxocTZJVC0xRWpnOGtaQTRqTUFLbjQ4UWI1OTNFbmtXTkwtMTJnZ2Y3TFlVSXdsQXBqZ2xtblY4cEU1ZDNaV1ZrRXI4Q0NZcUVzYWdnQmhSZw?oc=5"
+      "link": "http://www.agrofarm.co.id/2026/12/bulog-gandeng-bri-dan-bni-perkuat-transformasi-digital-layanan-pangan/"
     },
     {
       "title": "Danantara-Jasa Marga Pastikan Kesiapan Fasilitas Rest Area di Tol Jakarta-Cikampek - JPNN.com",
@@ -170,35 +198,7 @@
       "entity": "Ahmad Labib",
       "kind": "anggota",
       "published": "Thu, 24 Dec 2026 10:09:33 GMT",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5RWEtZ0cxZUZzdnpxd2Z4SkdEM1VQNGRXVjdWNU15RDgwTi1ESC03Y25USHI0RE1tNDBjMUpfTklmOTl5S09IRDJTRW1LbFpxRDlPZzNFSU52RzY4ZVRTTXZ1cG9BaEdvVTVTNUs4b2Nza3pjRTNOakowYw?oc=5"
-    },
-    {
-      "title": "Pembatasan waktu bagi pengunjung rest area untuk cegah penumpukan - ANTARA News",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Thu, 24 Dec 2026 09:27:03 GMT",
-      "link": "https://kupang.antaranews.com/berita/210482/pembatasan-waktu-bagi-pengunjung-rest-area-untuk-cegah-penumpukan"
-    },
-    {
-      "title": "Andre Rosiade Kembali Bawa Ambulans ke Sijunjung, Kali Ini untuk Warga Nagari Tamparungo - kumparan.com - Kumparan.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Thu, 24 Dec 2026 09:10:00 GMT",
-      "link": "https://kumparan.com/kumparannews/andre-rosiade-kembali-bawa-ambulans-ke-sijunjung-kali-ini-untuk-warga-nagari-tamparungo-28pKbtXl26X"
-    },
-    {
-      "title": "Perkuat Layanan Kesehatan, Andre Rosiade Bantu Ambulans ke Desa Kampung Baru Sijunjung - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Thu, 24 Dec 2026 08:35:27 GMT",
-      "link": "https://news.detik.com/berita/d-8811772/perkuat-layanan-kesehatan-andre-rosiade-bantu-ambulans-ke-desa-kampung-baru-sijunjung"
-    },
-    {
-      "title": "Bakal Panggil Danantara-Pertamina, Komisi VI Tekankan Merger PGN dengan Pertagas Harus Berpihak Rakyat - Kedai Pena",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Thu, 24 Dec 2026 08:13:47 GMT",
-      "link": "https://www.kedaipena.com/bakal-panggil-danantara-pertamina-komisi-vi-tekankan-merger-pgn-dengan-pertagas-harus-berpihak-rakyat/"
+      "link": "https://pwmu.co/ahmad-labib-organisasi-kaya-jamaah-jauh-dari-sejahtera/"
     }
   ]
 }
