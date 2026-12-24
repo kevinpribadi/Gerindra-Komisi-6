@@ -1,22 +1,22 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-23T21:48:44.477077",
+  "generated_at": "2026-12-24T02:13:55.085759",
   "party_counts_7d": {
     "Gerindra": 28,
-    "PDI-P": 35,
-    "Golkar": 12,
-    "NasDem": 11,
+    "PDI-P": 36,
+    "Golkar": 11,
+    "NasDem": 10,
     "PKB": 32,
-    "PKS": 15,
+    "PKS": 16,
     "PAN": 5,
     "Demokrat": 2
   },
   "party_counts_30d": {
     "Gerindra": 55,
-    "PDI-P": 80,
+    "PDI-P": 81,
     "Golkar": 85,
     "NasDem": 40,
-    "PKB": 75,
+    "PKB": 76,
     "PKS": 33,
     "PAN": 13,
     "Demokrat": 26
@@ -37,12 +37,12 @@
     "bumn": 88,
     "danantara": 54,
     "impor": 9,
-    "perdagangan": 19,
+    "perdagangan": 21,
     "ekspor": 11,
     "investasi": 35,
-    "koperasi": 43,
+    "koperasi": 42,
     "ipo": 3,
-    "merger-akuisisi": 8,
+    "merger-akuisisi": 9,
     "kartel-monopoli": 10,
     "umkm": 25
   },
@@ -55,7 +55,7 @@
     "Mulyadi": 7,
     "Adisatrya Suryo Sulisto": 6,
     "Mufti Anam": 11,
-    "Darmadi Durianto": 15,
+    "Darmadi Durianto": 16,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 9,
     "Sadarestuwati": 8,
@@ -75,7 +75,7 @@
     "Rudi Hartono Bangun": 3,
     "Subardi": 3,
     "Anggia Erma Rini": 20,
-    "Rivqy Abdul Halim": 15,
+    "Rivqy Abdul Halim": 16,
     "Nasim Khan": 20,
     "Ida Fauziyah": 18,
     "Imas Aan Ubudiah": 2,
@@ -89,12 +89,54 @@
   },
   "early_warning_counts": {
     "Hukum/Audit": 10,
-    "Perdagangan": 51,
+    "Perdagangan": 49,
     "Konflik Publik": 1,
-    "Koperasi/UMKM": 71,
+    "Koperasi/UMKM": 70,
     "Kinerja BUMN": 14
   },
   "top_headlines": [
+    {
+      "title": "Kementerian Perdagangan Tiongkok Merilis Laporan tentang Kepatuhan AS terhadap Kewajiban WTO pada 2026 - www.fxstreet-id.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 01:22:51 GMT",
+      "link": "https://www.fxstreet-id.com/news/kementerian-perdagangan-tiongkok-merilis-laporan-tentang-kepatuhan-as-terhadap-kewajiban-wto-pada-2026-202612240122"
+    },
+    {
+      "title": "Kementerian Perdagangan Tiongkok Merilis Laporan tentang Kepatuhan AS terhadap Kewajiban WTO pada 2026 - TradingView",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 01:22:00 GMT",
+      "link": "https://id.tradingview.com/news/fxstreet:ba797c5b987ea:0/"
+    },
+    {
+      "title": "Anggota DPR: Merger PGN-Pertagas harus beri manfaat untuk rakyat - ANTARA News",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Thu, 24 Dec 2026 01:14:56 GMT",
+      "link": "https://www.antaranews.com/berita/5935520/anggota-dpr-merger-pgnpertagas-harus-beri-manfaat-untuk-rakyat"
+    },
+    {
+      "title": "Perum BULOG Gandeng BRI dan BNI Luncurkan Sistem H2H serta e-KTP Reader untuk Perkuat Layanan Pangan - Info Ekonomi",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 00:46:32 GMT",
+      "link": "https://infoekonomi.id/2026/12/perum-bulog-gandeng-bri-dan-bni-luncurkan-sistem-h2h-serta-e-ktp-reader-untuk-perkuat-layanan-pangan/"
+    },
+    {
+      "title": "Kemendag Bongkar Pelanggaran Izin Dagang, 54% Pelaku Usaha Tak Patuh - kabarbisnis.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 00:27:00 GMT",
+      "link": "https://www.kabarbisnis.com/read/28138553/kemendag-bongkar-pelanggaran-izin-dagang-54-pelaku-usaha-tak-patuh"
+    },
+    {
+      "title": "Berhasil Cetak Laba Rp 51,13 Triliun Bank Mandiri Mampu Jaga Ekspansi Bisnis - RM.ID",
+      "entity": "Darmadi Durianto",
+      "kind": "anggota",
+      "published": "Wed, 23 Dec 2026 23:40:00 GMT",
+      "link": "https://rm.id/baca-berita/ekonomi-bisnis/340604/berhasil-cetak-laba-rp-5113-triliun-bank-mandiri-mampu-jaga-ekspansi-bisnis"
+    },
     {
       "title": "JAMPPER Desak Evaluasi Mars Ega, Soroti Tata Kelola Pertamina Patra Niaga - Ruang Politik",
       "entity": "Danantara",
@@ -115,6 +157,13 @@
       "kind": "lembaga",
       "published": "Wed, 23 Dec 2026 17:06:33 GMT",
       "link": "https://berita.cilegon.go.id/baca/Pengurus-Dekopinda-Kota-Cilegon-Periode-2026%E2%80%932031-Resmi-Dilantik/20261224/Mjk5MTUy"
+    },
+    {
+      "title": "Al Muzzammil Yusuf Dorong Penguatan Kelembagaan BP Karimun - Indragirione.com",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Wed, 23 Dec 2026 16:20:00 GMT",
+      "link": "https://www.indragirione.com/2026/12/al-muzzammil-yusuf-dorong-penguatan-kelembagaan-bp-karimun"
     },
     {
       "title": "Penguatan Koperasi Merah Putih dalam Membangun Ekosistem Ekonomi Perdesaan - PT Suara Dewata Media",
@@ -150,55 +199,6 @@
       "kind": "lembaga",
       "published": "Wed, 23 Dec 2026 13:11:58 GMT",
       "link": "https://www.theiconomics.com/art-of-execution/bp-bumn-pertamina-telah-pangkas-63-anak-usaha-14-lagi-selesai-akhir-desember-ini/"
-    },
-    {
-      "title": "BP BUMN Janjikan Refund Apartemen LRT City Segera Rampung - Bisnis.com - Ekonomi",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 13:05:00 GMT",
-      "link": "https://ekonomi.bisnis.com/read/20261223/47/2031863/bp-bumn-janjikan-refund-apartemen-lrt-city-segera-rampung"
-    },
-    {
-      "title": "Menkop Ferry Dorong Koperasi Hijau Berbasis Syariah - TVRI News",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 12:52:33 GMT",
-      "link": "https://ekonomi.tvrinews.com/berita/tsqw66w-menkop-ferry-dorong-koperasi-hijau-berbasis-syariah"
-    },
-    {
-      "title": "Kemendag Atur Pengecualian Pemeriksaan Barang Ekspor Paduan Besi - Media Nikel Indonesia",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 12:17:19 GMT",
-      "link": "https://nikel.co.id/2026/12/23/kemendag-atur-pengecualian-pemeriksaan-barang-ekspor-paduan-besi/"
-    },
-    {
-      "title": "Warga Batam Ajukan Euthanasia ke Pengadilan karena Terhimpit Kemiskinan - acehimage.com",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 12:14:33 GMT",
-      "link": "https://www.acehimage.com/warga-batam-ajukan-euthanasia-ke-pengadilan-karena-terhimpit-kemiskinan/index.html"
-    },
-    {
-      "title": "Danantara Dorong Pengembalian Dana Konsumen LRT City 100 Persen - MOST 1058",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 11:19:23 GMT",
-      "link": "https://most1058fm.com/2026/12/danantara-dorong-pengembalian-dana-konsumen-lrt-city-100-persen/"
-    },
-    {
-      "title": "BNPB dan Danantara Jajaki Kolaborasi Penguatan Teknologi Kebencanaan - InfoPublik",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 10:33:06 GMT",
-      "link": "https://infopublik.id/index.php/kategori/bencana/1000993/bnpb-dan-danantara-jajaki-kolaborasi-penguatan-teknologi-kebencanaan"
-    },
-    {
-      "title": "Danantara dan Rekin Turun Tangan Kaji Teknologi Pengolahan Sampah Sesuai Kebutuhan Daerah - MetroTVNews.com",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Wed, 23 Dec 2026 10:10:03 GMT",
-      "link": "https://www.metrotvnews.com/play/NnjCR47Q-danantara-dan-rekin-turun-tangan-kaji-teknologi-pengolahan-sampah-sesuai-kebutuhan-daerah"
     }
   ]
 }
