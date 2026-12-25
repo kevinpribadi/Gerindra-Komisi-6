@@ -1,13 +1,13 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-24T21:55:50.015012",
+  "generated_at": "2026-12-25T02:10:37.355710",
   "party_counts_7d": {
-    "Gerindra": 24,
-    "PDI-P": 34,
+    "Gerindra": 22,
+    "PDI-P": 33,
     "Golkar": 6,
     "NasDem": 9,
-    "PKB": 32,
-    "PKS": 13,
+    "PKB": 30,
+    "PKS": 12,
     "PAN": 6,
     "Demokrat": 3
   },
@@ -16,7 +16,7 @@
     "PDI-P": 82,
     "Golkar": 86,
     "NasDem": 40,
-    "PKB": 79,
+    "PKB": 80,
     "PKS": 34,
     "PAN": 14,
     "Demokrat": 26
@@ -34,13 +34,13 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 85,
-    "danantara": 57,
-    "impor": 9,
-    "perdagangan": 19,
-    "ekspor": 11,
-    "investasi": 38,
-    "koperasi": 43,
+    "bumn": 86,
+    "danantara": 60,
+    "impor": 8,
+    "perdagangan": 18,
+    "ekspor": 13,
+    "koperasi": 45,
+    "investasi": 36,
     "merger-akuisisi": 14,
     "kartel-monopoli": 9,
     "umkm": 25,
@@ -77,7 +77,7 @@
     "Anggia Erma Rini": 20,
     "Rivqy Abdul Halim": 20,
     "Nasim Khan": 20,
-    "Ida Fauziyah": 17,
+    "Ida Fauziyah": 18,
     "Imas Aan Ubudiah": 2,
     "Amin Ak.": 20,
     "Rizal Bawazier": 8,
@@ -88,13 +88,62 @@
     "Herman Khaeron": 20
   },
   "early_warning_counts": {
-    "Hukum/Audit": 10,
-    "Perdagangan": 46,
+    "Hukum/Audit": 9,
+    "Perdagangan": 47,
     "Konflik Publik": 1,
-    "Koperasi/UMKM": 71,
+    "Koperasi/UMKM": 73,
     "Kinerja BUMN": 14
   },
   "top_headlines": [
+    {
+      "title": "Kemendag Gencarkan Ekspor Tempe - Niaga.Asia",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 25 Dec 2026 01:57:35 GMT",
+      "link": "https://www.niaga.asia/kemendag-gencarkan-ekspor/"
+    },
+    {
+      "title": "Kaleidoskop 2026: Rapor Perdana Danantara dan Perombakan Besar Bisnis BUMN - KONTAN",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Fri, 25 Dec 2026 01:30:36 GMT",
+      "link": "https://insight.kontan.co.id/news/kaleidoskop-2026-rapor-perdana-danantara-dan-perombakan-besar-bisnis-bumn-1"
+    },
+    {
+      "title": "Kaleidoskop 2026: Rapor Perdana Danantara dan Perombakan Besar Bisnis BUMN - TradingView",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Fri, 25 Dec 2026 01:30:00 GMT",
+      "link": "https://id.tradingview.com/news/kontan:8951b19cc87ea:0/"
+    },
+    {
+      "title": "Mulai 2027, Ekspor Sawit Wajib Melalui PT Danantara Sumber Daya Indonesia, Hak Ekspor 2026 Bisa Dibawa - InfoSAWIT",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 23:37:55 GMT",
+      "link": "https://www.infosawit.com/2026/12/25/mulai-2027-ekspor-sawit-wajib-melalui-pt-danantara-sumber-daya-indonesia-hak-ekspor-2026-bisa-dibawa/"
+    },
+    {
+      "title": "DSI Jadi Perantara Tunggal Ekspor 3 Komoditas Mulai 1 Januari 2027 - Indragirione.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 23:21:31 GMT",
+      "link": "https://www.indragirione.com/2026/12/dsi-jadi-perantara-tunggal-ekspor-3-komoditas-mulai-1-januari-2027"
+    },
+    {
+      "title": "Pemda dan Badan Usaha Diberi Waktu 7 Pekan Mulai Proyek PSEL - Kemenko Pangan",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 23:07:25 GMT",
+      "link": "https://kemenkopangan.go.id/detail-berita/pemda-dan-badan-usaha-diberi-waktu-7-pekan-mulai-proyek-psel"
+    },
+    {
+      "title": "Di Hadapan Menteri Koperasi, Bupati Gowa Tegaskan Komitmen KDMP - Harian.news",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 22:10:07 GMT",
+      "link": "https://harian.news/di-hadapan-menteri-koperasi-bupati-gowa-tegaskan-komitmen-kdmp"
+    },
     {
       "title": "Dana Balik, Konsumen LRT City Apresiasi Pemerintah, BP BUMN-Danantara, dan DPR - JPNN.com",
       "entity": "Badan Pengaturan BUMN",
@@ -124,6 +173,13 @@
       "link": "https://nwonline.or.id/refund-lrt-city-ciracas-100-persen-danantara/"
     },
     {
+      "title": "Penantian Berbuah Kepastian, Konsumen LRT City Puji Pemerintah, BP BUMN & Danantara - detikFinance",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Thu, 24 Dec 2026 15:51:18 GMT",
+      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8812898/penantian-berbuah-kepastian-konsumen-lrt-city-puji-pemerintah-bp-bumn-danantara"
+    },
+    {
       "title": "Konsumen LRT City Terima Refund 100 Persen, Apresiasi Danantara - CNN Indonesia",
       "entity": "Badan Pengaturan BUMN",
       "kind": "lembaga",
@@ -143,62 +199,6 @@
       "kind": "lembaga",
       "published": "Thu, 24 Dec 2026 15:00:50 GMT",
       "link": "https://www.metrotvnews.com/read/ba4Cvmq2-bp-bumn-danantara-targetkan-refund-konsumen-lrt-city-mulai-pekan-depan"
-    },
-    {
-      "title": "Pemerintah Perkuat Investasi Produktif untuk Dorong Pertumbuhan Ekonomi Nasional - PT Suara Dewata Media",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Thu, 24 Dec 2026 12:02:29 GMT",
-      "link": "https://www.suaradewata.com/berita/202405220120/pemerintah-perkuat-investasi-produktif-untuk-dorong-pertumbuhan-ekonomi-nasional%7D"
-    },
-    {
-      "title": "Penguatan Koperasi Merah Putih dalam Membangun Ekosistem Ekonomi Perdesaan - PT Suara Dewata Media",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Thu, 24 Dec 2026 12:02:21 GMT",
-      "link": "https://www.suaradewata.com/berita/202405220119/penguatan-koperasi-merah-putih-dalam-membangun-ekosistem-ekonomi-perdesaan%7D"
-    },
-    {
-      "title": "Kemendag Atur Masa Berlaku Persetujuan Ekspor Komoditas SDA Strategis - Media Nikel Indonesia",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Thu, 24 Dec 2026 11:24:58 GMT",
-      "link": "https://nikel.co.id/2026/12/24/kemendag-atur-masa-berlaku-persetujuan-ekspor-komoditas-sda-strategis/"
-    },
-    {
-      "title": "Kemendag Pastikan Eksportir Tetap Wajib Penuhi DMO Minyakita - agrofarm.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Thu, 24 Dec 2026 10:43:50 GMT",
-      "link": "http://www.agrofarm.co.id/2026/12/kemendag-tegaskan-eksportir-tetap-wajib-penuhi-dmo-minyakita/"
-    },
-    {
-      "title": "Alex Indra Lukman Sentil Kementerian Koperasi Soal Keluhan Nelayan KNMP Padang - gesuri.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Thu, 24 Dec 2026 10:40:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/alex-indra-lukman-sentil-kementerian-koperasi-soal-keluhan-nelayan-knmp-padang-b2qgnZbkwO"
-    },
-    {
-      "title": "Bulog Gandeng BRI dan BNI Perkuat Transformasi Digital Layanan Pangan - www.agrofarm.co.id",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Thu, 24 Dec 2026 10:28:31 GMT",
-      "link": "http://www.agrofarm.co.id/2026/12/bulog-gandeng-bri-dan-bni-perkuat-transformasi-digital-layanan-pangan/"
-    },
-    {
-      "title": "Danantara-Jasa Marga Pastikan Kesiapan Fasilitas Rest Area di Tol Jakarta-Cikampek - JPNN.com",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Thu, 24 Dec 2026 10:26:54 GMT",
-      "link": "https://www.jpnn.com/news/danantara-jasa-marga-pastikan-kesiapan-fasilitas-rest-area-di-tol-jakarta-cikampek"
-    },
-    {
-      "title": "Ahmad Labib: Organisasi Kaya, Jamaah Jauh dari Sejahtera - PWMU.CO",
-      "entity": "Ahmad Labib",
-      "kind": "anggota",
-      "published": "Thu, 24 Dec 2026 10:09:33 GMT",
-      "link": "https://pwmu.co/ahmad-labib-organisasi-kaya-jamaah-jauh-dari-sejahtera/"
     }
   ]
 }
