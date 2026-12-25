@@ -1,25 +1,25 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-25T09:52:41.983560",
+  "generated_at": "2026-12-25T17:02:35.637050",
   "party_counts_7d": {
     "Gerindra": 23,
-    "PDI-P": 28,
+    "PDI-P": 31,
     "Golkar": 5,
-    "NasDem": 9,
-    "PKB": 33,
-    "PKS": 11,
+    "NasDem": 6,
+    "PKB": 30,
+    "PKS": 12,
     "PAN": 4,
-    "Demokrat": 4
+    "Demokrat": 8
   },
   "party_counts_30d": {
     "Gerindra": 56,
-    "PDI-P": 79,
+    "PDI-P": 82,
     "Golkar": 84,
     "NasDem": 40,
-    "PKB": 79,
+    "PKB": 78,
     "PKS": 34,
     "PAN": 14,
-    "Demokrat": 26
+    "Demokrat": 27
   },
   "agency_counts_30d": {
     "Kementerian BUMN": 20,
@@ -34,16 +34,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 86,
+    "bumn": 88,
     "danantara": 61,
     "impor": 8,
     "perdagangan": 20,
     "ekspor": 17,
     "koperasi": 46,
-    "investasi": 35,
-    "merger-akuisisi": 16,
-    "kartel-monopoli": 8,
-    "umkm": 21,
+    "investasi": 32,
+    "merger-akuisisi": 15,
+    "kartel-monopoli": 9,
+    "umkm": 22,
     "ipo": 2
   },
   "member_counts_30d": {
@@ -55,11 +55,11 @@
     "Mulyadi": 7,
     "Adisatrya Suryo Sulisto": 4,
     "Mufti Anam": 11,
-    "Darmadi Durianto": 16,
+    "Darmadi Durianto": 18,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 9,
     "Sadarestuwati": 7,
-    "Ida Nurlaela": 5,
+    "Ida Nurlaela": 6,
     "Budi Sulistyono": 4,
     "Totok Hedi Santosa": 3,
     "Nurdin Halid": 20,
@@ -77,7 +77,7 @@
     "Anggia Erma Rini": 20,
     "Rivqy Abdul Halim": 20,
     "Nasim Khan": 20,
-    "Ida Fauziyah": 17,
+    "Ida Fauziyah": 16,
     "Imas Aan Ubudiah": 2,
     "Amin Ak.": 20,
     "Rizal Bawazier": 8,
@@ -85,120 +85,121 @@
     "Abdul Hakim Bafagih": 7,
     "Iskandar": 7,
     "Sartono": 6,
-    "Herman Khaeron": 20
+    "Herman Khaeron": 20,
+    "Faujia Helga": 1
   },
   "early_warning_counts": {
     "Hukum/Audit": 9,
-    "Perdagangan": 50,
+    "Perdagangan": 47,
     "Konflik Publik": 1,
-    "Koperasi/UMKM": 68,
-    "Kinerja BUMN": 19
+    "Koperasi/UMKM": 70,
+    "Kinerja BUMN": 23
   },
   "top_headlines": [
     {
-      "title": "Kemenkop Gandeng BRIN Perkuat Operasional Kopdes Merah Putih - cwibc.co.id",
-      "entity": "Kementerian Koperasi",
+      "title": "Danantara Bakal Suntik Modal ke Anak Usaha Waskita, Utang Dipangkas - detikFinance",
+      "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 09:34:51 GMT",
-      "link": "https://cwibc.co.id/kemenkop-brin-operasional-kopdes-merah-putih"
+      "published": "Fri, 25 Dec 2026 15:00:31 GMT",
+      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8813554/danantara-bakal-suntik-modal-ke-anak-usaha-waskita-utang-dipangkas"
     },
     {
-      "title": "Elpiji 3 Kg hingga Pupuk Subsidi, Kemenkop Perkuat Distribusi Lewat Kopdes - Kompas.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 09:30:00 GMT",
-      "link": "http://money.kompas.com/read/2026/12/25/163000126/elpiji-3-kg-hingga-pupuk-subsidi-kemenkop-perkuat-distribusi-lewat-kopdes?source=terkini_artikel"
+      "title": "APBN 2027 Hadapi Tekanan Global, DPR Minta Bantalan Disiapkan - indoposco.id",
+      "entity": "Amin Ak.",
+      "kind": "anggota",
+      "published": "Fri, 25 Dec 2026 14:31:03 GMT",
+      "link": "https://indoposco.id/2026/12/25/apbn-2027-hadapi-tekanan-global-dpr-minta-bantalan-disiapkan/"
     },
     {
-      "title": "Restrukturisasi Waskita Karya Fokus pada Aset dan Utang - borneonews",
+      "title": "2 Bank di Indonesia Jadi Korban Serangan Siber, DPR: Jangan Remehkan Maling Digital - Inilah.com",
+      "entity": "Darmadi Durianto",
+      "kind": "anggota",
+      "published": "Fri, 25 Dec 2026 14:14:00 GMT",
+      "link": "https://www.inilah.com/2-bank-di-indonesia-jadi-korban-serangan-siber-dpr-jangan-remehkan-maling-digital"
+    },
+    {
+      "title": "Ferry Juliantono Dorong Koperasi untuk Kemandirian Ekonomi Umat - Jurnal Patroli News",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 25 Dec 2026 13:54:14 GMT",
+      "link": "https://jurnalpatrolinews.co.id/berita/ferry-juliantono-ajak-syarikat-islam-perkuat-ekonomi-umat-koperasi-pesantren-jadi-prioritas/"
+    },
+    {
+      "title": "Ida Nurlaela Resmikan Bale Sora Danu, Wadah Merawat Kebersamaan dan Penguatan Ruang Kebudayaan - gesuri.id",
+      "entity": "Ida Nurlaela",
+      "kind": "anggota",
+      "published": "Fri, 25 Dec 2026 13:01:00 GMT",
+      "link": "https://www.gesuri.id/kerakyatan/ida-nurlaela-resmikan-bale-sora-danu-wadah-merawat-kebersamaan-dan-penguatan-ruang-kebudayaan-b2qgoZbkx5"
+    },
+    {
+      "title": "Andre Rosiade Berikan Bantuan 250 Paket Sembako untuk Petugas Kebersihan Kota Padang - Kabarpolitik.com",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Fri, 25 Dec 2026 12:52:18 GMT",
+      "link": "https://kabarpolitik.com/andre-rosiade-berikan-bantuan-250-paket-sembako-untuk-petugas-kebersihan-kota-padang/"
+    },
+    {
+      "title": "BP BUMN dan Danantara Bahas Pembiayaan Infrastruktur Bersama BI - MetroTVNews.com",
       "entity": "Badan Pengaturan BUMN",
       "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 09:00:00 GMT",
-      "link": "https://borneonews.co.id/berita/10007453-restrukturisasi-waskita-karya-fokus-pada-aset-dan-utang"
+      "published": "Fri, 25 Dec 2026 12:47:46 GMT",
+      "link": "https://www.metrotvnews.com/read/bD2C81nJ-bp-bumn-dan-danantara-bahas-pembiayaan-infrastruktur-bersama-bi"
     },
     {
-      "title": "Dukung Merger PGN dan Pertagas, Herman Khaeron: Jaga Pasokan-Distribusi Gas - Kedai Pena",
+      "title": "Ferry Juliantono Dorong Syarikat Islam Bangun Kemandirian Ekonomi Lewat Koperasi - Siaran Indonesia",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 25 Dec 2026 12:40:00 GMT",
+      "link": "https://www.siaranindonesia.com/baca/20261225/ferry-juliantono-dorong-syarikat-islam-bangun-kemandirian-ekonomi-lewat-koperasi.html"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Dorong Revisi UU Perlindungan Anak Usai Australia Loloskan UU Peradilan Anak - Kaki News",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Fri, 25 Dec 2026 12:08:33 GMT",
+      "link": "https://kakinews.id/rieke-diah-pitaloka-dorong-revisi-uu-perlindungan-anak-usai-australia-loloskan-uu-peradilan-anak/"
+    },
+    {
+      "title": "Nasim Khan Apresiasi Sirkuit BMX Pump Track di Asembagus, Jadi Wadah Anak Muda Hindari Balap Liar - Penarakyat.Com",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Fri, 25 Dec 2026 11:34:48 GMT",
+      "link": "https://penarakyat.com/nasim-khan-apresiasi-sirkuit-bmx-pump-track-di-asembagus-jadi-wadah-anak-muda-hindari-balap-liar/"
+    },
+    {
+      "title": "Darmadi Durianto Apresiasi Kinerja Bank Mandiri, Laba Tembus Rp51,13 Triliun - gesuri.id",
+      "entity": "Darmadi Durianto",
+      "kind": "anggota",
+      "published": "Fri, 25 Dec 2026 11:19:56 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/darmadi-durianto-apresiasi-kinerja-bank-mandiri-laba-tembus-rp51-13-triliun-b2qgoZbkx7"
+    },
+    {
+      "title": "Herman Khaeron Turun ke Cirebon, Bahas Jalan Rusak, UMKM hingga Ketahanan Pangan - Bedanews",
       "entity": "Herman Khaeron",
       "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 07:47:01 GMT",
-      "link": "https://www.kedaipena.com/dukung-merger-pgn-dan-pertagas-herman-khaeron-jaga-pasokan-distribusi-gas/"
+      "published": "Fri, 25 Dec 2026 10:29:44 GMT",
+      "link": "https://bedanews.com/herman-khaeron-turun-ke-cirebon-bahas-jalan-rusak-umkm-hingga-ketahanan-pangan/"
     },
     {
-      "title": "BP BUMN Minta Waskita Karya Dievaluasi KJJP - Iconomics",
+      "title": "Rieke Diah Pitaloka Berikan 3 Saran dalam Pengusutan Tewasnya Bos Showroom di Rumah Enji - VIVA.co.id",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Fri, 25 Dec 2026 10:23:37 GMT",
+      "link": "https://www.viva.co.id/berita/nasional/1953059-rieke-diah-pitaloka-berikan-3-saran-dalam-pengusutan-tewasnya-bos-showroom-di-rumah-enji"
+    },
+    {
+      "title": "Masa Akhir 2026, Herman Khaeron Gelar Sarasehan Kebangsaan di Cirebon dan Indramayu - Pikiran Rakyat Indramayu",
+      "entity": "Herman Khaeron",
+      "kind": "anggota",
+      "published": "Fri, 25 Dec 2026 10:11:20 GMT",
+      "link": "https://indramayu.pikiran-rakyat.com/lokal-indramayu/pr-1110632443/masa-akhir-2026-herman-khaeron-gelar-sarasehan-kebangsaan-di-cirebon-dan-indramayu"
+    },
+    {
+      "title": "BP BUMN fokus restrukturisasi Waskita Karya pada penataan aset - ANTARA News",
       "entity": "Badan Pengaturan BUMN",
       "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 07:34:01 GMT",
-      "link": "https://www.theiconomics.com/art-of-execution/bp-bumn-minta-waskita-karya-dievaluasi-kjjp/"
-    },
-    {
-      "title": "BP BUMN Minta Restrukturisasi Waskita Karya Fokus Penataan Aset - republika.co.id",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 06:30:00 GMT",
-      "link": "https://ekonomi.republika.co.id/berita/tql73l490/bp-bumn-minta-restrukturisasi-waskita-karya-fokus-penataan-aset"
-    },
-    {
-      "title": "Mulan Jameela Dorong Hilirisasi Teh Nasional agar Pekebun Lebih Sejahtera - agrofarm.co.id",
-      "entity": "Mulan Jameela",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 06:19:46 GMT",
-      "link": "https://www.agrofarm.co.id/2026/12/mulan-jameela-dorong-hilirisasi-teh-nasional-agar-pekebun-lebih-sejahtera/"
-    },
-    {
-      "title": "Mencari Skema Ideal Ekspor Satu Pintu SDA via DSI, Legislator Soroti Penerapan Fee dan Tarif - SINDOnews Ekbis",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 06:09:00 GMT",
-      "link": "https://ekbis.sindonews.com/read/1787193/34/mencari-skema-ideal-ekspor-satu-pintu-sda-via-dsi-legislator-soroti-penerapan-fee-dan-tarif-1798179136"
-    },
-    {
-      "title": "Gus Rivqy: Kebijakan Fee Ekspor Danantara Harus Mencakup Seluruh Komoditas, Skema Tarif Tidak Bisa Diseragamkan - Radarbangsa.com",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 05:00:00 GMT",
-      "link": "https://www.radarbangsa.com/news/64549/gus-rivqy-kebijakan-fee-ekspor-danantara-harus-mencakup-seluruh-komoditas-skema-tarif-tidak-bisa-diseragamkan"
-    },
-    {
-      "title": "BP BUMN fokuskan restrukturisasi Waskita Karya penataan aset - ANTARA News Jambi",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 04:24:39 GMT",
-      "link": "https://jambi.antaranews.com/berita/678968/bp-bumn-fokuskan-restrukturisasi-waskita-karya-penataan-aset"
-    },
-    {
-      "title": "BP BUMN dan Danantara Matangkan Restrukturisasi Waskita Karya - jurnas.com",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 04:15:00 GMT",
-      "link": "https://www.jurnas.com/ekonomi/3072108/bp-bumn-dan-danantara-matangkan-restrukturisasi-waskita-karya/"
-    },
-    {
-      "title": "BP BUMN dan Danantara Matangkan Restrukturisasi Waskita Karya - jurnas.com",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 04:15:00 GMT",
-      "link": "https://www.jurnas.com/ekonomi/3072108/bp-bumn-dan-danantara-matangkan-restrukturisasi-waskita-karya/"
-    },
-    {
-      "title": "Danantara dan BP BUMN Fokuskan Penyehatan Waskita - https://www.indonesiainfo.id/",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 04:00:00 GMT",
-      "link": "https://www.indonesiainfo.id/artikel/69070/danantara-dan-bp-bumn-fokuskan-penyehatan-waskita/"
-    },
-    {
-      "title": "DPR Minta Biaya Ekspor DSI tak Hanya Berlaku untuk Tiga Komoditas - Inilah.com",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 03:51:00 GMT",
-      "link": "https://www.inilah.com/dpr-minta-biaya-ekspor-dsi-tak-hanya-berlaku-untuk-tiga-komoditas"
-    },
-    {
-      "title": "Anggota DPR: Kebijakan biaya ekspor DSI harus cakup seluruh komoditas - ANTARA News",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 03:18:39 GMT",
-      "link": "https://www.antaranews.com/berita/5936855/anggota-dpr-kebijakan-biaya-ekspor-dsi-harus-cakup-seluruh-komoditas"
+      "published": "Fri, 25 Dec 2026 10:09:56 GMT",
+      "link": "https://kupang.antaranews.com/berita/210542/bp-bumn-fokus-restrukturisasi-waskita-karya-pada-penataan-aset"
     }
   ]
 }
