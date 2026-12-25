@@ -1,19 +1,19 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-25T17:02:35.637050",
+  "generated_at": "2026-12-25T22:28:07.421793",
   "party_counts_7d": {
     "Gerindra": 23,
     "PDI-P": 31,
     "Golkar": 5,
     "NasDem": 6,
-    "PKB": 30,
+    "PKB": 32,
     "PKS": 12,
     "PAN": 4,
     "Demokrat": 8
   },
   "party_counts_30d": {
     "Gerindra": 56,
-    "PDI-P": 82,
+    "PDI-P": 83,
     "Golkar": 84,
     "NasDem": 40,
     "PKB": 78,
@@ -35,7 +35,7 @@
   },
   "topic_counts_30d": {
     "bumn": 88,
-    "danantara": 61,
+    "danantara": 60,
     "impor": 8,
     "perdagangan": 20,
     "ekspor": 17,
@@ -58,7 +58,7 @@
     "Darmadi Durianto": 18,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 9,
-    "Sadarestuwati": 7,
+    "Sadarestuwati": 8,
     "Ida Nurlaela": 6,
     "Budi Sulistyono": 4,
     "Totok Hedi Santosa": 3,
@@ -93,9 +93,30 @@
     "Perdagangan": 47,
     "Konflik Publik": 1,
     "Koperasi/UMKM": 70,
-    "Kinerja BUMN": 23
+    "Kinerja BUMN": 25
   },
   "top_headlines": [
+    {
+      "title": "Sadarestuwati Ajak Masyarakat Jadikan Natal Perkuat Toleransi, Jaga Persatuan, Tumbuhkan Semangat Gotong Royong - DPD PDI Perjuangan Jawa Timur",
+      "entity": "Sadarestuwati",
+      "kind": "anggota",
+      "published": "Fri, 25 Dec 2026 22:22:00 GMT",
+      "link": "https://pdiperjuangan-jatim.com/sadarestuwati-ajak-masyarakat-jadikan-natal-perkuat-toleransi-jaga-persatuan-tumbuhkan-semangat-gotong-royong/"
+    },
+    {
+      "title": "Danantara Suntik Modal Waskita Toll Road, Utang Anak Usaha Dipangkas - Nahdlatul Wathan Online",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Fri, 25 Dec 2026 18:04:14 GMT",
+      "link": "https://nwonline.or.id/restrukturisasi-waskita-karya-danantara-suntik-modal-waskita-toll-road/"
+    },
+    {
+      "title": "Kunjungi KDMP di Gowa, Menteri Koperasi RI Apresiasi Koperasi yang Beroperasi Mandiri - Halilintarnews.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 25 Dec 2026 15:15:49 GMT",
+      "link": "https://halilintarnews.id/2026/12/25/kunjungi-kdmp-di-gowa-menteri-koperasi-ri-apresiasi-koperasi-yang-beroperasi-mandiri/"
+    },
     {
       "title": "Danantara Bakal Suntik Modal ke Anak Usaha Waskita, Utang Dipangkas - detikFinance",
       "entity": "Danantara",
@@ -179,27 +200,6 @@
       "kind": "anggota",
       "published": "Fri, 25 Dec 2026 10:29:44 GMT",
       "link": "https://bedanews.com/herman-khaeron-turun-ke-cirebon-bahas-jalan-rusak-umkm-hingga-ketahanan-pangan/"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Berikan 3 Saran dalam Pengusutan Tewasnya Bos Showroom di Rumah Enji - VIVA.co.id",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 10:23:37 GMT",
-      "link": "https://www.viva.co.id/berita/nasional/1953059-rieke-diah-pitaloka-berikan-3-saran-dalam-pengusutan-tewasnya-bos-showroom-di-rumah-enji"
-    },
-    {
-      "title": "Masa Akhir 2026, Herman Khaeron Gelar Sarasehan Kebangsaan di Cirebon dan Indramayu - Pikiran Rakyat Indramayu",
-      "entity": "Herman Khaeron",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 10:11:20 GMT",
-      "link": "https://indramayu.pikiran-rakyat.com/lokal-indramayu/pr-1110632443/masa-akhir-2026-herman-khaeron-gelar-sarasehan-kebangsaan-di-cirebon-dan-indramayu"
-    },
-    {
-      "title": "BP BUMN fokus restrukturisasi Waskita Karya pada penataan aset - ANTARA News",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 10:09:56 GMT",
-      "link": "https://kupang.antaranews.com/berita/210542/bp-bumn-fokus-restrukturisasi-waskita-karya-pada-penataan-aset"
     }
   ]
 }
