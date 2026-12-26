@@ -1,23 +1,23 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-26T02:44:54.151186",
+  "generated_at": "2026-12-26T09:25:08.550887",
   "party_counts_7d": {
-    "Gerindra": 24,
+    "Gerindra": 25,
     "PDI-P": 29,
     "Golkar": 5,
     "NasDem": 5,
-    "PKB": 31,
-    "PKS": 12,
+    "PKB": 32,
+    "PKS": 15,
     "PAN": 4,
     "Demokrat": 8
   },
   "party_counts_30d": {
     "Gerindra": 57,
-    "PDI-P": 83,
+    "PDI-P": 82,
     "Golkar": 84,
-    "NasDem": 40,
+    "NasDem": 39,
     "PKB": 78,
-    "PKS": 34,
+    "PKS": 36,
     "PAN": 14,
     "Demokrat": 27
   },
@@ -34,27 +34,27 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 89,
-    "danantara": 62,
+    "bumn": 90,
+    "danantara": 61,
     "impor": 8,
-    "perdagangan": 21,
+    "perdagangan": 22,
     "ekspor": 18,
-    "koperasi": 46,
-    "investasi": 32,
+    "koperasi": 45,
+    "investasi": 29,
     "merger-akuisisi": 15,
     "kartel-monopoli": 9,
-    "umkm": 23,
+    "umkm": 25,
     "ipo": 2
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
-    "Muhammad Husein Fadlulloh": 9,
+    "Muhammad Husein Fadlulloh": 8,
     "Mulan Jameela": 7,
-    "Kawendra Lukistian": 12,
+    "Kawendra Lukistian": 13,
     "Unru Baso": 2,
     "Mulyadi": 7,
     "Adisatrya Suryo Sulisto": 4,
-    "Mufti Anam": 11,
+    "Mufti Anam": 10,
     "Darmadi Durianto": 18,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 9,
@@ -69,7 +69,7 @@
     "Doni Akbar": 11,
     "Firnando Hadityo Ganinduto": 18,
     "Rizki Faisal": 7,
-    "Rachmat Gobel": 10,
+    "Rachmat Gobel": 9,
     "Asep Wahyuwijaya": 10,
     "I Nengah Senantara": 14,
     "Rudi Hartono Bangun": 3,
@@ -80,7 +80,8 @@
     "Ida Fauziyah": 16,
     "Imas Aan Ubudiah": 2,
     "Amin Ak.": 20,
-    "Rizal Bawazier": 8,
+    "Rizal Bawazier": 9,
+    "Ghufran": 1,
     "Ismail": 6,
     "Abdul Hakim Bafagih": 7,
     "Iskandar": 7,
@@ -89,117 +90,117 @@
     "Faujia Helga": 1
   },
   "early_warning_counts": {
-    "Hukum/Audit": 9,
-    "Perdagangan": 47,
+    "Hukum/Audit": 8,
+    "Perdagangan": 46,
     "Konflik Publik": 1,
-    "Koperasi/UMKM": 71,
+    "Koperasi/UMKM": 72,
     "Kinerja BUMN": 25
   },
   "top_headlines": [
     {
-      "title": "DPR Soroti Tarif Ekspor Danantara Rp2,5 Juta per Kontrak, Eksportir Kecil Terancam Terbebani - rentak.id",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 00:30:00 GMT",
-      "link": "https://rentak.id/dpr-soroti-tarif-ekspor-danantara-rp25-juta-per-kontrak-eksportir-kecil-terancam-terbebani/"
-    },
-    {
-      "title": "Nasim Khan Dorong UMKM Situbondo Manfaatkan Literasi Digital dan Kemitraan BUMN - FPKB DPR RI",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 00:05:37 GMT",
-      "link": "https://www.fraksipkb.com/2026/12/26/nasim-khan-dorong-umkm-situbondo-manfaatkan-literasi-digital-dan-kemitraan-bumn/"
-    },
-    {
-      "title": "Sadarestuwati Ajak Masyarakat Jadikan Natal Perkuat Toleransi, Jaga Persatuan, Tumbuhkan Semangat Gotong Royong - DPD PDI Perjuangan Jawa Timur",
-      "entity": "Sadarestuwati",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 22:22:00 GMT",
-      "link": "https://pdiperjuangan-jatim.com/sadarestuwati-ajak-masyarakat-jadikan-natal-perkuat-toleransi-jaga-persatuan-tumbuhkan-semangat-gotong-royong/"
-    },
-    {
-      "title": "Danantara Suntik Modal Waskita Toll Road, Utang Anak Usaha Dipangkas - Nahdlatul Wathan Online",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 18:04:14 GMT",
-      "link": "https://nwonline.or.id/restrukturisasi-waskita-karya-danantara-suntik-modal-waskita-toll-road/"
-    },
-    {
-      "title": "Kunjungi KDMP di Gowa, Menteri Koperasi RI Apresiasi Koperasi yang Beroperasi Mandiri - Halilintarnews.id",
+      "title": "Kemenkop dorong generasi muda kembangkan koperasi di Sungai Penuh - Elshinta",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 15:15:49 GMT",
-      "link": "https://halilintarnews.id/2026/12/25/kunjungi-kdmp-di-gowa-menteri-koperasi-ri-apresiasi-koperasi-yang-beroperasi-mandiri/"
+      "published": "Sat, 26 Dec 2026 08:41:08 GMT",
+      "link": "https://elshinta.com/kategori/1/aktual-dalam-negeri/kemenkop-dorong-koperasi-generasi-muda-sungai-penuh-191408"
     },
     {
-      "title": "Danantara Bakal Suntik Modal ke Anak Usaha Waskita, Utang Dipangkas - detikFinance",
-      "entity": "Danantara",
+      "title": "Kementerian Perdagangan Berhasil Menyita Belasan Ribu Ton Produk Baja - Tribratanews",
+      "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 15:00:31 GMT",
-      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8813554/danantara-bakal-suntik-modal-ke-anak-usaha-waskita-utang-dipangkas"
+      "published": "Sat, 26 Dec 2026 08:15:12 GMT",
+      "link": "https://tribratanews.polri.go.id/article/kementerian-perdagangan-berhasil-menyita-belasan-ribu-ton-produk-baja"
     },
     {
-      "title": "APBN 2027 Hadapi Tekanan Global, DPR Minta Bantalan Disiapkan - indoposco.id",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 14:31:03 GMT",
-      "link": "https://indoposco.id/2026/12/25/apbn-2027-hadapi-tekanan-global-dpr-minta-bantalan-disiapkan/"
-    },
-    {
-      "title": "2 Bank di Indonesia Jadi Korban Serangan Siber, DPR: Jangan Remehkan Maling Digital - Inilah.com",
-      "entity": "Darmadi Durianto",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 14:14:00 GMT",
-      "link": "https://www.inilah.com/2-bank-di-indonesia-jadi-korban-serangan-siber-dpr-jangan-remehkan-maling-digital"
-    },
-    {
-      "title": "Ferry Juliantono Dorong Koperasi untuk Kemandirian Ekonomi Umat - Jurnal Patroli News",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 13:54:14 GMT",
-      "link": "https://jurnalpatrolinews.co.id/berita/ferry-juliantono-ajak-syarikat-islam-perkuat-ekonomi-umat-koperasi-pesantren-jadi-prioritas/"
-    },
-    {
-      "title": "Ida Nurlaela Resmikan Bale Sora Danu, Wadah Merawat Kebersamaan dan Penguatan Ruang Kebudayaan - gesuri.id",
-      "entity": "Ida Nurlaela",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 13:01:00 GMT",
-      "link": "https://www.gesuri.id/kerakyatan/ida-nurlaela-resmikan-bale-sora-danu-wadah-merawat-kebersamaan-dan-penguatan-ruang-kebudayaan-b2qgoZbkx5"
-    },
-    {
-      "title": "Andre Rosiade Berikan Bantuan 250 Paket Sembako untuk Petugas Kebersihan Kota Padang - Kabarpolitik.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 12:52:18 GMT",
-      "link": "https://kabarpolitik.com/andre-rosiade-berikan-bantuan-250-paket-sembako-untuk-petugas-kebersihan-kota-padang/"
-    },
-    {
-      "title": "BP BUMN dan Danantara Bahas Pembiayaan Infrastruktur Bersama BI - MetroTVNews.com",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 12:47:46 GMT",
-      "link": "https://www.metrotvnews.com/read/bD2C81nJ-bp-bumn-dan-danantara-bahas-pembiayaan-infrastruktur-bersama-bi"
-    },
-    {
-      "title": "Ferry Juliantono Dorong Syarikat Islam Bangun Kemandirian Ekonomi Lewat Koperasi - Siaran Indonesia",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 25 Dec 2026 12:40:00 GMT",
-      "link": "https://www.siaranindonesia.com/baca/20261225/ferry-juliantono-dorong-syarikat-islam-bangun-kemandirian-ekonomi-lewat-koperasi.html"
-    },
-    {
-      "title": "Jagong Bareng Kawendra DPR RI, Lumajang Idea, dan PKH Satukan Langkah Kawal Perlinsos hingga Rumah Layak Huni - Gempurnews.com",
-      "entity": "Kawendra Lukistian",
-      "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 12:39:05 GMT",
-      "link": "https://www.gempurnews.com/2026/12/25/jagong-bareng-kawendra-dpr-ri-lumajang-idea-dan-pkh-satukan-langkah-kawal-perlinsos-hingga-rumah-layak-huni/"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Dorong Revisi UU Perlindungan Anak Usai Australia Loloskan UU Peradilan Anak - Kaki News",
+      "title": "Rieke Diah Pitaloka Desak Kasus Kematian Pengusaha Showroom di Depok Diusut Transparan - gesuri.id",
       "entity": "Rieke Diah Pitaloka",
       "kind": "anggota",
-      "published": "Fri, 25 Dec 2026 12:08:33 GMT",
-      "link": "https://kakinews.id/rieke-diah-pitaloka-dorong-revisi-uu-perlindungan-anak-usai-australia-loloskan-uu-peradilan-anak/"
+      "published": "Sat, 26 Dec 2026 08:15:00 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-desak-kasus-kematian-pengusaha-showroom-di-depok-diusut-transparan-b2qgpZbkys"
+    },
+    {
+      "title": "Amin Ak Dorong Sistem Perpajakan Lebih Adil - Bela Rakyat",
+      "entity": "Amin Ak.",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 07:42:14 GMT",
+      "link": "https://belarakyat.com/amin-ak-dorong-sistem-perpajakan-lebih-adil/"
+    },
+    {
+      "title": "Kelas Menengah Kian Terhimpit, Amin Ak Dorong Sistem Perpajakan yang Lebih Adil - Fraksi PKS",
+      "entity": "Amin Ak.",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 07:34:24 GMT",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFNkYTd1RlNUS3Fick02OTM5Wm5YV29Tb3FNUXRUcEpiVVRnc3VORHFFQWxhalM5Tml0czlLNzljZmxvNFZWT1N2Xy1abU51S245SVUzOHZPd1ZSYjFNRFZIS0NjODJZYWk2M2p5NjVFalNkU3ZNSF95TGJrOWw2LTJuNjVVNjhOWkZkaFlFakQ2S3Z5VjZtR3lxYUtlbW9IcmVRODYtVWhtaXBNNFRCMEp3?oc=5"
+    },
+    {
+      "title": "Bersama Nasim Khan-BTN, Ratusan Pelaku UMKM Asembagus Hadiri Sosialisasi Kemitraan BUMN - Pojokkiri",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 06:52:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXQ1RmVKQlZLR0FyTGlMYzIzS1h1R3VDMXJBdXE4RDI2dzZXOWdKTTVVTThVOEtfdEtYdVFxQk0wQmRJX1owdlhvX2lPWFZWVnZlaWRXNFVOZFo1YnhtU0dTRWJXb2FuWnBGZVFLWlBpcWhfX3dPNHRGUFJtWVpoX0M4QjZvbzI4cXdIU29FZjNpTXl0SnoxNGNQeXVoQndfQWtUVU4yX1FuNGVpbGc?oc=5"
+    },
+    {
+      "title": "Ahmad Zabadi: Koperasi Jadi Ruang Kolaborasi dan Inovasi Generasi Muda - Siaran Indonesia",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sat, 26 Dec 2026 06:48:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkFocmw2U2FQRTFueGxlUmRlXzNQdTlsb196dFUyUC1wOTFpeDRGVzhkWkdFX0dZeDRWVTh0TGZDaHBUT0RhQ1lUVXgwa0N5T1ZBaFVnSUVhRVYtSldoWXNXUm5PbEs3TmYxbGFHd2tINzlOTjJPS0x4c3EyTVZSVnlFNkJiZW1ZYmtoLTBleFJuZFlWdjJ5ZHBFSzdfUjF2a1lSYTFOSHk3NWVnZU9rMUFlZUZQM2pVTkNKaA?oc=5"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Desak Pembaruan UU Perlindungan Anak, Hak Korban Kekerasan Harus Diperkuat - gesuri.id",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 06:09:00 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-desak-pembaruan-uu-perlindungan-anak-hak-korban-kekerasan-harus-diperkuat-b2qgpZbkyq"
+    },
+    {
+      "title": "Andre Rosiade Kirim 500 Paket Sembako-Bantuan Uang untuk Korban Puting Beliung di Surantih Pessel - kumparan.com - Kumparan.com",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 06:01:00 GMT",
+      "link": "https://kumparan.com/kumparannews/andre-rosiade-kirim-500-paket-sembako-bantuan-uang-untuk-korban-puting-beliung-di-surantih-pessel-28q4J1dTNpf"
+    },
+    {
+      "title": "Warga Pekalongan Antusias Belajar PLN Mobile Bersama Legislator Rizal Bawazier - Emsatunews",
+      "entity": "Rizal Bawazier",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 04:39:26 GMT",
+      "link": "https://emsatunews.co.id/2026/12/warga-pekalongan-antusias-belajar-pln-mobile-bersama-legislator-rizal-bawazier.html"
+    },
+    {
+      "title": "Stasiun Jember Berusia 129 Tahun Rampung Direvitalisasi, Kawendra: Kado Istimewa Akhir Tahun untuk Masyarakat - NusantaraTV",
+      "entity": "Kawendra Lukistian",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 03:57:59 GMT",
+      "link": "https://www.nusantaratv.com/news/stasiun-jember-berusia-129-tahun-rampung-direvitalisasi-kawendra-kado-istimewa-akhir-tahun-untuk-masyarakat"
+    },
+    {
+      "title": "Ferry Juliantono Ajak Ormas Islam Perkuat Ekonomi Lewat Koperasi - Mozaik Islam",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sat, 26 Dec 2026 03:46:00 GMT",
+      "link": "https://mozaik.inilah.com/news/ferry-juliantono-ajak-ormas-islam-perkuat-ekonomi-lewat-koperasi"
+    },
+    {
+      "title": "Perkuat Ekonomi Rakyat, Nasim Khan Buka Akses Digital dan Permodalan bagi UMKM Situbondo - Beritalima.com",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 03:39:00 GMT",
+      "link": "https://beritalima.com/perkuat-ekonomi-rakyat-nasim-khan-buka-akses-digital-dan-permodalan-bagi-umkm-situbondo/"
+    },
+    {
+      "title": "Mensos Sebut Siswa Sekolah Rakyat Banyuwangi Tewas Tenggelam Jadi Alarm Evaluasi Pengawasan - Aktual.com",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sat, 26 Dec 2026 03:26:04 GMT",
+      "link": "https://aktual.com/mensos-sebut-siswa-sekolah-rakyat-banyuwangi-tewas-tenggelam-jadi-alarm-evaluasi-pengawasan/"
+    },
+    {
+      "title": "Menteri Koperasi dan Pemprov Sulsel Dorong Kemandirian Ekonomi Umat di Gowa - Pemerintah Provinsi Sulawesi Selatan",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sat, 26 Dec 2026 03:18:28 GMT",
+      "link": "https://sulselprov.go.id/berita/menteri-koperasi-dan-pemprov-sulsel-dorong-kemandirian-ekonomi-umat-di-gowa"
     }
   ]
 }
