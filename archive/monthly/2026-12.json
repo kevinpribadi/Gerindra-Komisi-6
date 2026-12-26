@@ -1,24 +1,24 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-26T09:25:08.550887",
+  "generated_at": "2026-12-26T16:00:34.774522",
   "party_counts_7d": {
-    "Gerindra": 25,
-    "PDI-P": 29,
-    "Golkar": 5,
+    "Gerindra": 26,
+    "PDI-P": 31,
+    "Golkar": 6,
     "NasDem": 5,
-    "PKB": 32,
-    "PKS": 15,
+    "PKB": 33,
+    "PKS": 20,
     "PAN": 4,
     "Demokrat": 8
   },
   "party_counts_30d": {
-    "Gerindra": 57,
-    "PDI-P": 82,
+    "Gerindra": 58,
+    "PDI-P": 87,
     "Golkar": 84,
     "NasDem": 39,
     "PKB": 78,
-    "PKS": 36,
-    "PAN": 14,
+    "PKS": 37,
+    "PAN": 13,
     "Demokrat": 27
   },
   "agency_counts_30d": {
@@ -37,11 +37,11 @@
     "bumn": 90,
     "danantara": 61,
     "impor": 8,
-    "perdagangan": 22,
-    "ekspor": 18,
+    "perdagangan": 23,
+    "ekspor": 17,
     "koperasi": 45,
-    "investasi": 29,
-    "merger-akuisisi": 15,
+    "investasi": 28,
+    "merger-akuisisi": 16,
     "kartel-monopoli": 9,
     "umkm": 25,
     "ipo": 2
@@ -50,17 +50,17 @@
     "Andre Rosiade": 20,
     "Muhammad Husein Fadlulloh": 8,
     "Mulan Jameela": 7,
-    "Kawendra Lukistian": 13,
+    "Kawendra Lukistian": 14,
     "Unru Baso": 2,
     "Mulyadi": 7,
     "Adisatrya Suryo Sulisto": 4,
-    "Mufti Anam": 10,
-    "Darmadi Durianto": 18,
+    "Mufti Anam": 11,
+    "Darmadi Durianto": 19,
     "Rieke Diah Pitaloka": 20,
-    "I Gusti Ngurah Kesuma Kelakan": 9,
+    "I Gusti Ngurah Kesuma Kelakan": 10,
     "Sadarestuwati": 8,
-    "Ida Nurlaela": 6,
-    "Budi Sulistyono": 4,
+    "Ida Nurlaela": 7,
+    "Budi Sulistyono": 5,
     "Totok Hedi Santosa": 3,
     "Nurdin Halid": 20,
     "Gde Sumarjaya Linggih": 18,
@@ -81,22 +81,113 @@
     "Imas Aan Ubudiah": 2,
     "Amin Ak.": 20,
     "Rizal Bawazier": 9,
-    "Ghufran": 1,
+    "Ghufran": 2,
     "Ismail": 6,
-    "Abdul Hakim Bafagih": 7,
+    "Abdul Hakim Bafagih": 6,
     "Iskandar": 7,
     "Sartono": 6,
     "Herman Khaeron": 20,
     "Faujia Helga": 1
   },
   "early_warning_counts": {
-    "Hukum/Audit": 8,
-    "Perdagangan": 46,
+    "Hukum/Audit": 7,
+    "Perdagangan": 42,
     "Konflik Publik": 1,
     "Koperasi/UMKM": 72,
     "Kinerja BUMN": 25
   },
   "top_headlines": [
+    {
+      "title": "Dampingi Menteri Koperasi, Pj Sekda Sulsel Dorong Syarikat Islam Jadi Motor Ekonomi Umat - Trotoar.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sat, 26 Dec 2026 15:48:35 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWThRU0JDQUdJRThUeDNpck0tN0c1X3kwcHdYdlN6blZSbVNWSXVaclZ6MlFoMWFzWjZ2R2VQLWdJX3hxc2dKWXpabGlZSjczRWJRV0liSlFYWDdUd0FBWVdLODh1Z1EwaDZrRGVZZEthelNqbU5fVFg3NmY4WTBIOHJ6NUg5OTZMNWppTG53SlFDbGp4VHFsOFotYnpCTjdVVVJ1c3lPaVdJUi0zbXJpWFBDQWx1d1FVUkE?oc=5"
+    },
+    {
+      "title": "Nasim Khan Ajak Masyarakat Bondowoso Melek Keuangan Digital - TIMES Indonesia",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 15:48:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdTFNX1V1MkNacndPWmo3R2pRMFFZamhYOWpSOFBnQ3JHQTdTOFh0SU9yWTNiOWZlUURmVXBmX0J1OEN3S1VadjZZeUdaOHA4eXY3NTlyRkd6dW9wMEdVOXZmdm9XamRUbUNEQTI2NTkwZFdRWTl4a1BPOGlRQmpjbG40T0o5bV9maG1TVUoxckJ4TTRHWkduX253TXRkTGxPMHBYM3cyeFk?oc=5"
+    },
+    {
+      "title": "Pajak Kelas Menengah Kian Berat, Amin Ak Minta Evaluasi - Lintas Lampung",
+      "entity": "Amin Ak.",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 15:36:00 GMT",
+      "link": "https://web.lintaslampung.com/pajak-kelas-menengah-kian-berat-amin-ak-minta-evaluasi/"
+    },
+    {
+      "title": "Darmadi Durianto Ingatkan Ancaman Serangan Siber Sasar Sistem Keuangan dan Data Nasabah - www.gesuri.id",
+      "entity": "Darmadi Durianto",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 15:01:00 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/darmadi-durianto-ingatkan-ancaman-serangan-siber-sasar-sistem-keuangan-dan-data-nasabah-b2qgpZbkyG"
+    },
+    {
+      "title": "Budi Sulistyono Kanang Soroti Merger Garuda-Pelita Air, Jangan Asal Gabung, Pastikan Semua Sehat Dulu - harian.disway.id - HARIAN DISWAY",
+      "entity": "Budi Sulistyono",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 14:53:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNREhDRW51Uk1JbzdwUFBPclVZVjBnSjJVVzJ3ay0wUlVqNTRfNm1mcWkzMGFxLWkxLThoYWNUNzNLTmVlNmlkcjdoZjZ0OXFLSDFmUEpzd2ZmSHRYc25fYlllS2EyaXFMSUxZbkl6WFNQZEU0WkxPYVF4SWJCYThPbHlFcDRtWVpUWmR0eHBZX2xZbmhJQXVRRVJRdFBHOGJfMW5xQmlibmxrZU5YeS1EMk9kb2l3YktKSUo3TWpkQXZiY0ZkcEh3S0IwY2RXckZpZmfSAdABQVVfeXFMUHZ5UWYycnY4VTZfZHJjaGh5dmF2QlFESUtXRkhJeDJ2NTVUZFYyTlVmQmt4cUNkY3pvbHFhQzJORFFmUENGNnZ2akZmZkZVSEFZTERBWUQ1RnZjOFRJRThISFhYY3pBU1V3SG5CRTIzSDZ2Z2I3d2tUbi12YllYSE1Jb084WDluR3EyMG1pblpieVdySFlGYUFQT3g5aElUbVRuNVpYZ1p2YmRrdkdQTFdoWkE1eFl3eERtb2JyQjJTS0o1WTY1U0FYeGloc0N2dg?oc=5"
+    },
+    {
+      "title": "Beban Kian Berat, DPR Minta Sistem Perpajakan Ditata Ulang agar Adil bagi Kelas Menengah - Beritakota",
+      "entity": "Amin Ak.",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 14:24:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaHYyZjJXUVk1WWRLdVZiLVRSRi0ya0ZqZkpaVlRwNnZ2LVQxcElGUnNzdnFRQzZubGJlbVBfLWxIdXdmbHQ1RGlTWm1oazg1Rm5aNnNnV0dYdTIxZUk3SFZCOVpwdHpnQU5sSl9YZTBvUF95MUo3U0xzRmxJTVY2Sk1uVC1DWmc2Ylg2M3FNRk9OZnVnRzVMSm5id3laMTllazRldVJyb2doelU0ZHdv?oc=5"
+    },
+    {
+      "title": "Nurdin Halid: 2027 Jadi Momentum Konsolidasi Nasional Menuju Indonesia Emas - RM.ID",
+      "entity": "Nurdin Halid",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 13:48:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZF9vQ05DcHNLX0pXMVhnbGdhc0VIUlU5VXBVY2w1TmF0UWhjRkxVMlVXdkdpd05qVUcxdl9sZGo0MFF5QWhfMVhEQ0NtZzN1VDJGRUVRUzJFdjVIWHl5ZUhRUnZ3SnEyUy1zak40SzA2eF8tandtT0JQbXNjWWJTS215NWV6b0FjNHlZZmw0dzhvU1FhcFhEbGlfNkRyOUZEQm9aZzFNSVpYdk5udTdjck1wTXUzREU?oc=5"
+    },
+    {
+      "title": "Kesuma Kelakan Tekankan Perencanaan Matang Hadapi Lonjakan Logistik dan Transportasi Saat Nataru - gesuri.id",
+      "entity": "I Gusti Ngurah Kesuma Kelakan",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 13:05:00 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/kesuma-kelakan-tekankan-perencanaan-matang-hadapi-lonjakan-logistik-dan-transportasi-saat-nataru-b2qgpZbkyC"
+    },
+    {
+      "title": "Tragedi Tsunami Aceh Harus Jadi Pelajaran Mitigasi Bencana - jurnas.com",
+      "entity": "Ghufran",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 12:22:28 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlJrZV92UGJXQ2VqV2VRVF9lTjVjRlExdlZHMmlaMTJFTGZRcjJwcUNVSVMybkx5LTNPSkEwLXA1dUdmblhHVGF3YUplRktDakdvcUdESXgwR185OXF3VTFrSUpIamw3ekEzZWhSdlZ2TTlMT0ZpMDVGVnphd1dLT01nWkhPZ2ZGdWYwUmVLSmRJdU5GZkVyTVJRMVVDcTZSd2c?oc=5"
+    },
+    {
+      "title": "Kelas Menengah Kian Terhimpit, Amin Ak Komisi XI DPR Dorong Sistem Perpajakan yang Lebih Adil - SumselPost",
+      "entity": "Amin Ak.",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 11:23:43 GMT",
+      "link": "https://sumselpost.co.id/kelas-menengah-kian-terhimpit-amin-ak-komisi-xi-dpr-dorong-sistem-perpajakan-yang-lebih-adil/"
+    },
+    {
+      "title": "Ida Nurlaela Salurkan Bantuan Alat Pertanian Untuk Kelompok Tani di Ciamis - gesuri.id",
+      "entity": "Ida Nurlaela",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 11:01:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVBMLTlFMHhBa3lMcFlrcnoydWtZc2RudlN4WnZYeGNfSWJkUDhTTnRpal9kSWU0S0ZYbnJLYVRjQzAyZ0cya0xxbDFWZmM0dzlFdkhDRnNWSVZyekwxaC1iX3o3RnRfVEVUdGF3SzYxODhfUHZfdUZPaW94M2YxTG1iTGpSY3NoZHE3NDEtcVZ0WkJ2OHJQYXoyMFR4M05Bdk92WDdPZGRGYTlXeVVpSUhseUFPam4tU3fSAb8BQVVfeXFMTmxhVFpCZEY1ZVBfeXRUOHhCejQ1TjVKNlpwaVJfTnBRaE5paWNfNHYyWnNXcWdFalhyZmxLOWdDMGFEdVhwMW1GMFpIQ1ZVRTJNbUZmSkR1c2xRdjN4aHZMQTA2VXZuSkxyV0FscURWd1NQdWJjVkFWZkxOOC1HVTQ5RXZQNkxaWVhFS1U3OTN6eHQ1SnNIT2sxSl9XZkV4OWpYX2ZVUm82TUZ0MGlhVTN4Umx4eW1LVWlBR3lKMHM?oc=5"
+    },
+    {
+      "title": "Andre Rosiade Kirim 500 Sembako & Uang bagi Korban Puting Beliung Pessel - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 10:56:40 GMT",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFdPUktmQXpNXzRSVjB1djd6azdlZGJCelVEQlF4b1FHU0FBQmZJOTFDQUVBWGZERUNaZmZRdkpKbmVFejQ3UHBfdzlwZlQyUGRHRkY1X0tIYmQxRzMtSkhzdmVOWnBxamNIMEZneVctbkN4c2pfT1NfNjJ6al91b2Q5NWE0RUF5NFBkaWg3eDc0aWVjbHRHX29QOF9VOUliZk1rU1B2MFRWaG1KaHUw0gG0AUFVX3lxTE4xalhTVkxsM1kxb3dXTnlob1IzcVI4MzJjQ1p0eTFZejE2b1phbmRMOFp4S3M4SU9zeGh5Q1htRXNCLXJjbGp2eFJzelZKNHo0cXdrQnhKQlliakZfSGRvVGxDRENJM0l1amlaSXF0cWxDNW1VOWpzODNJUERZdVZZRkxRQUhWbHNQN09hc0JjM2s2RmRkaXdNWjk3NXpjZFV4YXk2aVVDeTRZUWs1ODRLWlRnSA?oc=5"
+    },
+    {
+      "title": "Kemendag Terus Optimalkan SDA untuk Mengembangkan Perdagangan Hijau - Tribratanews",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 26 Dec 2026 10:33:40 GMT",
+      "link": "https://tribratanews.polri.go.id/article/kemendag-terus-optimalkan-sda-untuk-mengembangkan-perdagangan-hijau"
+    },
     {
       "title": "Kemenkop dorong generasi muda kembangkan koperasi di Sungai Penuh - Elshinta",
       "entity": "Kementerian Koperasi",
@@ -110,97 +201,6 @@
       "kind": "lembaga",
       "published": "Sat, 26 Dec 2026 08:15:12 GMT",
       "link": "https://tribratanews.polri.go.id/article/kementerian-perdagangan-berhasil-menyita-belasan-ribu-ton-produk-baja"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Desak Kasus Kematian Pengusaha Showroom di Depok Diusut Transparan - gesuri.id",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 08:15:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-desak-kasus-kematian-pengusaha-showroom-di-depok-diusut-transparan-b2qgpZbkys"
-    },
-    {
-      "title": "Amin Ak Dorong Sistem Perpajakan Lebih Adil - Bela Rakyat",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 07:42:14 GMT",
-      "link": "https://belarakyat.com/amin-ak-dorong-sistem-perpajakan-lebih-adil/"
-    },
-    {
-      "title": "Kelas Menengah Kian Terhimpit, Amin Ak Dorong Sistem Perpajakan yang Lebih Adil - Fraksi PKS",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 07:34:24 GMT",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFNkYTd1RlNUS3Fick02OTM5Wm5YV29Tb3FNUXRUcEpiVVRnc3VORHFFQWxhalM5Tml0czlLNzljZmxvNFZWT1N2Xy1abU51S245SVUzOHZPd1ZSYjFNRFZIS0NjODJZYWk2M2p5NjVFalNkU3ZNSF95TGJrOWw2LTJuNjVVNjhOWkZkaFlFakQ2S3Z5VjZtR3lxYUtlbW9IcmVRODYtVWhtaXBNNFRCMEp3?oc=5"
-    },
-    {
-      "title": "Bersama Nasim Khan-BTN, Ratusan Pelaku UMKM Asembagus Hadiri Sosialisasi Kemitraan BUMN - Pojokkiri",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 06:52:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXQ1RmVKQlZLR0FyTGlMYzIzS1h1R3VDMXJBdXE4RDI2dzZXOWdKTTVVTThVOEtfdEtYdVFxQk0wQmRJX1owdlhvX2lPWFZWVnZlaWRXNFVOZFo1YnhtU0dTRWJXb2FuWnBGZVFLWlBpcWhfX3dPNHRGUFJtWVpoX0M4QjZvbzI4cXdIU29FZjNpTXl0SnoxNGNQeXVoQndfQWtUVU4yX1FuNGVpbGc?oc=5"
-    },
-    {
-      "title": "Ahmad Zabadi: Koperasi Jadi Ruang Kolaborasi dan Inovasi Generasi Muda - Siaran Indonesia",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 26 Dec 2026 06:48:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkFocmw2U2FQRTFueGxlUmRlXzNQdTlsb196dFUyUC1wOTFpeDRGVzhkWkdFX0dZeDRWVTh0TGZDaHBUT0RhQ1lUVXgwa0N5T1ZBaFVnSUVhRVYtSldoWXNXUm5PbEs3TmYxbGFHd2tINzlOTjJPS0x4c3EyTVZSVnlFNkJiZW1ZYmtoLTBleFJuZFlWdjJ5ZHBFSzdfUjF2a1lSYTFOSHk3NWVnZU9rMUFlZUZQM2pVTkNKaA?oc=5"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Desak Pembaruan UU Perlindungan Anak, Hak Korban Kekerasan Harus Diperkuat - gesuri.id",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 06:09:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-desak-pembaruan-uu-perlindungan-anak-hak-korban-kekerasan-harus-diperkuat-b2qgpZbkyq"
-    },
-    {
-      "title": "Andre Rosiade Kirim 500 Paket Sembako-Bantuan Uang untuk Korban Puting Beliung di Surantih Pessel - kumparan.com - Kumparan.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 06:01:00 GMT",
-      "link": "https://kumparan.com/kumparannews/andre-rosiade-kirim-500-paket-sembako-bantuan-uang-untuk-korban-puting-beliung-di-surantih-pessel-28q4J1dTNpf"
-    },
-    {
-      "title": "Warga Pekalongan Antusias Belajar PLN Mobile Bersama Legislator Rizal Bawazier - Emsatunews",
-      "entity": "Rizal Bawazier",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 04:39:26 GMT",
-      "link": "https://emsatunews.co.id/2026/12/warga-pekalongan-antusias-belajar-pln-mobile-bersama-legislator-rizal-bawazier.html"
-    },
-    {
-      "title": "Stasiun Jember Berusia 129 Tahun Rampung Direvitalisasi, Kawendra: Kado Istimewa Akhir Tahun untuk Masyarakat - NusantaraTV",
-      "entity": "Kawendra Lukistian",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 03:57:59 GMT",
-      "link": "https://www.nusantaratv.com/news/stasiun-jember-berusia-129-tahun-rampung-direvitalisasi-kawendra-kado-istimewa-akhir-tahun-untuk-masyarakat"
-    },
-    {
-      "title": "Ferry Juliantono Ajak Ormas Islam Perkuat Ekonomi Lewat Koperasi - Mozaik Islam",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 26 Dec 2026 03:46:00 GMT",
-      "link": "https://mozaik.inilah.com/news/ferry-juliantono-ajak-ormas-islam-perkuat-ekonomi-lewat-koperasi"
-    },
-    {
-      "title": "Perkuat Ekonomi Rakyat, Nasim Khan Buka Akses Digital dan Permodalan bagi UMKM Situbondo - Beritalima.com",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 03:39:00 GMT",
-      "link": "https://beritalima.com/perkuat-ekonomi-rakyat-nasim-khan-buka-akses-digital-dan-permodalan-bagi-umkm-situbondo/"
-    },
-    {
-      "title": "Mensos Sebut Siswa Sekolah Rakyat Banyuwangi Tewas Tenggelam Jadi Alarm Evaluasi Pengawasan - Aktual.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 26 Dec 2026 03:26:04 GMT",
-      "link": "https://aktual.com/mensos-sebut-siswa-sekolah-rakyat-banyuwangi-tewas-tenggelam-jadi-alarm-evaluasi-pengawasan/"
-    },
-    {
-      "title": "Menteri Koperasi dan Pemprov Sulsel Dorong Kemandirian Ekonomi Umat di Gowa - Pemerintah Provinsi Sulawesi Selatan",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 26 Dec 2026 03:18:28 GMT",
-      "link": "https://sulselprov.go.id/berita/menteri-koperasi-dan-pemprov-sulsel-dorong-kemandirian-ekonomi-umat-di-gowa"
     }
   ]
 }
