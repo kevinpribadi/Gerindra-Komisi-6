@@ -1,13 +1,13 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-27T19:25:21.909720",
+  "generated_at": "2026-12-27T23:28:54.680077",
   "party_counts_7d": {
     "Gerindra": 28,
     "PDI-P": 27,
     "Golkar": 10,
     "NasDem": 5,
-    "PKB": 36,
-    "PKS": 24,
+    "PKB": 37,
+    "PKS": 25,
     "PAN": 2,
     "Demokrat": 8
   },
@@ -34,16 +34,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 92,
+    "bumn": 93,
     "koperasi": 47,
-    "danantara": 54,
+    "danantara": 53,
     "impor": 7,
     "perdagangan": 24,
     "ekspor": 16,
-    "investasi": 26,
-    "merger-akuisisi": 16,
+    "merger-akuisisi": 17,
+    "investasi": 25,
     "kartel-monopoli": 9,
-    "umkm": 24,
+    "umkm": 23,
     "ipo": 2
   },
   "member_counts_30d": {
@@ -90,12 +90,19 @@
     "Faujia Helga": 1
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 72,
+    "Koperasi/UMKM": 71,
     "Hukum/Audit": 7,
     "Perdagangan": 41,
     "Kinerja BUMN": 27
   },
   "top_headlines": [
+    {
+      "title": "BNI Fokus Selesaikan Akuisisi BRIDS - TradingView",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 21:50:37 GMT",
+      "link": "https://id.tradingview.com/news/kontan:8324c825087ea:0/"
+    },
     {
       "title": "Pemerintah Lakukan Penataan dan Perampingan BUMN Sepanjang Tahun - Ujaran",
       "entity": "Badan Pengaturan BUMN",
@@ -123,6 +130,13 @@
       "kind": "lembaga",
       "published": "Sun, 27 Dec 2026 15:10:00 GMT",
       "link": "https://mozaik.inilah.com/news/agar-ekonomi-syariah-lari-cepat-menkop-ferry-dorong-mustahik-jadi-anggota-koperasi-masjid"
+    },
+    {
+      "title": "Garda Mini Run Jadi Wadah Anak Muda Bondowoso Salurkan Hobi, Nasim Khan Dorong Jadi Agenda Rutin - KABAR RAKYAT",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Sun, 27 Dec 2026 14:21:00 GMT",
+      "link": "https://kabarrakyat.id/garda-mini-run-jadi-wadah-anak-muda-bondowoso-salurkan-hobi-nasim-khan-dorong-jadi-agenda-rutin"
     },
     {
       "title": "Menkop dorong mustahik masuk koperasi masjid - ANTARA News",
@@ -186,20 +200,6 @@
       "kind": "lembaga",
       "published": "Sun, 27 Dec 2026 05:38:10 GMT",
       "link": "https://keuangan.kontan.co.id/news/bri-jual-67-saham-bri-danareksa-sekuritas-ke-bni-rp-7705-miliar-ini-tujuannya"
-    },
-    {
-      "title": "Anggota Komisi VI DPR RI, Kawendra Lukistian Bersama DKPP Dorong Modernisasi Pertanian Lumajang Dan Serahkan Bantuan 88 Alsintan - barometerindonesianews.com",
-      "entity": "Kawendra Lukistian",
-      "kind": "anggota",
-      "published": "Sun, 27 Dec 2026 03:11:14 GMT",
-      "link": "https://barometerindonesianews.com/anggota-komisi-vi-dpr-ri-kawendra-lukistian-bersama-dkpp-dorong-modernisasi-pertanian-lumajang-dan-serahkan-bantuan-88-alsintan/"
-    },
-    {
-      "title": "Anggota Komisi VI DPR RI, Kawendra Lukistian Bersama DKPP: Petani Lumajang Kini Panen Lebih Efisien dan Dapat Bantuan 88 Alsintan - https://sukabumi.indonesiasatu.co.id/",
-      "entity": "Kawendra Lukistian",
-      "kind": "anggota",
-      "published": "Sun, 27 Dec 2026 03:11:00 GMT",
-      "link": "https://sukabumi.indonesiasatu.co.id/anggota-komisi-vi-dpr-ri-kawendra-lukistian-bersama-dkpp-petani-lumajang-kini-panen-lebih-efisien-dan-dapat-bantuan-88-alsintan"
     }
   ]
 }
