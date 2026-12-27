@@ -1,24 +1,24 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-27T00:21:03.610030",
+  "generated_at": "2026-12-27T06:50:23.889762",
   "party_counts_7d": {
-    "Gerindra": 26,
-    "PDI-P": 32,
-    "Golkar": 7,
-    "NasDem": 5,
+    "Gerindra": 27,
+    "PDI-P": 31,
+    "Golkar": 9,
+    "NasDem": 6,
     "PKB": 36,
-    "PKS": 22,
-    "PAN": 4,
+    "PKS": 23,
+    "PAN": 3,
     "Demokrat": 8
   },
   "party_counts_30d": {
-    "Gerindra": 58,
+    "Gerindra": 59,
     "PDI-P": 87,
     "Golkar": 84,
-    "NasDem": 39,
+    "NasDem": 40,
     "PKB": 78,
     "PKS": 39,
-    "PAN": 13,
+    "PAN": 12,
     "Demokrat": 27
   },
   "agency_counts_30d": {
@@ -34,13 +34,13 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 90,
-    "danantara": 61,
+    "bumn": 91,
+    "danantara": 59,
     "impor": 8,
-    "perdagangan": 23,
-    "ekspor": 17,
+    "perdagangan": 24,
+    "ekspor": 16,
     "koperasi": 45,
-    "investasi": 28,
+    "investasi": 27,
     "merger-akuisisi": 16,
     "kartel-monopoli": 9,
     "umkm": 25,
@@ -50,12 +50,12 @@
     "Andre Rosiade": 20,
     "Muhammad Husein Fadlulloh": 8,
     "Mulan Jameela": 7,
-    "Kawendra Lukistian": 14,
+    "Kawendra Lukistian": 15,
     "Unru Baso": 2,
     "Mulyadi": 7,
     "Adisatrya Suryo Sulisto": 4,
-    "Mufti Anam": 10,
-    "Darmadi Durianto": 19,
+    "Mufti Anam": 9,
+    "Darmadi Durianto": 20,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 11,
     "Sadarestuwati": 8,
@@ -71,7 +71,7 @@
     "Rizki Faisal": 7,
     "Rachmat Gobel": 9,
     "Asep Wahyuwijaya": 10,
-    "I Nengah Senantara": 14,
+    "I Nengah Senantara": 15,
     "Rudi Hartono Bangun": 3,
     "Subardi": 3,
     "Anggia Erma Rini": 20,
@@ -84,19 +84,67 @@
     "Ghufran": 4,
     "Ismail": 6,
     "Abdul Hakim Bafagih": 6,
-    "Iskandar": 7,
+    "Iskandar": 6,
     "Sartono": 6,
     "Herman Khaeron": 20,
     "Faujia Helga": 1
   },
   "early_warning_counts": {
     "Hukum/Audit": 7,
-    "Perdagangan": 43,
-    "Konflik Publik": 1,
-    "Koperasi/UMKM": 72,
-    "Kinerja BUMN": 26
+    "Perdagangan": 42,
+    "Koperasi/UMKM": 71,
+    "Kinerja BUMN": 27
   },
   "top_headlines": [
+    {
+      "title": "BRI Jual 67% Saham BRI Danareksa Sekuritas ke BNI Rp 770,5 Miliar, Ini Tujuannya - kontan.co.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 05:38:10 GMT",
+      "link": "https://keuangan.kontan.co.id/news/bri-jual-67-saham-bri-danareksa-sekuritas-ke-bni-rp-7705-miliar-ini-tujuannya"
+    },
+    {
+      "title": "Anggota Komisi VI DPR RI, Kawendra Lukistian Bersama DKPP Dorong Modernisasi Pertanian Lumajang Dan Serahkan Bantuan 88 Alsintan - barometerindonesianews.com",
+      "entity": "Kawendra Lukistian",
+      "kind": "anggota",
+      "published": "Sun, 27 Dec 2026 03:11:14 GMT",
+      "link": "https://barometerindonesianews.com/anggota-komisi-vi-dpr-ri-kawendra-lukistian-bersama-dkpp-dorong-modernisasi-pertanian-lumajang-dan-serahkan-bantuan-88-alsintan/"
+    },
+    {
+      "title": "Perdagangan Chip USD4,2 Triliun Terancam, China Peringatkan AS Bakal Bikin Ekonomi Dunia Kacau - SINDOnews Ekbis",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 02:36:23 GMT",
+      "link": "https://ekbis.sindonews.com/read/1787603/34/perdagangan-chip-usd42-triliun-terancam-china-peringatkan-as-bakal-bikin-ekonomi-dunia-kacau-1798337569"
+    },
+    {
+      "title": "Defisit Perdagangan Thailand Tembus Rp 272 Triliun, Tertinggi Sepanjang Sejarah - kumparan.com - Kumparan.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 02:30:00 GMT",
+      "link": "https://kumparan.com/kumparanbisnis/defisit-perdagangan-thailand-tembus-rp-272-triliun-tertinggi-sepanjang-sejarah-28qOwpnkD3M"
+    },
+    {
+      "title": "Refleksi Nurdin Halid: Tahun 2027, Indonesia di Persimpangan Sejarah - JPNN.com",
+      "entity": "Nurdin Halid",
+      "kind": "anggota",
+      "published": "Sun, 27 Dec 2026 01:15:52 GMT",
+      "link": "https://www.jpnn.com/news/refleksi-nurdin-halid-tahun-2027-indonesia-di-persimpangan-sejarah"
+    },
+    {
+      "title": "Pembenahan tata kelola BUMN demi perusahaan berkelas dunia - ANTARA News",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 00:18:15 GMT",
+      "link": "https://kupang.antaranews.com/berita/210644/pembenahan-tata-kelola-bumn-demi-perusahaan-berkelas-dunia"
+    },
+    {
+      "title": "BSI Berpotensi Jadi Kekuatan Ekonomi Syariah Nasional - RM.ID",
+      "entity": "Darmadi Durianto",
+      "kind": "anggota",
+      "published": "Sat, 26 Dec 2026 23:40:00 GMT",
+      "link": "https://rm.id/baca-berita/ekonomi-bisnis/340890/bsi-berpotensi-jadi-kekuatan-ekonomi-syariah-nasional"
+    },
     {
       "title": "Nurdin Halid Sebut 2027 Jadi Momentum Konsolidasi Nasional Menuju Indonesia Emas - Golkarpedia",
       "entity": "Nurdin Halid",
@@ -152,55 +200,6 @@
       "kind": "anggota",
       "published": "Sat, 26 Dec 2026 15:48:00 GMT",
       "link": "https://timesindonesia.co.id/read/news/624358/nasim-khan-ajak-masyarakat-bondowoso-melek-keuangan-digital"
-    },
-    {
-      "title": "Pajak Kelas Menengah Kian Berat, Amin Ak Minta Evaluasi - Lintas Lampung",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 15:36:00 GMT",
-      "link": "https://web.lintaslampung.com/pajak-kelas-menengah-kian-berat-amin-ak-minta-evaluasi/"
-    },
-    {
-      "title": "22 Tahun Tsunami Aceh, DPR Dorong Penguatan Mitigasi Bencana - RM.ID",
-      "entity": "Ghufran",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 15:19:48 GMT",
-      "link": "https://rm.id/baca-berita/parlemen/340932/22-tahun-tsunami-aceh-dpr-dorong-penguatan-mitigasi-bencana"
-    },
-    {
-      "title": "Darmadi Durianto Ingatkan Ancaman Serangan Siber Sasar Sistem Keuangan dan Data Nasabah - www.gesuri.id",
-      "entity": "Darmadi Durianto",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 15:01:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/darmadi-durianto-ingatkan-ancaman-serangan-siber-sasar-sistem-keuangan-dan-data-nasabah-b2qgpZbkyG"
-    },
-    {
-      "title": "Budi Sulistyono Kanang Soroti Merger Garuda-Pelita Air, Jangan Asal Gabung, Pastikan Semua Sehat Dulu - harian.disway.id - HARIAN DISWAY",
-      "entity": "Budi Sulistyono",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 14:53:00 GMT",
-      "link": "https://harian.disway.id/read/986626/budi-sulistyono-kanang-soroti-merger-garuda-pelita-air-jangan-asal-gabung-pastikan-semua-sehat-dulu"
-    },
-    {
-      "title": "Beban Kian Berat, DPR Minta Sistem Perpajakan Ditata Ulang agar Adil bagi Kelas Menengah - Beritakota",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 14:24:00 GMT",
-      "link": "https://beritakota.id/beban-kian-berat-dpr-minta-sistem-perpajakan-ditata-ulang-agar-adil-bagi-kelas-menengah/"
-    },
-    {
-      "title": "Nurdin Halid: 2027 Jadi Momentum Konsolidasi Nasional Menuju Indonesia Emas - RM.ID",
-      "entity": "Nurdin Halid",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 13:48:00 GMT",
-      "link": "https://rm.id/baca-berita/parlemen/340985/nurdin-halid-2027-jadi-momentum-konsolidasi-nasional-menuju-indonesia-emas"
-    },
-    {
-      "title": "Peringatan Tsunami Aceh, Pemerintah Diminta Perkuat Kesiapsiagaan - katakini.com",
-      "entity": "Ghufran",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 13:15:00 GMT",
-      "link": "https://katakini.com/info-dpr/3072231/peringatan-tsunami-aceh-pemerintah-diminta-perkuat-kesiapsiagaan/"
     }
   ]
 }
