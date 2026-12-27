@@ -1,25 +1,25 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-27T06:50:23.889762",
+  "generated_at": "2026-12-27T14:12:48.394369",
   "party_counts_7d": {
     "Gerindra": 27,
-    "PDI-P": 31,
+    "PDI-P": 30,
     "Golkar": 9,
-    "NasDem": 6,
+    "NasDem": 5,
     "PKB": 36,
-    "PKS": 23,
-    "PAN": 3,
+    "PKS": 24,
+    "PAN": 2,
     "Demokrat": 8
   },
   "party_counts_30d": {
-    "Gerindra": 59,
-    "PDI-P": 87,
+    "Gerindra": 60,
+    "PDI-P": 84,
     "Golkar": 84,
     "NasDem": 40,
-    "PKB": 78,
-    "PKS": 39,
+    "PKB": 76,
+    "PKS": 40,
     "PAN": 12,
-    "Demokrat": 27
+    "Demokrat": 26
   },
   "agency_counts_30d": {
     "Kementerian BUMN": 20,
@@ -35,26 +35,26 @@
   },
   "topic_counts_30d": {
     "bumn": 91,
-    "danantara": 59,
-    "impor": 8,
-    "perdagangan": 24,
+    "danantara": 55,
+    "impor": 7,
+    "perdagangan": 25,
     "ekspor": 16,
     "koperasi": 45,
-    "investasi": 27,
+    "investasi": 26,
     "merger-akuisisi": 16,
     "kartel-monopoli": 9,
-    "umkm": 25,
+    "umkm": 24,
     "ipo": 2
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
     "Muhammad Husein Fadlulloh": 8,
     "Mulan Jameela": 7,
-    "Kawendra Lukistian": 15,
+    "Kawendra Lukistian": 16,
     "Unru Baso": 2,
     "Mulyadi": 7,
-    "Adisatrya Suryo Sulisto": 4,
-    "Mufti Anam": 9,
+    "Adisatrya Suryo Sulisto": 3,
+    "Mufti Anam": 7,
     "Darmadi Durianto": 20,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 11,
@@ -77,25 +77,60 @@
     "Anggia Erma Rini": 20,
     "Rivqy Abdul Halim": 20,
     "Nasim Khan": 20,
-    "Ida Fauziyah": 16,
+    "Ida Fauziyah": 14,
     "Imas Aan Ubudiah": 2,
     "Amin Ak.": 20,
     "Rizal Bawazier": 9,
-    "Ghufran": 4,
+    "Ghufran": 5,
     "Ismail": 6,
     "Abdul Hakim Bafagih": 6,
     "Iskandar": 6,
-    "Sartono": 6,
+    "Sartono": 5,
     "Herman Khaeron": 20,
     "Faujia Helga": 1
   },
   "early_warning_counts": {
     "Hukum/Audit": 7,
-    "Perdagangan": 42,
+    "Perdagangan": 41,
     "Koperasi/UMKM": 71,
     "Kinerja BUMN": 27
   },
   "top_headlines": [
+    {
+      "title": "China Rampungkan Investigasi Hambatan Perdagangan oleh AS - Bloomberg Technoz",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 13:30:00 GMT",
+      "link": "https://www.bloombergtechnoz.com/detail-news/131709/china-rampungkan-investigasi-hambatan-perdagangan-oleh-as"
+    },
+    {
+      "title": "China Rampungkan Dua Investigasi Hambatan Dagang AS, Siapkan Langkah Lanjutan - kontan.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 11:53:35 GMT",
+      "link": "https://internasional.kontan.co.id/news/china-rampungkan-dua-investigasi-hambatan-dagang-as-siapkan-langkah-lanjutan"
+    },
+    {
+      "title": "Nurdin Halid Tegaskan Koperasi Desa Merah Putih Harus Berhasil Karena Memakai Uang Rakyat - Golkarpedia",
+      "entity": "Nurdin Halid",
+      "kind": "anggota",
+      "published": "Sun, 27 Dec 2026 10:35:06 GMT",
+      "link": "https://golkarpedia.com/nurdin-halid-tegaskan-koperasi-desa-merah-putih/"
+    },
+    {
+      "title": "Dekopinda Pasaman Barat Didorong Perkuat Gerakan Koperasi - Salingka Media",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 08:58:12 GMT",
+      "link": "https://salingkamedia.com/bupati-yulianto-dorong-dekopinda-perkuat-gerakan-koperasi-pasaman-barat/"
+    },
+    {
+      "title": "Ekspor Tempe Indonesia Tembus Rp 86,8 Miliar pada 2026 - cwibc.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 07:20:50 GMT",
+      "link": "https://cwibc.co.id/ekspor-tempe-indonesia-2026"
+    },
     {
       "title": "BRI Jual 67% Saham BRI Danareksa Sekuritas ke BNI Rp 770,5 Miliar, Ini Tujuannya - kontan.co.id",
       "entity": "Danantara",
@@ -109,6 +144,13 @@
       "kind": "anggota",
       "published": "Sun, 27 Dec 2026 03:11:14 GMT",
       "link": "https://barometerindonesianews.com/anggota-komisi-vi-dpr-ri-kawendra-lukistian-bersama-dkpp-dorong-modernisasi-pertanian-lumajang-dan-serahkan-bantuan-88-alsintan/"
+    },
+    {
+      "title": "Anggota Komisi VI DPR RI, Kawendra Lukistian Bersama DKPP: Petani Lumajang Kini Panen Lebih Efisien dan Dapat Bantuan 88 Alsintan - https://sukabumi.indonesiasatu.co.id/",
+      "entity": "Kawendra Lukistian",
+      "kind": "anggota",
+      "published": "Sun, 27 Dec 2026 03:11:00 GMT",
+      "link": "https://sukabumi.indonesiasatu.co.id/anggota-komisi-vi-dpr-ri-kawendra-lukistian-bersama-dkpp-petani-lumajang-kini-panen-lebih-efisien-dan-dapat-bantuan-88-alsintan"
     },
     {
       "title": "Perdagangan Chip USD4,2 Triliun Terancam, China Peringatkan AS Bakal Bikin Ekonomi Dunia Kacau - SINDOnews Ekbis",
@@ -139,6 +181,13 @@
       "link": "https://kupang.antaranews.com/berita/210644/pembenahan-tata-kelola-bumn-demi-perusahaan-berkelas-dunia"
     },
     {
+      "title": "Refleksi 22 Tahun Tsunami Aceh, Ghufran Dorong Penguatan Sistem Peringatan Dini dan Mitigasi Bencana - Nukilan",
+      "entity": "Ghufran",
+      "kind": "anggota",
+      "published": "Sun, 27 Dec 2026 00:00:21 GMT",
+      "link": "https://nukilan.id/refleksi-22-tahun-tsunami-aceh-ghufran-dorong-penguatan-sistem-peringatan-dini-dan-mitigasi-bencana/"
+    },
+    {
       "title": "BSI Berpotensi Jadi Kekuatan Ekonomi Syariah Nasional - RM.ID",
       "entity": "Darmadi Durianto",
       "kind": "anggota",
@@ -151,55 +200,6 @@
       "kind": "anggota",
       "published": "Sat, 26 Dec 2026 23:00:10 GMT",
       "link": "https://golkarpedia.com/nurdin-halid-sebut-2027-jadi-momentum/"
-    },
-    {
-      "title": "Pembenahan tata kelola BUMN untuk perusahaan berkelas dunia - ANTARA News",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 26 Dec 2026 22:13:51 GMT",
-      "link": "https://www.antaranews.com/berita/5938415/pembenahan-tata-kelola-bumn-untuk-perusahaan-berkelas-dunia"
-    },
-    {
-      "title": "Pembenahan tata kelola BUMN untuk perusahaan berkelas dunia - ANTARA News",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Sat, 26 Dec 2026 22:13:51 GMT",
-      "link": "https://www.antaranews.com/berita/5938415/pembenahan-tata-kelola-bumn-untuk-perusahaan-berkelas-dunia"
-    },
-    {
-      "title": "Mengenal Danantara Indonesia: Dasar Hukum hingga Perannya - Pegadaian",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Sat, 26 Dec 2026 20:50:55 GMT",
-      "link": "https://pegadaian.co.id/artikel/keuangan/danantara-adalah"
-    },
-    {
-      "title": "Mengenal Danantara Indonesia: Dasar Hukum hingga Perannya - Pegadaian",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Sat, 26 Dec 2026 20:50:55 GMT",
-      "link": "https://pegadaian.co.id/artikel/keuangan/danantara-adalah"
-    },
-    {
-      "title": "Dampingi Menteri Koperasi, Pj Sekda Sulsel Dorong Syarikat Islam Jadi Motor Ekonomi Umat - Trotoar.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Sat, 26 Dec 2026 15:48:35 GMT",
-      "link": "https://trotoar.id/2026/12/26/dampingi-menteri-koperasi-pj-sekda-sulsel-dorong-syarikat-islam-jadi-motor-ekonomi-umat/"
-    },
-    {
-      "title": "Nasim Khan Ajak Masyarakat Bondowoso Melek Keuangan Digital - TIMES Indonesia",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 15:48:00 GMT",
-      "link": "https://timesindonesia.co.id/peristiwa-daerah/624358/nasim-khan-ajak-masyarakat-bondowoso-melek-keuangan-digital"
-    },
-    {
-      "title": "Nasim Khan Ajak Masyarakat Bondowoso Melek Keuangan Digital - TIMES Indonesia",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 15:48:00 GMT",
-      "link": "https://timesindonesia.co.id/read/news/624358/nasim-khan-ajak-masyarakat-bondowoso-melek-keuangan-digital"
     }
   ]
 }
