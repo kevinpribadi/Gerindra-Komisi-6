@@ -1,10 +1,10 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-27T14:12:48.394369",
+  "generated_at": "2026-12-27T19:25:21.909720",
   "party_counts_7d": {
-    "Gerindra": 27,
-    "PDI-P": 30,
-    "Golkar": 9,
+    "Gerindra": 28,
+    "PDI-P": 27,
+    "Golkar": 10,
     "NasDem": 5,
     "PKB": 36,
     "PKS": 24,
@@ -12,7 +12,7 @@
     "Demokrat": 8
   },
   "party_counts_30d": {
-    "Gerindra": 60,
+    "Gerindra": 61,
     "PDI-P": 84,
     "Golkar": 84,
     "NasDem": 40,
@@ -34,12 +34,12 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 91,
-    "danantara": 55,
+    "bumn": 92,
+    "koperasi": 47,
+    "danantara": 54,
     "impor": 7,
-    "perdagangan": 25,
+    "perdagangan": 24,
     "ekspor": 16,
-    "koperasi": 45,
     "investasi": 26,
     "merger-akuisisi": 16,
     "kartel-monopoli": 9,
@@ -50,7 +50,7 @@
     "Andre Rosiade": 20,
     "Muhammad Husein Fadlulloh": 8,
     "Mulan Jameela": 7,
-    "Kawendra Lukistian": 16,
+    "Kawendra Lukistian": 17,
     "Unru Baso": 2,
     "Mulyadi": 7,
     "Adisatrya Suryo Sulisto": 3,
@@ -90,18 +90,60 @@
     "Faujia Helga": 1
   },
   "early_warning_counts": {
+    "Koperasi/UMKM": 72,
     "Hukum/Audit": 7,
     "Perdagangan": 41,
-    "Koperasi/UMKM": 71,
     "Kinerja BUMN": 27
   },
   "top_headlines": [
+    {
+      "title": "Pemerintah Lakukan Penataan dan Perampingan BUMN Sepanjang Tahun - Ujaran",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 16:20:00 GMT",
+      "link": "https://www.ujaran.co.id/2026/12/pemerintah-lakukan-penataan-dan.html"
+    },
+    {
+      "title": "Menkop Dorong Penerima Zakat Jadi Anggota Koperasi Masjid - VOI.ID",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 16:00:00 GMT",
+      "link": "https://voi.id/ekonomi/607652/menkop-dorong-penerima-zakat-jadi-anggota-koperasi-masjid"
+    },
+    {
+      "title": "Gunakan Dana Desa Rp 34,57 Triliun, Nurdin Halid Minta Kopdes Merah Putih Dikelola Serius - Fraksi Partai Golkar",
+      "entity": "Nurdin Halid",
+      "kind": "anggota",
+      "published": "Sun, 27 Dec 2026 15:27:34 GMT",
+      "link": "https://www.fraksigolkar.com/read/2994/gunakan-dana-desa-rp-3457-triliun-nurdin-halid-minta-kopdes-merah-putih-dikelola-serius"
+    },
+    {
+      "title": "Agar Ekonomi Syariah Lari Cepat, Menkop Ferry Dorong Mustahik Jadi Anggota Koperasi Masjid - Mozaik Islam",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 15:10:00 GMT",
+      "link": "https://mozaik.inilah.com/news/agar-ekonomi-syariah-lari-cepat-menkop-ferry-dorong-mustahik-jadi-anggota-koperasi-masjid"
+    },
+    {
+      "title": "Menkop dorong mustahik masuk koperasi masjid - ANTARA News",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 13:52:43 GMT",
+      "link": "https://www.antaranews.com/berita/5938994/menkop-dorong-mustahik-masuk-koperasi-masjid"
+    },
     {
       "title": "China Rampungkan Investigasi Hambatan Perdagangan oleh AS - Bloomberg Technoz",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
       "published": "Sun, 27 Dec 2026 13:30:00 GMT",
       "link": "https://www.bloombergtechnoz.com/detail-news/131709/china-rampungkan-investigasi-hambatan-perdagangan-oleh-as"
+    },
+    {
+      "title": "LOGIS 08 Dorong Pembenahan KDKMP, Kementerian Koperasi dan Agrinas Diminta Duduk Bersama - JPNN.com",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Sun, 27 Dec 2026 13:23:43 GMT",
+      "link": "https://www.jpnn.com/news/logis-08-dorong-pembenahan-kdkmp-kementerian-koperasi-dan-agrinas-diminta-duduk-bersama"
     },
     {
       "title": "China Rampungkan Dua Investigasi Hambatan Dagang AS, Siapkan Langkah Lanjutan - kontan.co.id",
@@ -123,6 +165,13 @@
       "kind": "lembaga",
       "published": "Sun, 27 Dec 2026 08:58:12 GMT",
       "link": "https://salingkamedia.com/bupati-yulianto-dorong-dekopinda-perkuat-gerakan-koperasi-pasaman-barat/"
+    },
+    {
+      "title": "Legislator: Sekolah Rakyat buka akses ke masa depan lebih baik - ANTARA News",
+      "entity": "Kawendra Lukistian",
+      "kind": "anggota",
+      "published": "Sun, 27 Dec 2026 07:36:10 GMT",
+      "link": "https://www.antaranews.com/berita/5938724/legislator-sekolah-rakyat-buka-akses-ke-masa-depan-lebih-baik"
     },
     {
       "title": "Ekspor Tempe Indonesia Tembus Rp 86,8 Miliar pada 2026 - cwibc.co.id",
@@ -151,55 +200,6 @@
       "kind": "anggota",
       "published": "Sun, 27 Dec 2026 03:11:00 GMT",
       "link": "https://sukabumi.indonesiasatu.co.id/anggota-komisi-vi-dpr-ri-kawendra-lukistian-bersama-dkpp-petani-lumajang-kini-panen-lebih-efisien-dan-dapat-bantuan-88-alsintan"
-    },
-    {
-      "title": "Perdagangan Chip USD4,2 Triliun Terancam, China Peringatkan AS Bakal Bikin Ekonomi Dunia Kacau - SINDOnews Ekbis",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 02:36:23 GMT",
-      "link": "https://ekbis.sindonews.com/read/1787603/34/perdagangan-chip-usd42-triliun-terancam-china-peringatkan-as-bakal-bikin-ekonomi-dunia-kacau-1798337569"
-    },
-    {
-      "title": "Defisit Perdagangan Thailand Tembus Rp 272 Triliun, Tertinggi Sepanjang Sejarah - kumparan.com - Kumparan.com",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 02:30:00 GMT",
-      "link": "https://kumparan.com/kumparanbisnis/defisit-perdagangan-thailand-tembus-rp-272-triliun-tertinggi-sepanjang-sejarah-28qOwpnkD3M"
-    },
-    {
-      "title": "Refleksi Nurdin Halid: Tahun 2027, Indonesia di Persimpangan Sejarah - JPNN.com",
-      "entity": "Nurdin Halid",
-      "kind": "anggota",
-      "published": "Sun, 27 Dec 2026 01:15:52 GMT",
-      "link": "https://www.jpnn.com/news/refleksi-nurdin-halid-tahun-2027-indonesia-di-persimpangan-sejarah"
-    },
-    {
-      "title": "Pembenahan tata kelola BUMN demi perusahaan berkelas dunia - ANTARA News",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 00:18:15 GMT",
-      "link": "https://kupang.antaranews.com/berita/210644/pembenahan-tata-kelola-bumn-demi-perusahaan-berkelas-dunia"
-    },
-    {
-      "title": "Refleksi 22 Tahun Tsunami Aceh, Ghufran Dorong Penguatan Sistem Peringatan Dini dan Mitigasi Bencana - Nukilan",
-      "entity": "Ghufran",
-      "kind": "anggota",
-      "published": "Sun, 27 Dec 2026 00:00:21 GMT",
-      "link": "https://nukilan.id/refleksi-22-tahun-tsunami-aceh-ghufran-dorong-penguatan-sistem-peringatan-dini-dan-mitigasi-bencana/"
-    },
-    {
-      "title": "BSI Berpotensi Jadi Kekuatan Ekonomi Syariah Nasional - RM.ID",
-      "entity": "Darmadi Durianto",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 23:40:00 GMT",
-      "link": "https://rm.id/baca-berita/ekonomi-bisnis/340890/bsi-berpotensi-jadi-kekuatan-ekonomi-syariah-nasional"
-    },
-    {
-      "title": "Nurdin Halid Sebut 2027 Jadi Momentum Konsolidasi Nasional Menuju Indonesia Emas - Golkarpedia",
-      "entity": "Nurdin Halid",
-      "kind": "anggota",
-      "published": "Sat, 26 Dec 2026 23:00:10 GMT",
-      "link": "https://golkarpedia.com/nurdin-halid-sebut-2027-jadi-momentum/"
     }
   ]
 }
