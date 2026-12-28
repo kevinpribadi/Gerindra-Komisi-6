@@ -1,12 +1,12 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-28T13:53:58.232239",
+  "generated_at": "2026-12-28T23:38:29.935339",
   "party_counts_7d": {
     "Gerindra": 28,
     "PDI-P": 21,
-    "Golkar": 11,
+    "Golkar": 10,
     "PKB": 30,
-    "PKS": 26,
+    "PKS": 27,
     "PAN": 1,
     "Demokrat": 9
   },
@@ -33,15 +33,15 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 93,
+    "bumn": 91,
     "koperasi": 47,
-    "danantara": 51,
+    "danantara": 52,
     "impor": 6,
-    "perdagangan": 23,
+    "perdagangan": 22,
     "ekspor": 16,
     "merger-akuisisi": 18,
     "kartel-monopoli": 9,
-    "umkm": 20,
+    "umkm": 19,
     "investasi": 22,
     "ipo": 2
   },
@@ -97,11 +97,81 @@
   },
   "top_headlines": [
     {
+      "title": "28 Kali Tercatat di Dakwaan Rp13,11 Triliun, Danantara Berani Copot Bos Pertamina Patra Niaga? - Tanganrakyat.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 22:21:37 GMT",
+      "link": "https://www.tanganrakyat.id/2026/12/29/28-kali-tercatat-di-dakwaan-rp1311-triliun-danantara-berani-copot-bos-pertamina-patra-niaga/"
+    },
+    {
+      "title": "Komite Partai Kementerian Perindustrian dan Perdagangan sedang meningkatkan kualitas organisasi partai akar rumput dan kontingen anggota partai. - Vietnam.vn",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 21:10:50 GMT",
+      "link": "https://www.vietnam.vn/id/dang-uy-bo-cong-thuong-nang-cao-chat-luong-to-chuc-co-so-dang-va-doi-ngu-dang-vien"
+    },
+    {
+      "title": "Airlangga Hartarto Lantik Harlas Buana Jadi Deputi Pengelolaan Kawasan BP Batam, Gantikan Syarlin Joyo - Batamtimes.co",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 18:05:33 GMT",
+      "link": "https://www.batamtimes.co/2026/12/28/airlangga-hartarto-lantik-harlas-buana-jadi-deputi-pengelolaan-kawasan-bp-batam-gantikan-syarlin-joyo/"
+    },
+    {
+      "title": "ICMI Orda Sabang Perkuat Komitmen Pengabdian dan Cetak Cendekiawan Muda - kdnindonesia",
+      "entity": "BPK Sabang",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 15:58:00 GMT",
+      "link": "https://kdnindonesia.com/icmi-orda-sabang-perkuat-komitmen-pengabdian-dan-cetak-cendekiawan-muda/"
+    },
+    {
+      "title": "Kemendag Perkuat Pemahaman Hukum Wujudkan Good Governance - TVRI News",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 15:40:00 GMT",
+      "link": "https://nasional.tvrinews.com/berita/tpma71e-kemendag-perkuat-pemahaman-hukum-wujudkan-good-governance"
+    },
+    {
+      "title": "Danantara Setujui RKAT 2027 dan Pembentukan Cadangan Wajib - Peradaban.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 15:11:00 GMT",
+      "link": "https://peradaban.id/danantara-rkat-cadangan-wajib-2027"
+    },
+    {
+      "title": "Danantara Wajibkan Cadangan Modal 20 Persen Tahun 2027 — TVRI News - TVRI News",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 14:17:00 GMT",
+      "link": "https://ekonomi.tvrinews.com/berita/t6pa1pb-danantara-wajibkan-cadangan-modal-20-persen-tahun-2027"
+    },
+    {
+      "title": "Airlangga Hartarto Lantik Harlas Buana Jadi Deputi Pengelolaan Kawasan BP Batam - TransKepri.com",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 14:13:40 GMT",
+      "link": "https://transkepri.com/news/detail/26969/airlangga-hartarto-lantik-harlas-buana-jadi-deputi-pengelolaan-kawasan-bp-batam"
+    },
+    {
+      "title": "Kapolda Sambut Kunjungan Kerja Menteri BUMN di Sumatera Barat - Tribratanews",
+      "entity": "Kementerian BUMN",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 12:53:57 GMT",
+      "link": "https://tribratanews.polri.go.id/article/kapolda-sambut-kunjungan-kerja-menteri-bumn-di-sumatera-barat"
+    },
+    {
       "title": "Menko Airlangga Lantik Harlas Buana Gantikan Syarlin Joyo, Dorong Optimalisasi Pengelolaan Kawasan - Batamtoday.com",
       "entity": "BP Batam",
       "kind": "lembaga",
       "published": "Mon, 28 Dec 2026 12:44:20 GMT",
       "link": "https://batamtoday.com/news/menko-airlangga-lantik-harlas-buana-gantikan-syarlin-joyo-dorong-optimalisasi-pengelolaan-kawasan"
+    },
+    {
+      "title": "Menkop Terus Perluas Koperasi Berbasis Masjid Dorong Inklusi Ekonomi Syariah - Pasardana",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 12:30:00 GMT",
+      "link": "https://pasardana.id/news/2026/12/28/menkop-terus-perluas-koperasi-berbasis-masjid-dorong-inklusi-ekonomi-syariah"
     },
     {
       "title": "Menko Airlangga Lantik Harlas Buana Jadi Deputi III BP Batam - Terasbatam",
@@ -130,76 +200,6 @@
       "kind": "lembaga",
       "published": "Mon, 28 Dec 2026 11:25:00 GMT",
       "link": "https://beritabatam.com/2026/12/harlas-buana-resmi-gantikan-syarlin-joyo-sebagai-deputi-pengelolaan-kawasan-bp-batam/"
-    },
-    {
-      "title": "Danantara Bentuk Cadangan Modal 20 Persen dari Laba 2026 - Kompas.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 11:23:04 GMT",
-      "link": "https://www.kompas.id/artikel/danantara-bentuk-cadangan-modal-20-persen-dari-laba-2026?open_from=Terbaru_Page"
-    },
-    {
-      "title": "Danantara Bentuk Cadangan Modal 20 Persen dari Laba - Tempo.co",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 11:03:00 GMT",
-      "link": "https://www.tempo.co/ekonomi/danantara-bentuk-cadangan-modal-20-persen-dari-laba-2312357"
-    },
-    {
-      "title": "Andre Rosiade: Refund Rp 6,4 Miliar untuk 10 Konsumen ADCP Cair Hari Ini, Besok Giliran 41 Orang - kumparan.com - Kumparan.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Mon, 28 Dec 2026 10:55:00 GMT",
-      "link": "https://kumparan.com/kumparannews/andre-rosiade-refund-rp-6-4-miliar-untuk-10-konsumen-adcp-cair-hari-ini-besok-giliran-41-orang-28qwTVJU47w"
-    },
-    {
-      "title": "Andre Rosiade Ungkap ADCP Sudah Refund Rp 6,4 M untuk 10 Konsumen LRT City - detikNews",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Mon, 28 Dec 2026 10:54:57 GMT",
-      "link": "https://news.detik.com/berita/d-8817268/andre-rosiade-ungkap-adcp-sudah-refund-rp-6-4-m-untuk-10-konsumen-lrt-city"
-    },
-    {
-      "title": "Video: Menkop Ferry Bedah Kinerja 130 Ribu Koperasi - 32 Ribu KDKMP - CNBC Indonesia",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 10:25:21 GMT",
-      "link": "https://www.cnbcindonesia.com/news/20261228141919-8-797745/video-menkop-ferry-bedah-kinerja-130-ribu-koperasi--32-ribu-kdkmp"
-    },
-    {
-      "title": "Pertumbuhan Ekonomi Batam Capai 7,97%, Pemerintah Dorong Optimalisasi Investasi dan Sektor Strategis - Kementerian Koordinator Bidang Perekonomian",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 10:24:32 GMT",
-      "link": "https://www.ekon.go.id/publikasi/detail/7322/pertumbuhan-ekonomi-batam-capai-797-pemerintah-dorong-optimalisasi-investasi-dan-sektor-strategis"
-    },
-    {
-      "title": "Ketua BPKN RI: Pemulihan 155 Hak Konsumen Perumahan Bukti Negara Hadir Berikan Kepastian Hukum - RadarOnline.id",
-      "entity": "BPKN",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 10:01:25 GMT",
-      "link": "https://www.radaronline.id/2026/12/28/ketua-bpkn-ri-pemulihan-155-hak-konsumen-perumahan-bukti-negara-hadir-berikan-kepastian-hukum/"
-    },
-    {
-      "title": "Video: Menkop Soal Rencana Koperasi Punya Bank-Revisi UU Perkoperasian - CNBC Indonesia",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 09:53:43 GMT",
-      "link": "https://www.cnbcindonesia.com/news/20261228141916-8-797760/video-menkop-soal-rencana-koperasi-punya-bank-revisi-uu-perkoperasian"
-    },
-    {
-      "title": "Cegah Tender Diatur, KPPU Perkuat Pengawasan Persaingan Usaha di Babel - Tras Berita Babel",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 09:42:30 GMT",
-      "link": "https://www.trasberita.com/cegah-tender-diatur-kppu-perkuat-pengawasan-persaingan-usaha-di-babel/"
-    },
-    {
-      "title": "Harlas Buana Resmi Dilantik Jadi Deputi Pengelolaan Kawasan BP Batam, Airlangga Titip Pesan Khusus - WartaKepri.co.id",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 09:16:34 GMT",
-      "link": "https://wartakepri.co.id/2026/12/28/harlas-buana-resmi-dilantik-jadi-deputi-pengelolaan-kawasan-bp-batam-airlangga-titip-pesan-khusus/"
     }
   ]
 }
