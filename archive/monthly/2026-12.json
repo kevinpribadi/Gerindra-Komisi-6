@@ -1,23 +1,22 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-28T04:45:23.345344",
+  "generated_at": "2026-12-28T13:53:58.232239",
   "party_counts_7d": {
     "Gerindra": 28,
-    "PDI-P": 25,
-    "Golkar": 10,
-    "NasDem": 3,
-    "PKB": 35,
+    "PDI-P": 21,
+    "Golkar": 11,
+    "PKB": 30,
     "PKS": 26,
     "PAN": 1,
-    "Demokrat": 8
+    "Demokrat": 9
   },
   "party_counts_30d": {
     "Gerindra": 60,
-    "PDI-P": 84,
+    "PDI-P": 83,
     "Golkar": 84,
     "NasDem": 40,
     "PKB": 76,
-    "PKS": 40,
+    "PKS": 38,
     "PAN": 11,
     "Demokrat": 26
   },
@@ -34,16 +33,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 92,
+    "bumn": 93,
     "koperasi": 47,
-    "danantara": 52,
-    "impor": 7,
-    "perdagangan": 24,
+    "danantara": 51,
+    "impor": 6,
+    "perdagangan": 23,
     "ekspor": 16,
-    "merger-akuisisi": 17,
-    "investasi": 24,
+    "merger-akuisisi": 18,
     "kartel-monopoli": 9,
-    "umkm": 22,
+    "umkm": 20,
+    "investasi": 22,
     "ipo": 2
   },
   "member_counts_30d": {
@@ -61,14 +60,15 @@
     "Sadarestuwati": 8,
     "Ida Nurlaela": 7,
     "Budi Sulistyono": 5,
-    "Totok Hedi Santosa": 3,
+    "Totok Hedi Santosa": 2,
     "Nurdin Halid": 20,
-    "Gde Sumarjaya Linggih": 18,
+    "Gde Sumarjaya Linggih": 17,
     "Ahmad Labib": 8,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 11,
     "Firnando Hadityo Ganinduto": 18,
     "Rizki Faisal": 7,
+    "Muhammad Sarmuji": 1,
     "Rachmat Gobel": 9,
     "Asep Wahyuwijaya": 10,
     "I Nengah Senantara": 15,
@@ -80,8 +80,8 @@
     "Ida Fauziyah": 14,
     "Imas Aan Ubudiah": 2,
     "Amin Ak.": 20,
-    "Rizal Bawazier": 9,
-    "Ghufran": 5,
+    "Rizal Bawazier": 8,
+    "Ghufran": 4,
     "Ismail": 6,
     "Abdul Hakim Bafagih": 5,
     "Iskandar": 6,
@@ -97,109 +97,109 @@
   },
   "top_headlines": [
     {
-      "title": "Bantu Pemulihan Pascabencana, Andre Rosiade Salurkan Bantuan untuk Warga Pesisir Selatan - kabarpolitik.com",
-      "entity": "Andre Rosiade",
-      "kind": "anggota",
-      "published": "Mon, 28 Dec 2026 04:41:54 GMT",
-      "link": "https://kabarpolitik.com/bantu-pemulihan-pascabencana-andre-rosiade-salurkan-bantuan-untuk-warga-pesisir-selatan/"
+      "title": "Menko Airlangga Lantik Harlas Buana Gantikan Syarlin Joyo, Dorong Optimalisasi Pengelolaan Kawasan - Batamtoday.com",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 12:44:20 GMT",
+      "link": "https://batamtoday.com/news/menko-airlangga-lantik-harlas-buana-gantikan-syarlin-joyo-dorong-optimalisasi-pengelolaan-kawasan"
     },
     {
-      "title": "Amin Ak Minta Pemerintah Evaluasi Pajak, Beban Kelas Menengah Jadi Sorotan - Deteksi.co",
-      "entity": "Amin Ak.",
-      "kind": "anggota",
-      "published": "Mon, 28 Dec 2026 03:49:49 GMT",
-      "link": "https://deteksi.co/amin-ak-minta-pemerintah-evaluasi-pajak-beban-kelas-men/"
+      "title": "Menko Airlangga Lantik Harlas Buana Jadi Deputi III BP Batam - Terasbatam",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 11:55:56 GMT",
+      "link": "https://www.terasbatam.id/menko-airlangga-lantik-harlas-buana-jadi-deputi-iii-bp-batam/"
     },
     {
-      "title": "BNI Fokus Selesaikan Akuisisi BRIDS - TradingView",
+      "title": "Pemerintah Serahkan LKPP dan Laporan Danantara Bersamaan - cwibc.co.id",
       "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 21:50:37 GMT",
-      "link": "https://id.tradingview.com/news/kontan:8324c825087ea:0/"
+      "published": "Mon, 28 Dec 2026 11:33:56 GMT",
+      "link": "https://cwibc.co.id/pemerintah-selaraskan-laporan-keuangan"
     },
     {
-      "title": "Pemerintah Lakukan Penataan dan Perampingan BUMN Sepanjang Tahun - Ujaran",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 16:20:00 GMT",
-      "link": "https://www.ujaran.co.id/2026/12/pemerintah-lakukan-penataan-dan.html"
-    },
-    {
-      "title": "Menkop Dorong Penerima Zakat Jadi Anggota Koperasi Masjid - VOI.ID",
+      "title": "Sinergisitas Berdampak dari Koperasi Merah Putih - Maklumat ID",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 16:00:00 GMT",
-      "link": "https://voi.id/ekonomi/607652/menkop-dorong-penerima-zakat-jadi-anggota-koperasi-masjid"
+      "published": "Mon, 28 Dec 2026 11:26:54 GMT",
+      "link": "https://www.maklumat.id/sinergisitas-koperasi-merah-putih-ekonomi-desa"
     },
     {
-      "title": "Gunakan Dana Desa Rp 34,57 Triliun, Nurdin Halid Minta Kopdes Merah Putih Dikelola Serius - Fraksi Partai Golkar",
-      "entity": "Nurdin Halid",
+      "title": "Harlas Buana Resmi Gantikan Syarlin Joyo sebagai Deputi Pengelolaan Kawasan BP Batam - Beritabatam.com",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 11:25:00 GMT",
+      "link": "https://beritabatam.com/2026/12/harlas-buana-resmi-gantikan-syarlin-joyo-sebagai-deputi-pengelolaan-kawasan-bp-batam/"
+    },
+    {
+      "title": "Danantara Bentuk Cadangan Modal 20 Persen dari Laba 2026 - Kompas.id",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 11:23:04 GMT",
+      "link": "https://www.kompas.id/artikel/danantara-bentuk-cadangan-modal-20-persen-dari-laba-2026?open_from=Terbaru_Page"
+    },
+    {
+      "title": "Danantara Bentuk Cadangan Modal 20 Persen dari Laba - Tempo.co",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 11:03:00 GMT",
+      "link": "https://www.tempo.co/ekonomi/danantara-bentuk-cadangan-modal-20-persen-dari-laba-2312357"
+    },
+    {
+      "title": "Andre Rosiade: Refund Rp 6,4 Miliar untuk 10 Konsumen ADCP Cair Hari Ini, Besok Giliran 41 Orang - kumparan.com - Kumparan.com",
+      "entity": "Andre Rosiade",
       "kind": "anggota",
-      "published": "Sun, 27 Dec 2026 15:27:34 GMT",
-      "link": "https://www.fraksigolkar.com/read/2994/gunakan-dana-desa-rp-3457-triliun-nurdin-halid-minta-kopdes-merah-putih-dikelola-serius"
+      "published": "Mon, 28 Dec 2026 10:55:00 GMT",
+      "link": "https://kumparan.com/kumparannews/andre-rosiade-refund-rp-6-4-miliar-untuk-10-konsumen-adcp-cair-hari-ini-besok-giliran-41-orang-28qwTVJU47w"
     },
     {
-      "title": "Agar Ekonomi Syariah Lari Cepat, Menkop Ferry Dorong Mustahik Jadi Anggota Koperasi Masjid - Mozaik Islam",
+      "title": "Andre Rosiade Ungkap ADCP Sudah Refund Rp 6,4 M untuk 10 Konsumen LRT City - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Mon, 28 Dec 2026 10:54:57 GMT",
+      "link": "https://news.detik.com/berita/d-8817268/andre-rosiade-ungkap-adcp-sudah-refund-rp-6-4-m-untuk-10-konsumen-lrt-city"
+    },
+    {
+      "title": "Video: Menkop Ferry Bedah Kinerja 130 Ribu Koperasi - 32 Ribu KDKMP - CNBC Indonesia",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 15:10:00 GMT",
-      "link": "https://mozaik.inilah.com/news/agar-ekonomi-syariah-lari-cepat-menkop-ferry-dorong-mustahik-jadi-anggota-koperasi-masjid"
+      "published": "Mon, 28 Dec 2026 10:25:21 GMT",
+      "link": "https://www.cnbcindonesia.com/news/20261228141919-8-797745/video-menkop-ferry-bedah-kinerja-130-ribu-koperasi--32-ribu-kdkmp"
     },
     {
-      "title": "Garda Mini Run Jadi Wadah Anak Muda Bondowoso Salurkan Hobi, Nasim Khan Dorong Jadi Agenda Rutin - KABAR RAKYAT",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Sun, 27 Dec 2026 14:21:00 GMT",
-      "link": "https://kabarrakyat.id/garda-mini-run-jadi-wadah-anak-muda-bondowoso-salurkan-hobi-nasim-khan-dorong-jadi-agenda-rutin"
+      "title": "Pertumbuhan Ekonomi Batam Capai 7,97%, Pemerintah Dorong Optimalisasi Investasi dan Sektor Strategis - Kementerian Koordinator Bidang Perekonomian",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 10:24:32 GMT",
+      "link": "https://www.ekon.go.id/publikasi/detail/7322/pertumbuhan-ekonomi-batam-capai-797-pemerintah-dorong-optimalisasi-investasi-dan-sektor-strategis"
     },
     {
-      "title": "Menkop dorong mustahik masuk koperasi masjid - ANTARA News",
+      "title": "Ketua BPKN RI: Pemulihan 155 Hak Konsumen Perumahan Bukti Negara Hadir Berikan Kepastian Hukum - RadarOnline.id",
+      "entity": "BPKN",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 10:01:25 GMT",
+      "link": "https://www.radaronline.id/2026/12/28/ketua-bpkn-ri-pemulihan-155-hak-konsumen-perumahan-bukti-negara-hadir-berikan-kepastian-hukum/"
+    },
+    {
+      "title": "Video: Menkop Soal Rencana Koperasi Punya Bank-Revisi UU Perkoperasian - CNBC Indonesia",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 13:52:43 GMT",
-      "link": "https://www.antaranews.com/berita/5938994/menkop-dorong-mustahik-masuk-koperasi-masjid"
+      "published": "Mon, 28 Dec 2026 09:53:43 GMT",
+      "link": "https://www.cnbcindonesia.com/news/20261228141916-8-797760/video-menkop-soal-rencana-koperasi-punya-bank-revisi-uu-perkoperasian"
     },
     {
-      "title": "China Rampungkan Investigasi Hambatan Perdagangan oleh AS - Bloomberg Technoz",
-      "entity": "Kementerian Perdagangan",
+      "title": "Cegah Tender Diatur, KPPU Perkuat Pengawasan Persaingan Usaha di Babel - Tras Berita Babel",
+      "entity": "KPPU",
       "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 13:30:00 GMT",
-      "link": "https://www.bloombergtechnoz.com/detail-news/131709/china-rampungkan-investigasi-hambatan-perdagangan-oleh-as"
+      "published": "Mon, 28 Dec 2026 09:42:30 GMT",
+      "link": "https://www.trasberita.com/cegah-tender-diatur-kppu-perkuat-pengawasan-persaingan-usaha-di-babel/"
     },
     {
-      "title": "LOGIS 08 Dorong Pembenahan KDKMP, Kementerian Koperasi dan Agrinas Diminta Duduk Bersama - JPNN.com",
-      "entity": "Kementerian Koperasi",
+      "title": "Harlas Buana Resmi Dilantik Jadi Deputi Pengelolaan Kawasan BP Batam, Airlangga Titip Pesan Khusus - WartaKepri.co.id",
+      "entity": "BP Batam",
       "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 13:23:43 GMT",
-      "link": "https://www.jpnn.com/news/logis-08-dorong-pembenahan-kdkmp-kementerian-koperasi-dan-agrinas-diminta-duduk-bersama"
-    },
-    {
-      "title": "China Rampungkan Dua Investigasi Hambatan Dagang AS, Siapkan Langkah Lanjutan - kontan.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 11:53:35 GMT",
-      "link": "https://internasional.kontan.co.id/news/china-rampungkan-dua-investigasi-hambatan-dagang-as-siapkan-langkah-lanjutan"
-    },
-    {
-      "title": "Nurdin Halid Tegaskan Koperasi Desa Merah Putih Harus Berhasil Karena Memakai Uang Rakyat - Golkarpedia",
-      "entity": "Nurdin Halid",
-      "kind": "anggota",
-      "published": "Sun, 27 Dec 2026 10:35:06 GMT",
-      "link": "https://golkarpedia.com/nurdin-halid-tegaskan-koperasi-desa-merah-putih/"
-    },
-    {
-      "title": "Dekopinda Pasaman Barat Didorong Perkuat Gerakan Koperasi - Salingka Media",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Sun, 27 Dec 2026 08:58:12 GMT",
-      "link": "https://salingkamedia.com/bupati-yulianto-dorong-dekopinda-perkuat-gerakan-koperasi-pasaman-barat/"
-    },
-    {
-      "title": "Legislator: Sekolah Rakyat buka akses ke masa depan lebih baik - ANTARA News",
-      "entity": "Kawendra Lukistian",
-      "kind": "anggota",
-      "published": "Sun, 27 Dec 2026 07:36:10 GMT",
-      "link": "https://www.antaranews.com/berita/5938724/legislator-sekolah-rakyat-buka-akses-ke-masa-depan-lebih-baik"
+      "published": "Mon, 28 Dec 2026 09:16:34 GMT",
+      "link": "https://wartakepri.co.id/2026/12/28/harlas-buana-resmi-dilantik-jadi-deputi-pengelolaan-kawasan-bp-batam-airlangga-titip-pesan-khusus/"
     }
   ]
 }
