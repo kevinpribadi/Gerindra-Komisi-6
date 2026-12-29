@@ -1,24 +1,24 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-28T23:38:29.935339",
+  "generated_at": "2026-12-29T05:53:56.237776",
   "party_counts_7d": {
-    "Gerindra": 28,
-    "PDI-P": 21,
-    "Golkar": 10,
-    "PKB": 30,
-    "PKS": 27,
+    "Gerindra": 27,
+    "PDI-P": 20,
+    "Golkar": 11,
+    "PKB": 31,
+    "PKS": 26,
     "PAN": 1,
     "Demokrat": 9
   },
   "party_counts_30d": {
-    "Gerindra": 60,
-    "PDI-P": 83,
-    "Golkar": 84,
+    "Gerindra": 59,
+    "PDI-P": 82,
+    "Golkar": 85,
     "NasDem": 40,
     "PKB": 76,
     "PKS": 38,
     "PAN": 11,
-    "Demokrat": 26
+    "Demokrat": 28
   },
   "agency_counts_30d": {
     "Kementerian BUMN": 20,
@@ -33,16 +33,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 91,
-    "koperasi": 47,
-    "danantara": 52,
+    "danantara": 53,
+    "bumn": 86,
+    "koperasi": 48,
     "impor": 6,
-    "perdagangan": 22,
-    "ekspor": 16,
+    "perdagangan": 23,
+    "ekspor": 14,
+    "investasi": 23,
     "merger-akuisisi": 18,
-    "kartel-monopoli": 9,
+    "kartel-monopoli": 11,
     "umkm": 19,
-    "investasi": 22,
     "ipo": 2
   },
   "member_counts_30d": {
@@ -50,7 +50,7 @@
     "Muhammad Husein Fadlulloh": 8,
     "Mulan Jameela": 7,
     "Kawendra Lukistian": 17,
-    "Unru Baso": 2,
+    "Unru Baso": 1,
     "Mulyadi": 6,
     "Adisatrya Suryo Sulisto": 3,
     "Mufti Anam": 7,
@@ -60,9 +60,9 @@
     "Sadarestuwati": 8,
     "Ida Nurlaela": 7,
     "Budi Sulistyono": 5,
-    "Totok Hedi Santosa": 2,
+    "Totok Hedi Santosa": 1,
     "Nurdin Halid": 20,
-    "Gde Sumarjaya Linggih": 17,
+    "Gde Sumarjaya Linggih": 18,
     "Ahmad Labib": 8,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 11,
@@ -85,121 +85,121 @@
     "Ismail": 6,
     "Abdul Hakim Bafagih": 5,
     "Iskandar": 6,
-    "Sartono": 5,
+    "Sartono": 7,
     "Herman Khaeron": 20,
     "Faujia Helga": 1
   },
   "early_warning_counts": {
     "Koperasi/UMKM": 70,
-    "Hukum/Audit": 6,
-    "Perdagangan": 41,
-    "Kinerja BUMN": 27
+    "Hukum/Audit": 7,
+    "Perdagangan": 40,
+    "Kinerja BUMN": 26
   },
   "top_headlines": [
+    {
+      "title": "KETUA BPKN RI: PEMULIHAN 155 HAK KONSUMEN PERUMAHAN BUKTI NEGARA HADIR BERIKAN KEPASTIAN HUKUM - Mediapatriot.co.id",
+      "entity": "BPKN",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 05:37:01 GMT",
+      "link": "https://www.mediapatriot.co.id/2026/12/29/ketua-bpkn-ri-pemulihan-155-hak-konsumen-perumahan-bukti-negara-hadir-berikan-kepastian-hukum/"
+    },
+    {
+      "title": "Kementerian Perindustrian dan Perdagangan telah mengeluarkan Surat Edaran yang mengatur karakteristik ekonomi dan teknis layanan transportasi gas alam untuk produksi listrik. - Vietnam.vn",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 05:20:49 GMT",
+      "link": "https://www.vietnam.vn/id/bo-cong-thuong-ban-hanh-thong-tu-quy-dinh-dac-diem-kinh-te-ky-thuat-dich-vu-van-chuyen-khi-thien-nhien-cho-san-xuat-dien"
+    },
+    {
+      "title": "ICMI Dorong Sinergi dengan Berbagai Lembaga di Sabang - Atjeh Watch",
+      "entity": "BPK Sabang",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 05:04:13 GMT",
+      "link": "https://atjehwatch.com/2026/12/icmi-dorong-sinergi-dengan-berbagai-lembaga-di-sabang/"
+    },
+    {
+      "title": "Harga Tapioka Tinggi, Pemkab Kudus Ajukan Kajian HAP dan HET ke Kemendag - BeritaJateng.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 05:00:35 GMT",
+      "link": "https://beritajateng.id/kudus/harga-tapioka-tinggi-pemkab-kudus-ajukan-kajian-hap-dan-het-ke-kemendag/"
+    },
+    {
+      "title": "Desak Bank Himbara Perkuat Benteng Siber saat Nataru, Rivqy: Hacker Tak Kenal Libur! - Radarbangsa.com",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Tue, 29 Dec 2026 05:00:00 GMT",
+      "link": "https://www.radarbangsa.com/news/64605/desak-bank-himbara-perkuat-benteng-siber-saat-nataru-rivqy-hacker-tak-kenal-libur"
+    },
+    {
+      "title": "Koperasi Masjid Dirintis Januari 2027: Peluang Mengentaskan Mustahik, Asal Tata Kelolanya Jelas - Gaza Media",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 04:33:18 GMT",
+      "link": "https://gazamedia.net/koperasi-masjid-dirintis-januari-2027-peluang-mengentaskan-mustahik-asal-tata-kelolanya-jelas/"
+    },
+    {
+      "title": "Ini Alasan Winarni Monoarfa Tiba-Tiba Dorong BUMN dan Danantara Masuk ke Gorontalo - Rakyat Gorontalo",
+      "entity": "Kementerian BUMN",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 04:07:19 GMT",
+      "link": "https://rakyatgorontalo.com/ini-alasan-winarni-monoarfa-tiba-tiba-dorong-bumn-dan-danantara-masuk-ke-gorontalo/"
+    },
+    {
+      "title": "Kemendag Menuju Pelaksanaan Administrasi Pemerintahan Zero Defect - TopBusiness.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 03:32:00 GMT",
+      "link": "https://www.topbusiness.id/143140/kemendag-menuju-pelaksanaan-administrasi-pemerintahan-zero-defect.html"
+    },
+    {
+      "title": "Tiga SPBU Asing Hengkang, Komisi XII DPR Minta ESDM Awasi Persaingan Usaha - Publicanews",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 03:27:27 GMT",
+      "link": "https://www.publica-news.com/berita/nasional/2026/12/29/83502/tiga-spbu-asing-hengkang-komisi-xii-dpr-minta-esdm-awasi-persaingan-usaha.html"
+    },
+    {
+      "title": "Danantara Tahan 20 Persen Laba untuk Cadangan, Duit Investasi Negara tak Langsung Dibagikan - KabarBursa.com",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 02:26:15 GMT",
+      "link": "https://www.kabarbursa.com/makro/danantara-tahan-20-persen-laba-untuk-cadangan-duit-investasi-negara-tak-langsung-dibagikan"
+    },
+    {
+      "title": "Dirjenbun Respons Aduan Dugaan Persaingan Usaha Tak Sehat Lima PKS di Pesisir Selatan, Minta Verifikasi Harga dan Sortasi TBS - sawitsetara.co",
+      "entity": "KPPU",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 02:25:41 GMT",
+      "link": "https://www.sawitsetara.co/artikel/Berita/dirjenbun-respons-aduan-dugaan-persaingan-usaha-tak-sehat-lima-pks-di-pesisir-selatan-minta-verifikasi-harga-dan-sortasi-tbs"
+    },
+    {
+      "title": "Kelangkaan Gula Jadi Sorotan, Anggia Erma Rini : Tindak Tegas Jika Ada Mafia Gula - Radarbangsa.com",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Tue, 29 Dec 2026 02:00:00 GMT",
+      "link": "https://www.radarbangsa.com/news/64602/kelangkaan-gula-jadi-sorotan-anggia-erma-rini--tindak-tegas-jika-ada-mafia-gula"
+    },
+    {
+      "title": "Kelangkaan Gula Jadi Sorotan, Ketua Komisi VI Anggia Desak Stabilitas Pasokan - FPKB DPR RI",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Tue, 29 Dec 2026 00:10:51 GMT",
+      "link": "https://www.fraksipkb.com/2026/12/29/kelangkaan-gula-jadi-sorotan-ketua-komisi-vi-anggia-desak-stabilitas-pasokan/"
+    },
+    {
+      "title": "Ketua BPKN RI Soroti Penipuan Tiket Konser BTS, Konsumen Jangan Jadi Korban di Tengah Euforia Hiburan - Mediakarya.id",
+      "entity": "BPKN",
+      "kind": "lembaga",
+      "published": "Mon, 28 Dec 2026 23:57:00 GMT",
+      "link": "https://www.mediakarya.id/ketua-bpkn-ri-soroti-penipuan-tiket-konser-bts-konsumen-jangan-jadi-korban-di-tengah-euforia-hiburan/"
+    },
     {
       "title": "28 Kali Tercatat di Dakwaan Rp13,11 Triliun, Danantara Berani Copot Bos Pertamina Patra Niaga? - Tanganrakyat.id",
       "entity": "Danantara",
       "kind": "lembaga",
       "published": "Mon, 28 Dec 2026 22:21:37 GMT",
       "link": "https://www.tanganrakyat.id/2026/12/29/28-kali-tercatat-di-dakwaan-rp1311-triliun-danantara-berani-copot-bos-pertamina-patra-niaga/"
-    },
-    {
-      "title": "Komite Partai Kementerian Perindustrian dan Perdagangan sedang meningkatkan kualitas organisasi partai akar rumput dan kontingen anggota partai. - Vietnam.vn",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 21:10:50 GMT",
-      "link": "https://www.vietnam.vn/id/dang-uy-bo-cong-thuong-nang-cao-chat-luong-to-chuc-co-so-dang-va-doi-ngu-dang-vien"
-    },
-    {
-      "title": "Airlangga Hartarto Lantik Harlas Buana Jadi Deputi Pengelolaan Kawasan BP Batam, Gantikan Syarlin Joyo - Batamtimes.co",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 18:05:33 GMT",
-      "link": "https://www.batamtimes.co/2026/12/28/airlangga-hartarto-lantik-harlas-buana-jadi-deputi-pengelolaan-kawasan-bp-batam-gantikan-syarlin-joyo/"
-    },
-    {
-      "title": "ICMI Orda Sabang Perkuat Komitmen Pengabdian dan Cetak Cendekiawan Muda - kdnindonesia",
-      "entity": "BPK Sabang",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 15:58:00 GMT",
-      "link": "https://kdnindonesia.com/icmi-orda-sabang-perkuat-komitmen-pengabdian-dan-cetak-cendekiawan-muda/"
-    },
-    {
-      "title": "Kemendag Perkuat Pemahaman Hukum Wujudkan Good Governance - TVRI News",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 15:40:00 GMT",
-      "link": "https://nasional.tvrinews.com/berita/tpma71e-kemendag-perkuat-pemahaman-hukum-wujudkan-good-governance"
-    },
-    {
-      "title": "Danantara Setujui RKAT 2027 dan Pembentukan Cadangan Wajib - Peradaban.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 15:11:00 GMT",
-      "link": "https://peradaban.id/danantara-rkat-cadangan-wajib-2027"
-    },
-    {
-      "title": "Danantara Wajibkan Cadangan Modal 20 Persen Tahun 2027 — TVRI News - TVRI News",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 14:17:00 GMT",
-      "link": "https://ekonomi.tvrinews.com/berita/t6pa1pb-danantara-wajibkan-cadangan-modal-20-persen-tahun-2027"
-    },
-    {
-      "title": "Airlangga Hartarto Lantik Harlas Buana Jadi Deputi Pengelolaan Kawasan BP Batam - TransKepri.com",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 14:13:40 GMT",
-      "link": "https://transkepri.com/news/detail/26969/airlangga-hartarto-lantik-harlas-buana-jadi-deputi-pengelolaan-kawasan-bp-batam"
-    },
-    {
-      "title": "Kapolda Sambut Kunjungan Kerja Menteri BUMN di Sumatera Barat - Tribratanews",
-      "entity": "Kementerian BUMN",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 12:53:57 GMT",
-      "link": "https://tribratanews.polri.go.id/article/kapolda-sambut-kunjungan-kerja-menteri-bumn-di-sumatera-barat"
-    },
-    {
-      "title": "Menko Airlangga Lantik Harlas Buana Gantikan Syarlin Joyo, Dorong Optimalisasi Pengelolaan Kawasan - Batamtoday.com",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 12:44:20 GMT",
-      "link": "https://batamtoday.com/news/menko-airlangga-lantik-harlas-buana-gantikan-syarlin-joyo-dorong-optimalisasi-pengelolaan-kawasan"
-    },
-    {
-      "title": "Menkop Terus Perluas Koperasi Berbasis Masjid Dorong Inklusi Ekonomi Syariah - Pasardana",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 12:30:00 GMT",
-      "link": "https://pasardana.id/news/2026/12/28/menkop-terus-perluas-koperasi-berbasis-masjid-dorong-inklusi-ekonomi-syariah"
-    },
-    {
-      "title": "Menko Airlangga Lantik Harlas Buana Jadi Deputi III BP Batam - Terasbatam",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 11:55:56 GMT",
-      "link": "https://www.terasbatam.id/menko-airlangga-lantik-harlas-buana-jadi-deputi-iii-bp-batam/"
-    },
-    {
-      "title": "Pemerintah Serahkan LKPP dan Laporan Danantara Bersamaan - cwibc.co.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 11:33:56 GMT",
-      "link": "https://cwibc.co.id/pemerintah-selaraskan-laporan-keuangan"
-    },
-    {
-      "title": "Sinergisitas Berdampak dari Koperasi Merah Putih - Maklumat ID",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 11:26:54 GMT",
-      "link": "https://www.maklumat.id/sinergisitas-koperasi-merah-putih-ekonomi-desa"
-    },
-    {
-      "title": "Harlas Buana Resmi Gantikan Syarlin Joyo sebagai Deputi Pengelolaan Kawasan BP Batam - Beritabatam.com",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 11:25:00 GMT",
-      "link": "https://beritabatam.com/2026/12/harlas-buana-resmi-gantikan-syarlin-joyo-sebagai-deputi-pengelolaan-kawasan-bp-batam/"
     }
   ]
 }
