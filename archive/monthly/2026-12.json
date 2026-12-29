@@ -1,20 +1,21 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-29T05:53:56.237776",
+  "generated_at": "2026-12-29T14:31:40.301409",
   "party_counts_7d": {
-    "Gerindra": 27,
-    "PDI-P": 20,
-    "Golkar": 11,
+    "Gerindra": 26,
+    "PDI-P": 19,
+    "Golkar": 9,
+    "NasDem": 1,
     "PKB": 31,
-    "PKS": 26,
+    "PKS": 24,
     "PAN": 1,
     "Demokrat": 9
   },
   "party_counts_30d": {
-    "Gerindra": 59,
+    "Gerindra": 58,
     "PDI-P": 82,
-    "Golkar": 85,
-    "NasDem": 40,
+    "Golkar": 84,
+    "NasDem": 41,
     "PKB": 76,
     "PKS": 38,
     "PAN": 11,
@@ -33,16 +34,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "danantara": 53,
-    "bumn": 86,
-    "koperasi": 48,
-    "impor": 6,
-    "perdagangan": 23,
-    "ekspor": 14,
+    "danantara": 55,
+    "bumn": 85,
+    "koperasi": 49,
+    "impor": 5,
+    "perdagangan": 26,
+    "ekspor": 10,
     "investasi": 23,
     "merger-akuisisi": 18,
     "kartel-monopoli": 11,
-    "umkm": 19,
+    "umkm": 17,
     "ipo": 2
   },
   "member_counts_30d": {
@@ -50,7 +51,6 @@
     "Muhammad Husein Fadlulloh": 8,
     "Mulan Jameela": 7,
     "Kawendra Lukistian": 17,
-    "Unru Baso": 1,
     "Mulyadi": 6,
     "Adisatrya Suryo Sulisto": 3,
     "Mufti Anam": 7,
@@ -62,14 +62,14 @@
     "Budi Sulistyono": 5,
     "Totok Hedi Santosa": 1,
     "Nurdin Halid": 20,
-    "Gde Sumarjaya Linggih": 18,
+    "Gde Sumarjaya Linggih": 17,
     "Ahmad Labib": 8,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 11,
     "Firnando Hadityo Ganinduto": 18,
     "Rizki Faisal": 7,
     "Muhammad Sarmuji": 1,
-    "Rachmat Gobel": 9,
+    "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
     "I Nengah Senantara": 15,
     "Rudi Hartono Bangun": 3,
@@ -90,116 +90,116 @@
     "Faujia Helga": 1
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 70,
+    "Koperasi/UMKM": 69,
     "Hukum/Audit": 7,
-    "Perdagangan": 40,
-    "Kinerja BUMN": 26
+    "Perdagangan": 36,
+    "Kinerja BUMN": 24
   },
   "top_headlines": [
     {
-      "title": "KETUA BPKN RI: PEMULIHAN 155 HAK KONSUMEN PERUMAHAN BUKTI NEGARA HADIR BERIKAN KEPASTIAN HUKUM - Mediapatriot.co.id",
-      "entity": "BPKN",
+      "title": "Pemerintah Ketok PPh Final 0% untuk Restrukturisasi BUMN - Bloomberg Technoz",
+      "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 05:37:01 GMT",
-      "link": "https://www.mediapatriot.co.id/2026/12/29/ketua-bpkn-ri-pemulihan-155-hak-konsumen-perumahan-bukti-negara-hadir-berikan-kepastian-hukum/"
+      "published": "Tue, 29 Dec 2026 13:40:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWt2MDRLSFNnUGVfU1U4UTY0Y2FKd014Ymw5NWRqLVdLT3hIVUlEMTVoX2ZibzZ1YUdZWVh6TWF0dVh4UGtQeHpSYkhfYUY2Rk5JTTZ2dVBLcU5qOV90dUUwYXIwOFVsby1ZOVkwVDU3ZFpGcC1LeGYwWHdkZnZoRVI2SDBzSDhoMENkYVllcjkzUTNMSlNIWE01Q19JYUJ3V2piMlpvV2c0dm8?oc=5"
     },
     {
-      "title": "Kementerian Perindustrian dan Perdagangan telah mengeluarkan Surat Edaran yang mengatur karakteristik ekonomi dan teknis layanan transportasi gas alam untuk produksi listrik. - Vietnam.vn",
+      "title": "Aturan Terbit! Ini Syarat Restru BUMN oleh Danantara Kena Pajak 0% - CNBC Indonesia",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 13:34:24 GMT",
+      "link": "https://www.cnbcindonesia.com/news/20261229202254-4-798236/aturan-terbit-ini-syarat-restru-bumn-oleh-danantara-kena-pajak-0"
+    },
+    {
+      "title": "Kemenkeu Keluarkan Aturan Fasilitas Pajak PPh Final 0% untuk Penatausahaan Danantara - InvestorTrust",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 13:13:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeE53UnVFZXhUdzZ3OC13ZVk4SmhBSkVrQzdydlFYZ0dPQ2U5bjhTMHFBVW42ME1NWmdtWGlJOHFaa1FWaXhBOWY0bkF1NWQxelZpWEQxWmNVNmI4T2I1M0g0MUo5MHBHTkVNd0N6MG05TUtLdF9LSkJLQUZNc05xZHhUOFBnTG5PN1laS0J0VUNoWnkwcUZFeWVxZWg2QWNsNDJObllieDFXODB0YVZtQUFJLU1Fa29QOUJHNEpB?oc=5"
+    },
+    {
+      "title": "Kementerian Perindustrian dan Perdagangan secara proaktif menciptakan ruang untuk pertumbuhan, menghindari tekanan pada akhir tahun. - Vietnam.vn",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 05:20:49 GMT",
-      "link": "https://www.vietnam.vn/id/bo-cong-thuong-ban-hanh-thong-tu-quy-dinh-dac-diem-kinh-te-ky-thuat-dich-vu-van-chuyen-khi-thien-nhien-cho-san-xuat-dien"
+      "published": "Tue, 29 Dec 2026 12:16:48 GMT",
+      "link": "https://www.vietnam.vn/id/nganh-cong-thuong-chu-dong-tao-du-dia-tang-truong-khong-don-ap-luc-vao-cuoi-nam"
     },
     {
-      "title": "ICMI Dorong Sinergi dengan Berbagai Lembaga di Sabang - Atjeh Watch",
-      "entity": "BPK Sabang",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 05:04:13 GMT",
-      "link": "https://atjehwatch.com/2026/12/icmi-dorong-sinergi-dengan-berbagai-lembaga-di-sabang/"
+      "title": "Kelangkaan Gula, Ketua Komisi VI DPR Anggia Erma Rini: Tindak Tegas Mafia Gula! - Suara Investor",
+      "entity": "Anggia Erma Rini",
+      "kind": "anggota",
+      "published": "Tue, 29 Dec 2026 12:13:32 GMT",
+      "link": "https://www.suarainvestor.com/kelangkaan-gula-ketua-komisi-vi-dpr-anggia-erma-rini-tindak-tegas-mafia-gula/"
     },
     {
-      "title": "Harga Tapioka Tinggi, Pemkab Kudus Ajukan Kajian HAP dan HET ke Kemendag - BeritaJateng.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 05:00:35 GMT",
-      "link": "https://beritajateng.id/kudus/harga-tapioka-tinggi-pemkab-kudus-ajukan-kajian-hap-dan-het-ke-kemendag/"
-    },
-    {
-      "title": "Desak Bank Himbara Perkuat Benteng Siber saat Nataru, Rivqy: Hacker Tak Kenal Libur! - Radarbangsa.com",
+      "title": "Anggota DPR Minta RI Antisipasi Serangan Siber: Kebobolan di Singapura Jadi Alarm - detikNews",
       "entity": "Rivqy Abdul Halim",
       "kind": "anggota",
-      "published": "Tue, 29 Dec 2026 05:00:00 GMT",
-      "link": "https://www.radarbangsa.com/news/64605/desak-bank-himbara-perkuat-benteng-siber-saat-nataru-rivqy-hacker-tak-kenal-libur"
+      "published": "Tue, 29 Dec 2026 11:50:33 GMT",
+      "link": "https://news.detik.com/berita/d-8818947/anggota-dpr-minta-ri-antisipasi-serangan-siber-kebobolan-di-singapura-jadi-alarm"
     },
     {
-      "title": "Koperasi Masjid Dirintis Januari 2027: Peluang Mengentaskan Mustahik, Asal Tata Kelolanya Jelas - Gaza Media",
-      "entity": "Kementerian Koperasi",
+      "title": "Ingatkan hacker tak libur, Rivqy minta Himbara perkuat sistem siber - Elshinta",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Tue, 29 Dec 2026 11:10:30 GMT",
+      "link": "https://elshinta.com/indeks/dalam-negeri/ingatkan-hacker-tak-libur-rivqy-minta-himbara-perkuat-sistem-siber-191816"
+    },
+    {
+      "title": "Danantara Dapat 'Kado' Pajak hingga 2029 Restrukturisasi BUMN, Ini Syaratnya - detikFinance",
+      "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 04:33:18 GMT",
-      "link": "https://gazamedia.net/koperasi-masjid-dirintis-januari-2027-peluang-mengentaskan-mustahik-asal-tata-kelolanya-jelas/"
+      "published": "Tue, 29 Dec 2026 11:00:59 GMT",
+      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8818817/danantara-dapat-kado-pajak-hingga-2029-restrukturisasi-bumn-ini-syaratnya"
     },
     {
-      "title": "Ini Alasan Winarni Monoarfa Tiba-Tiba Dorong BUMN dan Danantara Masuk ke Gorontalo - Rakyat Gorontalo",
-      "entity": "Kementerian BUMN",
+      "title": "Aturan Teknis Fasilitas Pajak Streamlining BUMN dan Danantara Dirilis - MUC Consulting",
+      "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 04:07:19 GMT",
-      "link": "https://rakyatgorontalo.com/ini-alasan-winarni-monoarfa-tiba-tiba-dorong-bumn-dan-danantara-masuk-ke-gorontalo/"
+      "published": "Tue, 29 Dec 2026 10:19:00 GMT",
+      "link": "https://muc.co.id/id/article/aturan-teknis-fasilitas-pajak-streamlining-bumn-dan-danantara-dirilis"
     },
     {
-      "title": "Kemendag Menuju Pelaksanaan Administrasi Pemerintahan Zero Defect - TopBusiness.id",
+      "title": "Pemerintah Tetapkan PPh Final 0% untuk Pengalihan Saham BUMN ke Danantara - Ikatan Konsultan Pajak Indonesia",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 09:36:05 GMT",
+      "link": "https://ikpi.or.id/articles/pemerintah-tetapkan-pph-final-0-untuk-pengalihan-saham-bumn-ke-danantara"
+    },
+    {
+      "title": "Mendag Pastikan Harga Bapok Stabil dan Stok Aman Jelang Tahun Baru 2027 - kontan.co.id",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 03:32:00 GMT",
-      "link": "https://www.topbusiness.id/143140/kemendag-menuju-pelaksanaan-administrasi-pemerintahan-zero-defect.html"
+      "published": "Tue, 29 Dec 2026 09:05:16 GMT",
+      "link": "https://nasional.kontan.co.id/news/mendag-pastikan-harga-bapok-stabil-dan-stok-aman-jelang-tahun-baru-2027"
     },
     {
-      "title": "Tiga SPBU Asing Hengkang, Komisi XII DPR Minta ESDM Awasi Persaingan Usaha - Publicanews",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 03:27:27 GMT",
-      "link": "https://www.publica-news.com/berita/nasional/2026/12/29/83502/tiga-spbu-asing-hengkang-komisi-xii-dpr-minta-esdm-awasi-persaingan-usaha.html"
-    },
-    {
-      "title": "Danantara Tahan 20 Persen Laba untuk Cadangan, Duit Investasi Negara tak Langsung Dibagikan - KabarBursa.com",
+      "title": "Aturan Teknis Terbit, Ini Syarat Danantara dan BUMN Dapat PPh 0% - kontan.co.id",
       "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 02:26:15 GMT",
-      "link": "https://www.kabarbursa.com/makro/danantara-tahan-20-persen-laba-untuk-cadangan-duit-investasi-negara-tak-langsung-dibagikan"
+      "published": "Tue, 29 Dec 2026 08:49:16 GMT",
+      "link": "https://nasional.kontan.co.id/news/aturan-teknis-terbit-ini-syarat-danantara-dan-bumn-dapat-pph-0"
     },
     {
-      "title": "Dirjenbun Respons Aduan Dugaan Persaingan Usaha Tak Sehat Lima PKS di Pesisir Selatan, Minta Verifikasi Harga dan Sortasi TBS - sawitsetara.co",
-      "entity": "KPPU",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 02:25:41 GMT",
-      "link": "https://www.sawitsetara.co/artikel/Berita/dirjenbun-respons-aduan-dugaan-persaingan-usaha-tak-sehat-lima-pks-di-pesisir-selatan-minta-verifikasi-harga-dan-sortasi-tbs"
-    },
-    {
-      "title": "Kelangkaan Gula Jadi Sorotan, Anggia Erma Rini : Tindak Tegas Jika Ada Mafia Gula - Radarbangsa.com",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Tue, 29 Dec 2026 02:00:00 GMT",
-      "link": "https://www.radarbangsa.com/news/64602/kelangkaan-gula-jadi-sorotan-anggia-erma-rini--tindak-tegas-jika-ada-mafia-gula"
-    },
-    {
-      "title": "Kelangkaan Gula Jadi Sorotan, Ketua Komisi VI Anggia Desak Stabilitas Pasokan - FPKB DPR RI",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Tue, 29 Dec 2026 00:10:51 GMT",
-      "link": "https://www.fraksipkb.com/2026/12/29/kelangkaan-gula-jadi-sorotan-ketua-komisi-vi-anggia-desak-stabilitas-pasokan/"
-    },
-    {
-      "title": "Ketua BPKN RI Soroti Penipuan Tiket Konser BTS, Konsumen Jangan Jadi Korban di Tengah Euforia Hiburan - Mediakarya.id",
-      "entity": "BPKN",
-      "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 23:57:00 GMT",
-      "link": "https://www.mediakarya.id/ketua-bpkn-ri-soroti-penipuan-tiket-konser-bts-konsumen-jangan-jadi-korban-di-tengah-euforia-hiburan/"
-    },
-    {
-      "title": "28 Kali Tercatat di Dakwaan Rp13,11 Triliun, Danantara Berani Copot Bos Pertamina Patra Niaga? - Tanganrakyat.id",
+      "title": "Aturan Teknis Terbit, Ini Syarat Danantara dan BUMN Dapat PPh 0% - TradingView",
       "entity": "Danantara",
       "kind": "lembaga",
-      "published": "Mon, 28 Dec 2026 22:21:37 GMT",
-      "link": "https://www.tanganrakyat.id/2026/12/29/28-kali-tercatat-di-dakwaan-rp1311-triliun-danantara-berani-copot-bos-pertamina-patra-niaga/"
+      "published": "Tue, 29 Dec 2026 08:49:16 GMT",
+      "link": "https://id.tradingview.com/news/kontan:3bef2c95387ea:0/"
+    },
+    {
+      "title": "Ancaman Serangan Siber Mengintai Bank, DPR Minta Himbara Evaluasi Sistem Keamanan: Jangan Merasa Sudah Aman! - VIVA.co.id",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Tue, 29 Dec 2026 08:37:12 GMT",
+      "link": "https://www.viva.co.id/berita/nasional/1953897-ancaman-serangan-siber-mengintai-bank-dpr-minta-himbara-evaluasi-sistem-keamanan-jangan-merasa-sudah-aman"
+    },
+    {
+      "title": "Kemendag Tekankan Prinsip Zero Defect dalam Administrasi Pemerintahan - Kompas.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 08:12:00 GMT",
+      "link": "http://nasional.kompas.com/read/2026/12/29/15123201/kemendag-tekankan-prinsip-zero-defect-dalam-administrasi-pemerintahan?source=terkini_artikel"
     }
   ]
 }
