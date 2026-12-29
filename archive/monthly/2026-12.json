@@ -1,12 +1,12 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-29T14:31:40.301409",
+  "generated_at": "2026-12-29T21:43:27.822546",
   "party_counts_7d": {
-    "Gerindra": 26,
-    "PDI-P": 19,
+    "Gerindra": 25,
+    "PDI-P": 18,
     "Golkar": 9,
     "NasDem": 1,
-    "PKB": 31,
+    "PKB": 33,
     "PKS": 24,
     "PAN": 1,
     "Demokrat": 9
@@ -34,15 +34,15 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "danantara": 55,
+    "danantara": 57,
     "bumn": 85,
-    "koperasi": 49,
-    "impor": 5,
-    "perdagangan": 26,
+    "koperasi": 47,
+    "impor": 6,
+    "perdagangan": 24,
     "ekspor": 10,
-    "investasi": 23,
-    "merger-akuisisi": 18,
+    "investasi": 26,
     "kartel-monopoli": 11,
+    "merger-akuisisi": 16,
     "umkm": 17,
     "ipo": 2
   },
@@ -90,18 +90,88 @@
     "Faujia Helga": 1
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 69,
+    "Koperasi/UMKM": 66,
     "Hukum/Audit": 7,
-    "Perdagangan": 36,
+    "Perdagangan": 38,
     "Kinerja BUMN": 24
   },
   "top_headlines": [
+    {
+      "title": "Kementerian Perdagangan Mencatat 70,8 Persen Izin Impor Bawang Putih Terbit - Tribratanews",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 19:02:17 GMT",
+      "link": "https://tribratanews.polri.go.id/article/kementerian-perdagangan-mencatat-70-8-persen-izin-impor-bawang-putih-terbit"
+    },
+    {
+      "title": "Dosen UGM Kritik Cara Danantara Mengelola Aset Negara - realita.co",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 16:33:00 GMT",
+      "link": "https://realita.co/baca-53288-dosen-ugm-kritik-cara-danantara-mengelola-aset-negara"
+    },
+    {
+      "title": "DPR Minta Bank Himbara Perkuat Keamanan Siber, Siaga 24 Jam - katakini.com",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Tue, 29 Dec 2026 16:30:00 GMT",
+      "link": "https://katakini.com/info-dpr/3072513/dpr-minta-bank-himbara-perkuat-keamanan-siber-siaga-24-jam/"
+    },
+    {
+      "title": "Kementerian Perindustrian dan Perdagangan akan memberikan dukungan hukum kepada dunia usaha pada tahun 2027. - Vietnam.vn",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 16:06:58 GMT",
+      "link": "https://www.vietnam.vn/id/bo-cong-thuong-ho-tro-phap-ly-cho-doanh-nghiep-nam-2027"
+    },
+    {
+      "title": "Bawang Merah di Bawah Harga Acuan, Pemerintah Pastikan Stok Bapok Aman Jelang 2027 - indoposco.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 15:06:26 GMT",
+      "link": "https://indoposco.id/2026/12/29/bawang-merah-di-bawah-harga-acuan-pemerintah-pastikan-stok-bapok-aman-jelang-2027/"
+    },
+    {
+      "title": "Distribusi Beras SPHP ke Kopdes Merah Putih Mulai Dikebut - investor.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 14:43:13 GMT",
+      "link": "https://investor.id/macroeconomy/467598/distribusi-beras-sphp-ke-kopdes-merah-putih-mulai-dikebut"
+    },
+    {
+      "title": "100 Peserta Ikuti Edukasi Keuangan Digital Nasim Khan dan BTN di Bondowoso - Pikiran Rakyat Gerbang Timur",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Tue, 29 Dec 2026 14:43:01 GMT",
+      "link": "https://gerbangtimur.pikiran-rakyat.com/infotainment/pr-40810639573/100-peserta-ikuti-edukasi-keuangan-digital-nasim-khan-dan-btn-di-bondowoso"
+    },
+    {
+      "title": "Penyaluran Beras SPHP ke KDMP Dipercepat, Skema Hub Distribusi Disiapkan - kontan.co.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 14:32:50 GMT",
+      "link": "https://nasional.kontan.co.id/news/penyaluran-beras-sphp-ke-kdmp-dipercepat-skema-hub-distribusi-disiapkan"
+    },
+    {
+      "title": "Kemenkop dan Bulog Percepat Penyaluran Beras SPHP ke KDKMP - RM.ID",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 14:15:00 GMT",
+      "link": "https://rm.id/baca-berita/government-action/341432/kemenkop-dan-bulog-percepat-penyaluran-beras-sphp-ke-kdkmp"
+    },
+    {
+      "title": "Kemenkop dan Bulog Percepat Distribusi Beras SPHP lewat Koperasi Merah Putih - InvestorTrust",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 14:09:00 GMT",
+      "link": "https://investortrust.id/business/126901/kemenkop-dan-bulog-percepat-distribusi-beras-sphp-lewat-koperasi-merah-putih"
+    },
     {
       "title": "Pemerintah Ketok PPh Final 0% untuk Restrukturisasi BUMN - Bloomberg Technoz",
       "entity": "Danantara",
       "kind": "lembaga",
       "published": "Tue, 29 Dec 2026 13:40:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWt2MDRLSFNnUGVfU1U4UTY0Y2FKd014Ymw5NWRqLVdLT3hIVUlEMTVoX2ZibzZ1YUdZWVh6TWF0dVh4UGtQeHpSYkhfYUY2Rk5JTTZ2dVBLcU5qOV90dUUwYXIwOFVsby1ZOVkwVDU3ZFpGcC1LeGYwWHdkZnZoRVI2SDBzSDhoMENkYVllcjkzUTNMSlNIWE01Q19JYUJ3V2piMlpvV2c0dm8?oc=5"
+      "link": "https://www.bloombergtechnoz.com/detail-news/131887/pemerintah-ketok-pph-final-0-untuk-restrukturisasi-bumn"
     },
     {
       "title": "Aturan Terbit! Ini Syarat Restru BUMN oleh Danantara Kena Pajak 0% - CNBC Indonesia",
@@ -115,91 +185,21 @@
       "entity": "Danantara",
       "kind": "lembaga",
       "published": "Tue, 29 Dec 2026 13:13:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeE53UnVFZXhUdzZ3OC13ZVk4SmhBSkVrQzdydlFYZ0dPQ2U5bjhTMHFBVW42ME1NWmdtWGlJOHFaa1FWaXhBOWY0bkF1NWQxelZpWEQxWmNVNmI4T2I1M0g0MUo5MHBHTkVNd0N6MG05TUtLdF9LSkJLQUZNc05xZHhUOFBnTG5PN1laS0J0VUNoWnkwcUZFeWVxZWg2QWNsNDJObllieDFXODB0YVZtQUFJLU1Fa29QOUJHNEpB?oc=5"
+      "link": "https://investortrust.id/macro/126896/kemenkeu-keluarkan-aturan-fasilitas-pajak-pph-final-0-untuk-penatausahaan-danantara"
     },
     {
-      "title": "Kementerian Perindustrian dan Perdagangan secara proaktif menciptakan ruang untuk pertumbuhan, menghindari tekanan pada akhir tahun. - Vietnam.vn",
-      "entity": "Kementerian Perdagangan",
+      "title": "Bulog prioritaskan KDKMP untuk distribusi beras SPHP - ANTARA News Yogyakarta",
+      "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 12:16:48 GMT",
-      "link": "https://www.vietnam.vn/id/nganh-cong-thuong-chu-dong-tao-du-dia-tang-truong-khong-don-ap-luc-vao-cuoi-nam"
+      "published": "Tue, 29 Dec 2026 12:57:31 GMT",
+      "link": "https://jogja.antaranews.com/berita/878081/bulog-prioritaskan-kdkmp-untuk-distribusi-beras-sphp"
     },
     {
-      "title": "Kelangkaan Gula, Ketua Komisi VI DPR Anggia Erma Rini: Tindak Tegas Mafia Gula! - Suara Investor",
-      "entity": "Anggia Erma Rini",
-      "kind": "anggota",
-      "published": "Tue, 29 Dec 2026 12:13:32 GMT",
-      "link": "https://www.suarainvestor.com/kelangkaan-gula-ketua-komisi-vi-dpr-anggia-erma-rini-tindak-tegas-mafia-gula/"
-    },
-    {
-      "title": "Anggota DPR Minta RI Antisipasi Serangan Siber: Kebobolan di Singapura Jadi Alarm - detikNews",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Tue, 29 Dec 2026 11:50:33 GMT",
-      "link": "https://news.detik.com/berita/d-8818947/anggota-dpr-minta-ri-antisipasi-serangan-siber-kebobolan-di-singapura-jadi-alarm"
-    },
-    {
-      "title": "Ingatkan hacker tak libur, Rivqy minta Himbara perkuat sistem siber - Elshinta",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Tue, 29 Dec 2026 11:10:30 GMT",
-      "link": "https://elshinta.com/indeks/dalam-negeri/ingatkan-hacker-tak-libur-rivqy-minta-himbara-perkuat-sistem-siber-191816"
-    },
-    {
-      "title": "Danantara Dapat 'Kado' Pajak hingga 2029 Restrukturisasi BUMN, Ini Syaratnya - detikFinance",
-      "entity": "Danantara",
+      "title": "Seluruh Pengurus Koperasi dan Kopdes Merah Putih Ditarget Miliki Perlindungan Jamsos Ketenagakerjaan - BPJS Ketenagakerjaan",
+      "entity": "Kementerian Koperasi",
       "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 11:00:59 GMT",
-      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8818817/danantara-dapat-kado-pajak-hingga-2029-restrukturisasi-bumn-ini-syaratnya"
-    },
-    {
-      "title": "Aturan Teknis Fasilitas Pajak Streamlining BUMN dan Danantara Dirilis - MUC Consulting",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 10:19:00 GMT",
-      "link": "https://muc.co.id/id/article/aturan-teknis-fasilitas-pajak-streamlining-bumn-dan-danantara-dirilis"
-    },
-    {
-      "title": "Pemerintah Tetapkan PPh Final 0% untuk Pengalihan Saham BUMN ke Danantara - Ikatan Konsultan Pajak Indonesia",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 09:36:05 GMT",
-      "link": "https://ikpi.or.id/articles/pemerintah-tetapkan-pph-final-0-untuk-pengalihan-saham-bumn-ke-danantara"
-    },
-    {
-      "title": "Mendag Pastikan Harga Bapok Stabil dan Stok Aman Jelang Tahun Baru 2027 - kontan.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 09:05:16 GMT",
-      "link": "https://nasional.kontan.co.id/news/mendag-pastikan-harga-bapok-stabil-dan-stok-aman-jelang-tahun-baru-2027"
-    },
-    {
-      "title": "Aturan Teknis Terbit, Ini Syarat Danantara dan BUMN Dapat PPh 0% - kontan.co.id",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 08:49:16 GMT",
-      "link": "https://nasional.kontan.co.id/news/aturan-teknis-terbit-ini-syarat-danantara-dan-bumn-dapat-pph-0"
-    },
-    {
-      "title": "Aturan Teknis Terbit, Ini Syarat Danantara dan BUMN Dapat PPh 0% - TradingView",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 08:49:16 GMT",
-      "link": "https://id.tradingview.com/news/kontan:3bef2c95387ea:0/"
-    },
-    {
-      "title": "Ancaman Serangan Siber Mengintai Bank, DPR Minta Himbara Evaluasi Sistem Keamanan: Jangan Merasa Sudah Aman! - VIVA.co.id",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Tue, 29 Dec 2026 08:37:12 GMT",
-      "link": "https://www.viva.co.id/berita/nasional/1953897-ancaman-serangan-siber-mengintai-bank-dpr-minta-himbara-evaluasi-sistem-keamanan-jangan-merasa-sudah-aman"
-    },
-    {
-      "title": "Kemendag Tekankan Prinsip Zero Defect dalam Administrasi Pemerintahan - Kompas.com",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 08:12:00 GMT",
-      "link": "http://nasional.kompas.com/read/2026/12/29/15123201/kemendag-tekankan-prinsip-zero-defect-dalam-administrasi-pemerintahan?source=terkini_artikel"
+      "published": "Tue, 29 Dec 2026 12:44:03 GMT",
+      "link": "https://www.bpjsketenagakerjaan.go.id/berita/29592/Seluruh-Pengurus-Koperasi-dan-Kopdes-Merah-Putih-Ditarget-Miliki-Perlindungan-Jamsos-Ketenagakerjaan"
     }
   ]
 }
