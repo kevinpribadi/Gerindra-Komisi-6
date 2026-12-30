@@ -1,12 +1,12 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-29T21:43:27.822546",
+  "generated_at": "2026-12-30T02:25:15.245836",
   "party_counts_7d": {
-    "Gerindra": 25,
+    "Gerindra": 24,
     "PDI-P": 18,
     "Golkar": 9,
     "NasDem": 1,
-    "PKB": 33,
+    "PKB": 34,
     "PKS": 24,
     "PAN": 1,
     "Demokrat": 9
@@ -17,7 +17,7 @@
     "Golkar": 84,
     "NasDem": 41,
     "PKB": 76,
-    "PKS": 38,
+    "PKS": 39,
     "PAN": 11,
     "Demokrat": 28
   },
@@ -34,13 +34,13 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "danantara": 57,
-    "bumn": 85,
+    "bumn": 82,
+    "danantara": 50,
     "koperasi": 47,
     "impor": 6,
     "perdagangan": 24,
     "ekspor": 10,
-    "investasi": 26,
+    "investasi": 31,
     "kartel-monopoli": 11,
     "merger-akuisisi": 16,
     "umkm": 17,
@@ -81,7 +81,7 @@
     "Imas Aan Ubudiah": 2,
     "Amin Ak.": 20,
     "Rizal Bawazier": 8,
-    "Ghufran": 4,
+    "Ghufran": 5,
     "Ismail": 6,
     "Abdul Hakim Bafagih": 5,
     "Iskandar": 6,
@@ -90,116 +90,116 @@
     "Faujia Helga": 1
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 66,
+    "Koperasi/UMKM": 65,
     "Hukum/Audit": 7,
     "Perdagangan": 38,
-    "Kinerja BUMN": 24
+    "Kinerja BUMN": 23
   },
   "top_headlines": [
+    {
+      "title": "Amran Panggil Kepala BP Sampai Bos BUMN Rapat Jam 6 Pagi, Ini Hasilnya - CNBC Indonesia",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 02:23:19 GMT",
+      "link": "https://www.cnbcindonesia.com/news/20261230092130-4-798304/amran-panggil-kepala-bp-sampai-bos-bumn-rapat-jam-6-pagi-ini-hasilnya"
+    },
+    {
+      "title": "Wapres Amran Kumpulkan Bos BUMN Pukul 06.00, Kawal Investasi Rp17.000 Triliun - Aktual.com",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 02:00:26 GMT",
+      "link": "https://aktual.com/wapres-amran-kumpulkan-bos-bumn-pukul-06-00-kawal-investasi-rp17-000-triliun/"
+    },
+    {
+      "title": "Airlangga Minta BP Batam Percepat Penyelesaian Lahan dan Perizinan - Batam Pos",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 02:00:19 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTBjTkFmLXpxV1VUNlQzTjZJSUxOZWlmNjdDcjNrcHFfZ3JkdGt4UFNabUlKNXFlZUZ2MmYzeXg2cnc2aWJSTFNDRGtxX3duTnJVMzMzTnpwQ19OMmxsY2YtbXYzVUpTM1JqM09GRzlaNzVwN293bUp4clF3azgxYkpRZzFDX0ZYSnBpU0YxSzFZaDBldlp0VUxxbXNlNVlKTkNv?oc=5"
+    },
+    {
+      "title": "Rapat Pagi-pagi Wapres Amran Soroti Hambatan Investasi: Ada Investor Urus Izin 13 Tahun - kumparan.com - Kumparan.com",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 01:46:00 GMT",
+      "link": "https://kumparan.com/kumparanbisnis/rapat-pagi-pagi-wapres-amran-soroti-hambatan-investasi-ada-investor-urus-izin-13-tahun-28raBGSivIl"
+    },
+    {
+      "title": "Nunggak Pajak, Pemkab Sumbawa Somasi Perusahaan BUMN - SUARANTB.com",
+      "entity": "Kementerian BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 01:38:18 GMT",
+      "link": "https://suarantb.com/2026/12/30/nunggak-pajak-pemkab-sumbawa-somasi-perusahaan-bumn/"
+    },
+    {
+      "title": "210 Koperasi Merah Putih Siap Beroperasi - harian mercusuar",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 01:34:59 GMT",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lVjNOVld6bVJfa1UzWmM1YVdyRkNjWU11TTdpcHhUWTF5UkIwRjVNSW1fUUFKMmQ2TGp2Mm1QdVdOdy00NUJpOWFCSUFOOTlUbDlkN0o3Z3VQS2FPcjVHZ0dFUFpZV01FcTZ1aGlBMndJQ25NOVo1TmpTWDF6QQ?oc=5"
+    },
+    {
+      "title": "Menkop Siapkan Koperasi Percontohan di Masjid, Ini Tujuannya - Bisnis.com - Ekonomi",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 01:23:12 GMT",
+      "link": "https://ekonomi.bisnis.com/read/20261230/12/2032945/menkop-siapkan-koperasi-percontohan-di-masjid-ini-tujuannya"
+    },
+    {
+      "title": "Menkop & Bulog Percepat Penyaluran Beras SPHP ke Kopdes Merah Putih - Validnews.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 01:00:00 GMT",
+      "link": "https://validnews.id/ekonomi/2026/12/30/menkop-bulog-percepat-penyaluran-beras-sphp-ke-kopdes-merah-putih-080000497"
+    },
+    {
+      "title": "Wapres Amran Kumpulkan Dirut BUMN, Bahas Percepatan Investasi RI - Inilah.com",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 00:38:00 GMT",
+      "link": "https://www.inilah.com/wapres-amran-kumpulkan-dirut-bumn-di-iswapres-bahas-percepatan-investasi-ri"
+    },
+    {
+      "title": "Amran Panggil Bos BUMN ke Istana Wapres Pukul 06.00, Ada Apa? - Deliknews.com",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 00:32:42 GMT",
+      "link": "https://www.deliknews.com/2026/12/30/amran-panggil-bos-bumn-ke-istana-wapres-pukul-06-00-ada-apa/"
+    },
+    {
+      "title": "Amran Rapat Pagi Bareng Bos BUMN, Minta Jangan Persulit Investor - IDN Times",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 00:18:51 GMT",
+      "link": "https://www.idntimes.com/business/economy/amran-rapat-pagi-bareng-bos-bumn-minta-jangan-persulit-investor-00-jkxzp-qm6nsd"
+    },
+    {
+      "title": "Sosialisasi Dekopinwil Jatim: Geber Transformasi Digital Tanpa Abaikan Prinsip Dasar Koperasi - Malang Inspirasi",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 23:49:52 GMT",
+      "link": "https://malanginspirasi.com/malang-raya/ekonomi-bisnis/34816/sosialisasi-dekopinwil-jatim-geber-transformasi-digital-tanpa-abaikan-prinsip-dasar-koperasi/"
+    },
+    {
+      "title": "Amran Panggil Direksi BUMN Bahas Percepatan Investasi - Peradaban.id",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 23:45:00 GMT",
+      "link": "https://peradaban.id/amran-direksi-bumn-percepatan-investasi"
+    },
+    {
+      "title": "Tumbuh 7,97 Persen Ekonomi Batam Melesat - RM.ID",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Tue, 29 Dec 2026 23:30:00 GMT",
+      "link": "https://rm.id/baca-berita/ekonomi-bisnis/341453/tumbuh-797-persen-ekonomi-batam-melesat"
+    },
     {
       "title": "Kementerian Perdagangan Mencatat 70,8 Persen Izin Impor Bawang Putih Terbit - Tribratanews",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
       "published": "Tue, 29 Dec 2026 19:02:17 GMT",
       "link": "https://tribratanews.polri.go.id/article/kementerian-perdagangan-mencatat-70-8-persen-izin-impor-bawang-putih-terbit"
-    },
-    {
-      "title": "Dosen UGM Kritik Cara Danantara Mengelola Aset Negara - realita.co",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 16:33:00 GMT",
-      "link": "https://realita.co/baca-53288-dosen-ugm-kritik-cara-danantara-mengelola-aset-negara"
-    },
-    {
-      "title": "DPR Minta Bank Himbara Perkuat Keamanan Siber, Siaga 24 Jam - katakini.com",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Tue, 29 Dec 2026 16:30:00 GMT",
-      "link": "https://katakini.com/info-dpr/3072513/dpr-minta-bank-himbara-perkuat-keamanan-siber-siaga-24-jam/"
-    },
-    {
-      "title": "Kementerian Perindustrian dan Perdagangan akan memberikan dukungan hukum kepada dunia usaha pada tahun 2027. - Vietnam.vn",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 16:06:58 GMT",
-      "link": "https://www.vietnam.vn/id/bo-cong-thuong-ho-tro-phap-ly-cho-doanh-nghiep-nam-2027"
-    },
-    {
-      "title": "Bawang Merah di Bawah Harga Acuan, Pemerintah Pastikan Stok Bapok Aman Jelang 2027 - indoposco.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 15:06:26 GMT",
-      "link": "https://indoposco.id/2026/12/29/bawang-merah-di-bawah-harga-acuan-pemerintah-pastikan-stok-bapok-aman-jelang-2027/"
-    },
-    {
-      "title": "Distribusi Beras SPHP ke Kopdes Merah Putih Mulai Dikebut - investor.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 14:43:13 GMT",
-      "link": "https://investor.id/macroeconomy/467598/distribusi-beras-sphp-ke-kopdes-merah-putih-mulai-dikebut"
-    },
-    {
-      "title": "100 Peserta Ikuti Edukasi Keuangan Digital Nasim Khan dan BTN di Bondowoso - Pikiran Rakyat Gerbang Timur",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Tue, 29 Dec 2026 14:43:01 GMT",
-      "link": "https://gerbangtimur.pikiran-rakyat.com/infotainment/pr-40810639573/100-peserta-ikuti-edukasi-keuangan-digital-nasim-khan-dan-btn-di-bondowoso"
-    },
-    {
-      "title": "Penyaluran Beras SPHP ke KDMP Dipercepat, Skema Hub Distribusi Disiapkan - kontan.co.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 14:32:50 GMT",
-      "link": "https://nasional.kontan.co.id/news/penyaluran-beras-sphp-ke-kdmp-dipercepat-skema-hub-distribusi-disiapkan"
-    },
-    {
-      "title": "Kemenkop dan Bulog Percepat Penyaluran Beras SPHP ke KDKMP - RM.ID",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 14:15:00 GMT",
-      "link": "https://rm.id/baca-berita/government-action/341432/kemenkop-dan-bulog-percepat-penyaluran-beras-sphp-ke-kdkmp"
-    },
-    {
-      "title": "Kemenkop dan Bulog Percepat Distribusi Beras SPHP lewat Koperasi Merah Putih - InvestorTrust",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 14:09:00 GMT",
-      "link": "https://investortrust.id/business/126901/kemenkop-dan-bulog-percepat-distribusi-beras-sphp-lewat-koperasi-merah-putih"
-    },
-    {
-      "title": "Pemerintah Ketok PPh Final 0% untuk Restrukturisasi BUMN - Bloomberg Technoz",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 13:40:00 GMT",
-      "link": "https://www.bloombergtechnoz.com/detail-news/131887/pemerintah-ketok-pph-final-0-untuk-restrukturisasi-bumn"
-    },
-    {
-      "title": "Aturan Terbit! Ini Syarat Restru BUMN oleh Danantara Kena Pajak 0% - CNBC Indonesia",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 13:34:24 GMT",
-      "link": "https://www.cnbcindonesia.com/news/20261229202254-4-798236/aturan-terbit-ini-syarat-restru-bumn-oleh-danantara-kena-pajak-0"
-    },
-    {
-      "title": "Kemenkeu Keluarkan Aturan Fasilitas Pajak PPh Final 0% untuk Penatausahaan Danantara - InvestorTrust",
-      "entity": "Danantara",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 13:13:00 GMT",
-      "link": "https://investortrust.id/macro/126896/kemenkeu-keluarkan-aturan-fasilitas-pajak-pph-final-0-untuk-penatausahaan-danantara"
-    },
-    {
-      "title": "Bulog prioritaskan KDKMP untuk distribusi beras SPHP - ANTARA News Yogyakarta",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 12:57:31 GMT",
-      "link": "https://jogja.antaranews.com/berita/878081/bulog-prioritaskan-kdkmp-untuk-distribusi-beras-sphp"
-    },
-    {
-      "title": "Seluruh Pengurus Koperasi dan Kopdes Merah Putih Ditarget Miliki Perlindungan Jamsos Ketenagakerjaan - BPJS Ketenagakerjaan",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 12:44:03 GMT",
-      "link": "https://www.bpjsketenagakerjaan.go.id/berita/29592/Seluruh-Pengurus-Koperasi-dan-Kopdes-Merah-Putih-Ditarget-Miliki-Perlindungan-Jamsos-Ketenagakerjaan"
     }
   ]
 }
