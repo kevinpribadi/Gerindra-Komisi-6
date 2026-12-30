@@ -1,24 +1,24 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-30T02:25:15.245836",
+  "generated_at": "2026-12-30T10:17:07.985765",
   "party_counts_7d": {
-    "Gerindra": 24,
-    "PDI-P": 18,
+    "Gerindra": 21,
+    "PDI-P": 16,
     "Golkar": 9,
     "NasDem": 1,
-    "PKB": 34,
-    "PKS": 24,
+    "PKB": 36,
+    "PKS": 20,
     "PAN": 1,
-    "Demokrat": 9
+    "Demokrat": 7
   },
   "party_counts_30d": {
     "Gerindra": 58,
-    "PDI-P": 82,
+    "PDI-P": 83,
     "Golkar": 84,
     "NasDem": 41,
     "PKB": 76,
     "PKS": 39,
-    "PAN": 11,
+    "PAN": 10,
     "Demokrat": 28
   },
   "agency_counts_30d": {
@@ -34,16 +34,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 82,
-    "danantara": 50,
-    "koperasi": 47,
+    "bumn": 84,
+    "danantara": 47,
+    "koperasi": 46,
     "impor": 6,
-    "perdagangan": 24,
-    "ekspor": 10,
-    "investasi": 31,
+    "perdagangan": 23,
+    "investasi": 36,
     "kartel-monopoli": 11,
-    "merger-akuisisi": 16,
+    "merger-akuisisi": 14,
     "umkm": 17,
+    "ekspor": 8,
     "ipo": 2
   },
   "member_counts_30d": {
@@ -57,7 +57,7 @@
     "Darmadi Durianto": 20,
     "Rieke Diah Pitaloka": 20,
     "I Gusti Ngurah Kesuma Kelakan": 11,
-    "Sadarestuwati": 8,
+    "Sadarestuwati": 9,
     "Ida Nurlaela": 7,
     "Budi Sulistyono": 5,
     "Totok Hedi Santosa": 1,
@@ -83,123 +83,123 @@
     "Rizal Bawazier": 8,
     "Ghufran": 5,
     "Ismail": 6,
-    "Abdul Hakim Bafagih": 5,
-    "Iskandar": 6,
+    "Abdul Hakim Bafagih": 6,
+    "Iskandar": 4,
     "Sartono": 7,
     "Herman Khaeron": 20,
     "Faujia Helga": 1
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 65,
+    "Koperasi/UMKM": 62,
     "Hukum/Audit": 7,
     "Perdagangan": 38,
-    "Kinerja BUMN": 23
+    "Kinerja BUMN": 20
   },
   "top_headlines": [
     {
-      "title": "Amran Panggil Kepala BP Sampai Bos BUMN Rapat Jam 6 Pagi, Ini Hasilnya - CNBC Indonesia",
+      "title": "Amran Kawal Investasi BUMN Rp9.600 T hingga 2030 - CNN Indonesia",
       "entity": "Badan Pengaturan BUMN",
       "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 02:23:19 GMT",
-      "link": "https://www.cnbcindonesia.com/news/20261230092130-4-798304/amran-panggil-kepala-bp-sampai-bos-bumn-rapat-jam-6-pagi-ini-hasilnya"
+      "published": "Wed, 30 Dec 2026 10:10:45 GMT",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261230111528-532-1444339/amran-kawal-investasi-bumn-rp9600-t-hingga-2030"
     },
     {
-      "title": "Wapres Amran Kumpulkan Bos BUMN Pukul 06.00, Kawal Investasi Rp17.000 Triliun - Aktual.com",
+      "title": "Bule Diduga Dicurangi Takaran BBM, Gus Rivqy Minta Pertamina-Lemigas Usut dan Tindak SPBU Nakal - Radarbangsa.com",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Wed, 30 Dec 2026 09:15:00 GMT",
+      "link": "https://www.radarbangsa.com/news/64637/bule-diduga-dicurangi-takaran-bbm-gus-rivqy-minta-pertamina-lemigas-usut-dan-tindak-spbu-nakal"
+    },
+    {
+      "title": "Agenda Penting 2026, Danantara Bongkar Isi Laporan Keuangan - CNBC Indonesia",
+      "entity": "Danantara",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 09:00:02 GMT",
+      "link": "https://www.cnbcindonesia.com/market/20261229211052-17-798238/agenda-penting-2026-danantara-bongkar-isi-laporan-keuangan"
+    },
+    {
+      "title": "Antisipasi Serangan Siber Saat Nataru, Rivqy Desak Bank Himbara Perketat Pengamanan - Sidakpost.id",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Wed, 30 Dec 2026 07:47:36 GMT",
+      "link": "https://sidakpost.id/antisipasi-serangan-siber-saat-nataru-rivqy-desak-bank-himbara-perketat-pengamanan/"
+    },
+    {
+      "title": "Amran Kawal Investasi Rp17.000 Triliun Bersama BUMN - cwibc.co.id",
       "entity": "Badan Pengaturan BUMN",
       "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 02:00:26 GMT",
-      "link": "https://aktual.com/wapres-amran-kumpulkan-bos-bumn-pukul-06-00-kawal-investasi-rp17-000-triliun/"
+      "published": "Wed, 30 Dec 2026 07:37:03 GMT",
+      "link": "https://cwibc.co.id/amran-kawal-investasi-bumn"
     },
     {
-      "title": "Airlangga Minta BP Batam Percepat Penyelesaian Lahan dan Perizinan - Batam Pos",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 02:00:19 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTBjTkFmLXpxV1VUNlQzTjZJSUxOZWlmNjdDcjNrcHFfZ3JkdGt4UFNabUlKNXFlZUZ2MmYzeXg2cnc2aWJSTFNDRGtxX3duTnJVMzMzTnpwQ19OMmxsY2YtbXYzVUpTM1JqM09GRzlaNzVwN293bUp4clF3azgxYkpRZzFDX0ZYSnBpU0YxSzFZaDBldlp0VUxxbXNlNVlKTkNv?oc=5"
-    },
-    {
-      "title": "Rapat Pagi-pagi Wapres Amran Soroti Hambatan Investasi: Ada Investor Urus Izin 13 Tahun - kumparan.com - Kumparan.com",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 01:46:00 GMT",
-      "link": "https://kumparan.com/kumparanbisnis/rapat-pagi-pagi-wapres-amran-soroti-hambatan-investasi-ada-investor-urus-izin-13-tahun-28raBGSivIl"
-    },
-    {
-      "title": "Nunggak Pajak, Pemkab Sumbawa Somasi Perusahaan BUMN - SUARANTB.com",
-      "entity": "Kementerian BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 01:38:18 GMT",
-      "link": "https://suarantb.com/2026/12/30/nunggak-pajak-pemkab-sumbawa-somasi-perusahaan-bumn/"
-    },
-    {
-      "title": "210 Koperasi Merah Putih Siap Beroperasi - harian mercusuar",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 01:34:59 GMT",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lVjNOVld6bVJfa1UzWmM1YVdyRkNjWU11TTdpcHhUWTF5UkIwRjVNSW1fUUFKMmQ2TGp2Mm1QdVdOdy00NUJpOWFCSUFOOTlUbDlkN0o3Z3VQS2FPcjVHZ0dFUFpZV01FcTZ1aGlBMndJQ25NOVo1TmpTWDF6QQ?oc=5"
-    },
-    {
-      "title": "Menkop Siapkan Koperasi Percontohan di Masjid, Ini Tujuannya - Bisnis.com - Ekonomi",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 01:23:12 GMT",
-      "link": "https://ekonomi.bisnis.com/read/20261230/12/2032945/menkop-siapkan-koperasi-percontohan-di-masjid-ini-tujuannya"
-    },
-    {
-      "title": "Menkop & Bulog Percepat Penyaluran Beras SPHP ke Kopdes Merah Putih - Validnews.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 01:00:00 GMT",
-      "link": "https://validnews.id/ekonomi/2026/12/30/menkop-bulog-percepat-penyaluran-beras-sphp-ke-kopdes-merah-putih-080000497"
-    },
-    {
-      "title": "Wapres Amran Kumpulkan Dirut BUMN, Bahas Percepatan Investasi RI - Inilah.com",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 00:38:00 GMT",
-      "link": "https://www.inilah.com/wapres-amran-kumpulkan-dirut-bumn-di-iswapres-bahas-percepatan-investasi-ri"
-    },
-    {
-      "title": "Amran Panggil Bos BUMN ke Istana Wapres Pukul 06.00, Ada Apa? - Deliknews.com",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 00:32:42 GMT",
-      "link": "https://www.deliknews.com/2026/12/30/amran-panggil-bos-bumn-ke-istana-wapres-pukul-06-00-ada-apa/"
-    },
-    {
-      "title": "Amran Rapat Pagi Bareng Bos BUMN, Minta Jangan Persulit Investor - IDN Times",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 00:18:51 GMT",
-      "link": "https://www.idntimes.com/business/economy/amran-rapat-pagi-bareng-bos-bumn-minta-jangan-persulit-investor-00-jkxzp-qm6nsd"
-    },
-    {
-      "title": "Sosialisasi Dekopinwil Jatim: Geber Transformasi Digital Tanpa Abaikan Prinsip Dasar Koperasi - Malang Inspirasi",
-      "entity": "Dekopin",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 23:49:52 GMT",
-      "link": "https://malanginspirasi.com/malang-raya/ekonomi-bisnis/34816/sosialisasi-dekopinwil-jatim-geber-transformasi-digital-tanpa-abaikan-prinsip-dasar-koperasi/"
-    },
-    {
-      "title": "Amran Panggil Direksi BUMN Bahas Percepatan Investasi - Peradaban.id",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 23:45:00 GMT",
-      "link": "https://peradaban.id/amran-direksi-bumn-percepatan-investasi"
-    },
-    {
-      "title": "Tumbuh 7,97 Persen Ekonomi Batam Melesat - RM.ID",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 23:30:00 GMT",
-      "link": "https://rm.id/baca-berita/ekonomi-bisnis/341453/tumbuh-797-persen-ekonomi-batam-melesat"
-    },
-    {
-      "title": "Kementerian Perdagangan Mencatat 70,8 Persen Izin Impor Bawang Putih Terbit - Tribratanews",
+      "title": "Mendag Tekankan Kepatuhan Pelaku Usaha Rokok Elektronik terhadap Aturan yang Berlaku - Sindikat Post - Sindikat Post",
       "entity": "Kementerian Perdagangan",
       "kind": "lembaga",
-      "published": "Tue, 29 Dec 2026 19:02:17 GMT",
-      "link": "https://tribratanews.polri.go.id/article/kementerian-perdagangan-mencatat-70-8-persen-izin-impor-bawang-putih-terbit"
+      "published": "Wed, 30 Dec 2026 07:26:15 GMT",
+      "link": "https://www.sindikatpost.com/nasional/783343549/mendag-tekankan-kepatuhan-pelaku-usaha-rokok-elektronik-terhadap-aturan-yang-berlaku"
+    },
+    {
+      "title": "Wapres Amran Kumpulkan Bos BUMN sejak Subuh, Apa yang Dibahas? - SINDOnews Ekbis",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 07:22:24 GMT",
+      "link": "https://ekbis.sindonews.com/read/1788575/34/wapres-amran-kumpulkan-bos-bumn-sejak-subuh-apa-yang-dibahas-1798614777"
+    },
+    {
+      "title": "Batam Melaju Tak Boleh Ada Yang Tertinggal, Amsakar Achmad dan Li Claudia Dorong Pemerataan Manfaat Pembangunan - BP Batam",
+      "entity": "BP Batam",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 06:58:34 GMT",
+      "link": "https://bpbatam.go.id/batam-melaju-tak-boleh-ada-yang-tertinggal-amsakar-achmad-dan-li-claudia-dorong-pemerataan-manfaat-pembangunan/"
+    },
+    {
+      "title": "Serangan Siber Jadi Alarm, Rivqy Minta Bank Negara Perkuat Pengamanan - Liputan Jatim",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Wed, 30 Dec 2026 06:46:00 GMT",
+      "link": "https://liputanjatim.com/berita/serangan-siber-jadi-alarm-rivqy-minta-bank-negara-perkuat-pengamanan"
+    },
+    {
+      "title": "Revitalisasi Pabrik Gula GMM Segera Disiapkan, Bupati Blora Apresiasi Dukungan BULOG dan BP BUMN - InfoPublik",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 06:33:00 GMT",
+      "link": "https://infopublik.id/kategori/nusantara/1003346/revitalisasi-pabrik-gula-gmm-segera-disiapkan-bupati-blora-apresiasi-dukungan-bulog-dan-bp-bumn"
+    },
+    {
+      "title": "Anggota Komisi VI Rivqy Abdul Halim Minta Bank Himbara Perkuat Keamanan Siber saat Nataru - dara.co.id",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Wed, 30 Dec 2026 06:31:20 GMT",
+      "link": "https://www.dara.co.id/artikel.php?slug=anggota-komisi-vi-rivqy-abdul-halim-minta-bank-himbara-perkuat-keamanan-siber-saat-nataru"
+    },
+    {
+      "title": "Dua Tahun Berturut-turut, Kota Depok Raih Penghargaan Daerah Tertib Ukur dari Kemendag - infobanua.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 05:56:27 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORlMwUUVJSnIzUG5PV1lOZFJTbGR1RUdaV29ZWGliTWMtT3RCMUdTTS1BTWc5Y1NjekpmZkl3bFpTdGNnNUoxV29DYmxqMFNxbF9NOUFwSUFnUWZaZUVqWlRMSWhoX3ZZc3NuNnNZN3lWSG9rNmNldVI5b2R6SU5RaHpVWXQtdGNkNjJNMkxjZGQ0amdra09QX2sxanZSM1FPbS1KUmMzcF9ncXdETmlKalg1QjUyNXlpZUZPZlFR?oc=5"
+    },
+    {
+      "title": "Ini Alasan Wapres Amran Panggil Bos-Bos BUMN Rapat Jam 6 Pagi - CNBC Indonesia",
+      "entity": "Badan Pengaturan BUMN",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 05:22:52 GMT",
+      "link": "https://www.cnbcindonesia.com/news/20261230121808-4-798392/ini-alasan-wapres-amran-panggil-bos-bos-bumn-rapat-jam-6-pagi"
+    },
+    {
+      "title": "Kemenkop dan Bulog Percepat Penyaluran Beras SPHP Lewat KDKMP - Peradaban.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 04:52:58 GMT",
+      "link": "https://peradaban.id/kemenkop-bulog-penyaluran-beras-sphp"
+    },
+    {
+      "title": "Pengiriman Beras SPHP Bulog ke Kopdes Dipercepat Jadi Sehari - detikFinance",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 04:45:58 GMT",
+      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8819677/pengiriman-beras-sphp-bulog-ke-kopdes-dipercepat-jadi-sehari"
     }
   ]
 }
