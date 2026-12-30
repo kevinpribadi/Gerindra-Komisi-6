@@ -1,20 +1,20 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-30T10:17:07.985765",
+  "generated_at": "2026-12-30T18:15:15.813615",
   "party_counts_7d": {
-    "Gerindra": 21,
-    "PDI-P": 16,
-    "Golkar": 9,
-    "NasDem": 1,
+    "Gerindra": 20,
+    "PDI-P": 17,
+    "Golkar": 11,
+    "NasDem": 2,
     "PKB": 36,
     "PKS": 20,
     "PAN": 1,
     "Demokrat": 7
   },
   "party_counts_30d": {
-    "Gerindra": 58,
+    "Gerindra": 57,
     "PDI-P": 83,
-    "Golkar": 84,
+    "Golkar": 86,
     "NasDem": 41,
     "PKB": 76,
     "PKS": 39,
@@ -38,17 +38,17 @@
     "danantara": 47,
     "koperasi": 46,
     "impor": 6,
-    "perdagangan": 23,
-    "investasi": 36,
+    "perdagangan": 24,
+    "investasi": 37,
     "kartel-monopoli": 11,
-    "merger-akuisisi": 14,
-    "umkm": 17,
+    "merger-akuisisi": 12,
+    "umkm": 16,
     "ekspor": 8,
     "ipo": 2
   },
   "member_counts_30d": {
     "Andre Rosiade": 20,
-    "Muhammad Husein Fadlulloh": 8,
+    "Muhammad Husein Fadlulloh": 7,
     "Mulan Jameela": 7,
     "Kawendra Lukistian": 17,
     "Mulyadi": 6,
@@ -62,7 +62,7 @@
     "Budi Sulistyono": 5,
     "Totok Hedi Santosa": 1,
     "Nurdin Halid": 20,
-    "Gde Sumarjaya Linggih": 17,
+    "Gde Sumarjaya Linggih": 19,
     "Ahmad Labib": 8,
     "Sarifah Suraidah": 2,
     "Doni Akbar": 11,
@@ -72,8 +72,8 @@
     "Rachmat Gobel": 10,
     "Asep Wahyuwijaya": 10,
     "I Nengah Senantara": 15,
-    "Rudi Hartono Bangun": 3,
-    "Subardi": 3,
+    "Rudi Hartono Bangun": 4,
+    "Subardi": 2,
     "Anggia Erma Rini": 20,
     "Rivqy Abdul Halim": 20,
     "Nasim Khan": 20,
@@ -90,12 +90,96 @@
     "Faujia Helga": 1
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 62,
+    "Koperasi/UMKM": 61,
     "Hukum/Audit": 7,
     "Perdagangan": 38,
-    "Kinerja BUMN": 20
+    "Kinerja BUMN": 21
   },
   "top_headlines": [
+    {
+      "title": "Tujuan Menkop Ferry Juliantono Dorong Pembentukan Koperasi Masjid - WartaKepri.co.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 16:03:20 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVk02LUtJNDczMl96TlV0elBva19VUWY5eG5sZW9jemlPYWxRY3NhTXpCQ1FIVlV4RGZmaTZHZXhYaTgtejU5eWhYOVZ1dDFyWkFWckxTaFB6NVNURlUzZVl0MnVIUDJTaW5OcllGTjZXUEdib3kzNzFnX2pUWmZ3RWR2TUthR2k5aWpRdkh6UmQzRnozWUt3REQxUzloYVdjUndEZkVTcmRibmtZNmZQY0hDTmlVbW5lYW1wM2JyRE5WSFhqTXo4S2dXdklFRmJkTGlZdVJiM2xaUQ?oc=5"
+    },
+    {
+      "title": "INDONESIAN LEGAL WOOD - Kementerian Kehutanan",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 16:00:12 GMT",
+      "link": "https://www.kehutanan.go.id/program/indonesian-legal-wood"
+    },
+    {
+      "title": "32 Gerai KDKMP di Paluta rampung, baru satu koperasi jalani verifikasi - ANTARA News Sumatera Utara",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 15:24:17 GMT",
+      "link": "https://sumut.antaranews.com/berita/683252/32-gerai-kdkmp-di-paluta-rampung-baru-satu-koperasi-jalani-verifikasi"
+    },
+    {
+      "title": "Revitalisasi Peran Dewan Koperasi Indonesia dalam Penguatan Tata Kelola Koperasi Berbasis Nilai Gotong Royong di Era Digital - Riauterbit.com",
+      "entity": "Dekopin",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 15:00:00 GMT",
+      "link": "https://riauterbit.com/news/detail/10329/revitalisasi-peran-dewan-koperasi-indonesia-dalam-penguatan-tata-kelola-koperasi-berbasis-nilai-gotong-royong-di-era-digital"
+    },
+    {
+      "title": "Kementerian Perindustrian dan Perdagangan memperluas ruang konsumsi untuk barang-barang Vietnam. - Vietnam.vn",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 13:54:18 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVzlacVVyY2t1WmcyOU5GaWFvSzVpWlJub1RVazJlVXdfRXlRU0xwbHBIUXVJWTFHN1JiUmFrbGtrUFNpRXdjN1FCT25CN1N6VUJjVEpBbnFqWnZjcmd6RGEyT05nVnpNTE93dXJFcUhEVUhRWmctRTZBNWJIaVl3Q09aWm8?oc=5"
+    },
+    {
+      "title": "Pemerintah Dorong Pembentukkan Koperasi Masjid untuk Bangkitkan... - Langit7.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Wed, 30 Dec 2026 13:45:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWmcxODhxU2tFUDBVYW5yUTNlbWlqZnVJaEYzMUZqTW5QTEwtLXF0NjZKMXFhZW5mX1ZkbGdvLXNEbmpoZjJwYThoTzVvLXlrZlhDYWF0SzVfOXkzMzBHdkQwVFdsUnZXU3R6alo1Nm1RZHhOdjFabkhfeTNGZTBvdWpGWkRGRTg3cXJmdDBEZnE1UmNyNTQ5ZFBYZlNxekRqWWdwQTV2aDVqVGtzdzR4SEI5N2d3VE1GSUJZ0gHCAUFVX3lxTE1jUkRWeDJOYmhRUEdXVlZlNTJHUjRvRGt1SHNtcE52ZXBDX3RWU1lYWmdzS2xIelpQWFJiXzRGRE9DU3ZzU290UWRmVDZRUE9ta1BDQVlfQndlS0lUdDBxU19vdWlOek1kOWlOWkw1Zzd3anBmQVBZMlBvMmlIZ1RTV2Fha2h2OFVtSGt6b3B0RnlVVDVwWWxZWXhvWjFFZGZNZ0oxY25pT0ZYT0ExSGJiaEpRdGVBMHFGeG9LWnZ3NnpR?oc=5"
+    },
+    {
+      "title": "Rivqy Abdul Halim Minta Himbara Perkuat Keamanan Siber Selama Libur Nataru - SketsIndo",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Wed, 30 Dec 2026 12:34:24 GMT",
+      "link": "https://sketsindonews.com/2026/12/30/rivqy-abdul-halim-minta-himbara-perkuat-keamanan-siber-selama-libur-nataru/"
+    },
+    {
+      "title": "Andre Rosiade Salurkan 2.000 Paket Sembako untuk Warga Solok Selatan - detikNews",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Wed, 30 Dec 2026 12:25:43 GMT",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObzBwM3I5QlM1THJ0NjR3QnJFVU1LU1dlVWs1Sl9ObzBacmRmRnpLbXBCenVrSE05Ni16OHp0Sm5YMm5SdDVjOWVWeDdJSjJ3aUNaUVJnQ3pNRHpyeVZwOVQzTldRd3MyZWtsS3BzS1l3R2RtTm1waENUWFVtNjJlTmpzM3J1ci1iVXF1aEUzMXZqejFnakxxTk9WU1M5Q3NYY0NwNTNKQWZLVTk50gGyAUFVX3lxTFAycFk3YWRHQmRrVTRHZGFJak1yYWxDNGc1NDVXU3JHRmJCb3JJU01uYzBVTWg4d0djdEt0WHBnc3dTa3U2Xzl1QjVEa1FyZ3oyZjltZElfMFhiUkpMUWJIUDZNcHBkM1h6ZkdVclI2SldDSEd2dVp3QWhSV2dkOEo1TE85RHExY3dnaEVxMG5Id3pFQXFoRjVzYk9kZUVIQmJKS25QbnQyTmZhb2xyYWR4d3c?oc=5"
+    },
+    {
+      "title": "Motor Besar Rafael Alun Sudah Dilelang, Kini Ia Minta Asetnya Kembali - Mediaetam.com",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Wed, 30 Dec 2026 12:02:13 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdUdWcWd4TzVjRVhyN2g2MFQ0MmRIT3AzZHExaFc2UUR3VTh0VV8wdVR0TXVpMmlVSUZCQWs3dGs0ckZYYldyckVvdXZPa29OMU84ZmctUnA2aGNvTkZudHBpdEJ4QWxlUnpHbHMzU093MlJWMmFSQlFadm9Qb1ZJaExzc2hCMFFa?oc=5"
+    },
+    {
+      "title": "Demer Dorong Lulusan SMK Bali Tembus Pasar Kerja Global, Perlindungan PMI Jadi Prioritas - Fraksi Partai Golkar",
+      "entity": "Gde Sumarjaya Linggih",
+      "kind": "anggota",
+      "published": "Wed, 30 Dec 2026 11:43:05 GMT",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT25kaDVLd0pVZy1CSk5waHR2SENzbHdqY1VSQUZ2NHkzakY4UmprMU5WMjhQQlRxVmxNcmNFeE5sSF9sUG1QLWhYUDU4TENISkdBM184Zy1EWC00cExRUi1HczQ4LUZDMDhFOXg5WlhrYk5CbjZuNnZSd2hST3FXdFRSeTNVRTZkN3BPVWd3eDZBWHhwaG5tcEVNSzhmSENCVlY1RHhqOXBJZkdKTzhRQ3lneG9KVGJTdWROY2d0Z2pXRFU5?oc=5"
+    },
+    {
+      "title": "Rivqy Minta Bank Himbara Perkuat Keamanan Siber saat Nataru - Lintas Lampung",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Wed, 30 Dec 2026 11:40:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZG4xa2JhVVpqQTBVazFaZnVacDlfMXJFTjBRc1M5eUotQV9sSjhxM1I5c1p4clhYSjdLVkdxR3BmRzhGUnUwMmRtcXU4VzFLZ3pSM3VpTjlwbGE2dE1pc0JQTTFVQ185dF9RLVktSGJBdEVVVnBseDN0NU1JbFFBeHB5c1Nyd2RYamJyWGFXdUhyQ3Jx?oc=5"
+    },
+    {
+      "title": "Dukung Presiden Rampingkan BUMN, Rudi Hartono Dorong Efisiensi dan Kurangi Beban Negara - Heta News",
+      "entity": "Rudi Hartono Bangun",
+      "kind": "anggota",
+      "published": "Wed, 30 Dec 2026 11:38:53 GMT",
+      "link": "https://www.hetanews.com/article/313520/dukung-presiden-rampingkan-bumn-rudi-hartono-dorong-efisiensi-dan-kurangi-beban-negara"
+    },
     {
       "title": "Amran Kawal Investasi BUMN Rp9.600 T hingga 2030 - CNN Indonesia",
       "entity": "Badan Pengaturan BUMN",
@@ -116,90 +200,6 @@
       "kind": "lembaga",
       "published": "Wed, 30 Dec 2026 09:00:02 GMT",
       "link": "https://www.cnbcindonesia.com/market/20261229211052-17-798238/agenda-penting-2026-danantara-bongkar-isi-laporan-keuangan"
-    },
-    {
-      "title": "Antisipasi Serangan Siber Saat Nataru, Rivqy Desak Bank Himbara Perketat Pengamanan - Sidakpost.id",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Wed, 30 Dec 2026 07:47:36 GMT",
-      "link": "https://sidakpost.id/antisipasi-serangan-siber-saat-nataru-rivqy-desak-bank-himbara-perketat-pengamanan/"
-    },
-    {
-      "title": "Amran Kawal Investasi Rp17.000 Triliun Bersama BUMN - cwibc.co.id",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 07:37:03 GMT",
-      "link": "https://cwibc.co.id/amran-kawal-investasi-bumn"
-    },
-    {
-      "title": "Mendag Tekankan Kepatuhan Pelaku Usaha Rokok Elektronik terhadap Aturan yang Berlaku - Sindikat Post - Sindikat Post",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 07:26:15 GMT",
-      "link": "https://www.sindikatpost.com/nasional/783343549/mendag-tekankan-kepatuhan-pelaku-usaha-rokok-elektronik-terhadap-aturan-yang-berlaku"
-    },
-    {
-      "title": "Wapres Amran Kumpulkan Bos BUMN sejak Subuh, Apa yang Dibahas? - SINDOnews Ekbis",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 07:22:24 GMT",
-      "link": "https://ekbis.sindonews.com/read/1788575/34/wapres-amran-kumpulkan-bos-bumn-sejak-subuh-apa-yang-dibahas-1798614777"
-    },
-    {
-      "title": "Batam Melaju Tak Boleh Ada Yang Tertinggal, Amsakar Achmad dan Li Claudia Dorong Pemerataan Manfaat Pembangunan - BP Batam",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 06:58:34 GMT",
-      "link": "https://bpbatam.go.id/batam-melaju-tak-boleh-ada-yang-tertinggal-amsakar-achmad-dan-li-claudia-dorong-pemerataan-manfaat-pembangunan/"
-    },
-    {
-      "title": "Serangan Siber Jadi Alarm, Rivqy Minta Bank Negara Perkuat Pengamanan - Liputan Jatim",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Wed, 30 Dec 2026 06:46:00 GMT",
-      "link": "https://liputanjatim.com/berita/serangan-siber-jadi-alarm-rivqy-minta-bank-negara-perkuat-pengamanan"
-    },
-    {
-      "title": "Revitalisasi Pabrik Gula GMM Segera Disiapkan, Bupati Blora Apresiasi Dukungan BULOG dan BP BUMN - InfoPublik",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 06:33:00 GMT",
-      "link": "https://infopublik.id/kategori/nusantara/1003346/revitalisasi-pabrik-gula-gmm-segera-disiapkan-bupati-blora-apresiasi-dukungan-bulog-dan-bp-bumn"
-    },
-    {
-      "title": "Anggota Komisi VI Rivqy Abdul Halim Minta Bank Himbara Perkuat Keamanan Siber saat Nataru - dara.co.id",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Wed, 30 Dec 2026 06:31:20 GMT",
-      "link": "https://www.dara.co.id/artikel.php?slug=anggota-komisi-vi-rivqy-abdul-halim-minta-bank-himbara-perkuat-keamanan-siber-saat-nataru"
-    },
-    {
-      "title": "Dua Tahun Berturut-turut, Kota Depok Raih Penghargaan Daerah Tertib Ukur dari Kemendag - infobanua.co.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 05:56:27 GMT",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORlMwUUVJSnIzUG5PV1lOZFJTbGR1RUdaV29ZWGliTWMtT3RCMUdTTS1BTWc5Y1NjekpmZkl3bFpTdGNnNUoxV29DYmxqMFNxbF9NOUFwSUFnUWZaZUVqWlRMSWhoX3ZZc3NuNnNZN3lWSG9rNmNldVI5b2R6SU5RaHpVWXQtdGNkNjJNMkxjZGQ0amdra09QX2sxanZSM1FPbS1KUmMzcF9ncXdETmlKalg1QjUyNXlpZUZPZlFR?oc=5"
-    },
-    {
-      "title": "Ini Alasan Wapres Amran Panggil Bos-Bos BUMN Rapat Jam 6 Pagi - CNBC Indonesia",
-      "entity": "Badan Pengaturan BUMN",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 05:22:52 GMT",
-      "link": "https://www.cnbcindonesia.com/news/20261230121808-4-798392/ini-alasan-wapres-amran-panggil-bos-bos-bumn-rapat-jam-6-pagi"
-    },
-    {
-      "title": "Kemenkop dan Bulog Percepat Penyaluran Beras SPHP Lewat KDKMP - Peradaban.id",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 04:52:58 GMT",
-      "link": "https://peradaban.id/kemenkop-bulog-penyaluran-beras-sphp"
-    },
-    {
-      "title": "Pengiriman Beras SPHP Bulog ke Kopdes Dipercepat Jadi Sehari - detikFinance",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Wed, 30 Dec 2026 04:45:58 GMT",
-      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8819677/pengiriman-beras-sphp-bulog-ke-kopdes-dipercepat-jadi-sehari"
     }
   ]
 }
