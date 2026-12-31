@@ -1,8 +1,8 @@
 {
   "period": "2026-12",
-  "generated_at": "2026-12-31T15:58:13.918712",
+  "generated_at": "2026-12-31T21:45:54.851745",
   "party_counts_7d": {
-    "Gerindra": 25,
+    "Gerindra": 26,
     "PDI-P": 25,
     "Golkar": 11,
     "NasDem": 4,
@@ -35,14 +35,14 @@
   "topic_counts_30d": {
     "bumn": 83,
     "danantara": 36,
-    "koperasi": 41,
+    "koperasi": 42,
     "impor": 6,
-    "perdagangan": 22,
-    "ekspor": 12,
+    "perdagangan": 23,
+    "ekspor": 13,
     "investasi": 37,
-    "kartel-monopoli": 12,
+    "kartel-monopoli": 11,
     "merger-akuisisi": 8,
-    "umkm": 15,
+    "umkm": 14,
     "ipo": 3
   },
   "member_counts_30d": {
@@ -95,6 +95,20 @@
   },
   "top_headlines": [
     {
+      "title": "Kemendag Tetapkan Harga Patokan Ekspor Emas Naik Periode I Januari 2027 - Bisnis.com - Ekonomi",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 31 Dec 2026 21:15:00 GMT",
+      "link": "https://ekonomi.bisnis.com/read/20270101/12/2033397/kemendag-tetapkan-harga-patokan-ekspor-emas-naik-periode-i-januari-2027"
+    },
+    {
+      "title": "Kemenhut Amankan 4.183 Satwa Sepanjang 2026, Bongkar Jaringan Perdagangan Ilegal Lintas Negara - Kementerian Kehutanan",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Thu, 31 Dec 2026 15:00:59 GMT",
+      "link": "https://www.kehutanan.go.id/pers/kemenhut-amankan-4-183-satwa-sepanjang-2026-bongkar-jaringan-perdagangan-ilegal-lintas-negara"
+    },
+    {
       "title": "Rieke Diah Pitaloka Serahkan Permohonan Perlindungan Keluarga Steven ke LPSK | SAPA MALAM - Kompas.tv",
       "entity": "Rieke Diah Pitaloka",
       "kind": "anggota",
@@ -134,14 +148,14 @@
       "entity": "Kawendra Lukistian",
       "kind": "anggota",
       "published": "Thu, 31 Dec 2026 12:44:10 GMT",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2x1U0wxTUV1cTV2Ni1rek9SUjlPYk1GUUVBZzRGcnNhTHJsZ1VZNzhHbjhRRjdEOHQtQVo5cDhYUGJvQlBtUXR0ekFfTW1BVE53YXVZWGxTMFFja2QyTi14cF9USm1QcEVCR3FyNmNPcllqZ3FNdlZpbnh4eUJnQlRFM01GZktGdmItajVxNmV6ZENBaklad0sxMEVWQ0YySXZOWjdwT1RzYzVGbmfSAbABQVVfeXFMT0xGYWdqV2dKYlpwWUNqaU9VSjlNdFFTajNUWDFxeVZCUXJKbkJCNk94XzVrUjVDcGlvNVZ1M0lFbkFPRHp6TlpuWDVocTJIcGwxZzJ6N0JvX0FOelNOWXN6V1k5MER1NzA1eWJjaTB3MmtXdXhjRnFKZi12ODdXU2ZHU24zTnlMQk81R0V1bzBkVkZOS2ZaUzdVVFNJUnFOUlhUOHpzRHo4anRlNWhLZ2c?oc=5"
+      "link": "https://www.antaranews.com/berita/5945087/kawendra-perjuangkan-akses-listrik-bagi-10841-kk-di-jember-lumajang"
     },
     {
       "title": "119.747 Pelamar Berebut 986 Lowongan CPNS Kementerian Koperasi - BeritaSatu.com",
       "entity": "Kementerian Koperasi",
       "kind": "lembaga",
       "published": "Thu, 31 Dec 2026 12:35:56 GMT",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3FTM3EzNmE4dlZ5NS1hZ09kNXF4bm5KWGJpR3JEZWFoZFRTc1pnWWdGS2poNWhUS0I2RlFWV2E0Tk92Z0R0WVhXTnY2MFRlYkdXRXRWQU93d242c0VZaF8zaXpOamZyRDBaTGtmR1VNdTI2OVJkaGdmZXM4U2tFTGxCRm4za1E3M0tDbkExLXFkSmh4dlZVS1J1WEpNUm9raUNKWjdHVQ?oc=5"
+      "link": "https://www.beritasatu.com/ekonomi/3052963/119747-pelamar-berebut-986-lowongan-cpns-kementerian-koperasi"
     },
     {
       "title": "10.841 KK di Jember dan Lumajang dapat sambungan listrik baru - Elshinta",
@@ -184,20 +198,6 @@
       "kind": "anggota",
       "published": "Thu, 31 Dec 2026 11:01:00 GMT",
       "link": "https://web.lintaslampung.com/kaleidoskop-2026-kesuma-kelakan-tegaskan-negara-wajib-hadir-bagi-rakyat/"
-    },
-    {
-      "title": "Kaleidoskop 2026, IGN Komisi VI DPR: Negara Wajib Hadir untuk Rakyat Kecil - Suara Investor",
-      "entity": "I Gusti Ngurah Kesuma Kelakan",
-      "kind": "anggota",
-      "published": "Thu, 31 Dec 2026 10:57:07 GMT",
-      "link": "https://www.suarainvestor.com/kaleidoskop-2026-ign-komisi-vi-dpr-negara-wajib-hadir-untuk-rakyat-kecil/"
-    },
-    {
-      "title": "Polres Sabang Tangkap 4 Pelaku Pencurian Kabel Listrik Terminal CT-3 BPKS, 3 Lainnya Masuk DPO - Prohaba.co",
-      "entity": "BPK Sabang",
-      "kind": "lembaga",
-      "published": "Thu, 31 Dec 2026 10:05:09 GMT",
-      "link": "https://prohaba.tribunnews.com/nanggroe/49994/polres-sabang-tangkap-4-pelaku-pencurian-kabel-listrik-terminal-ct-3-bpks-3-lainnya-masuk-dpo"
     }
   ]
 }
