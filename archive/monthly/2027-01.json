@@ -1,24 +1,24 @@
 {
   "period": "2027-01",
-  "generated_at": "2027-01-01T02:25:40.466783",
+  "generated_at": "2027-01-01T10:40:52.775556",
   "party_counts_7d": {
     "Gerindra": 26,
-    "PDI-P": 27,
+    "PDI-P": 30,
     "Golkar": 12,
     "NasDem": 4,
     "PKB": 33,
     "PKS": 21,
-    "Demokrat": 7
+    "Demokrat": 2
   },
   "party_counts_30d": {
-    "Gerindra": 57,
-    "PDI-P": 80,
-    "Golkar": 85,
-    "NasDem": 40,
+    "Gerindra": 55,
+    "PDI-P": 77,
+    "Golkar": 77,
+    "NasDem": 38,
     "PKB": 79,
     "PKS": 39,
     "PAN": 10,
-    "Demokrat": 29
+    "Demokrat": 30
   },
   "agency_counts_30d": {
     "Kementerian BUMN": 20,
@@ -33,16 +33,16 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 84,
-    "danantara": 36,
-    "koperasi": 41,
-    "impor": 6,
-    "perdagangan": 22,
-    "ekspor": 13,
+    "bumn": 83,
+    "danantara": 28,
+    "koperasi": 39,
+    "impor": 7,
+    "perdagangan": 20,
     "investasi": 36,
+    "ekspor": 10,
     "kartel-monopoli": 11,
     "merger-akuisisi": 8,
-    "umkm": 14,
+    "umkm": 13,
     "ipo": 3
   },
   "member_counts_30d": {
@@ -50,25 +50,25 @@
     "Muhammad Husein Fadlulloh": 6,
     "Mulan Jameela": 7,
     "Kawendra Lukistian": 20,
-    "Mulyadi": 4,
+    "Mulyadi": 2,
     "Adisatrya Suryo Sulisto": 4,
-    "Mufti Anam": 3,
+    "Mufti Anam": 2,
     "Darmadi Durianto": 20,
     "Rieke Diah Pitaloka": 20,
-    "I Gusti Ngurah Kesuma Kelakan": 14,
+    "I Gusti Ngurah Kesuma Kelakan": 13,
     "Sadarestuwati": 9,
-    "Ida Nurlaela": 5,
+    "Ida Nurlaela": 4,
     "Budi Sulistyono": 5,
     "Nurdin Halid": 20,
     "Gde Sumarjaya Linggih": 20,
-    "Ahmad Labib": 8,
+    "Ahmad Labib": 9,
     "Sarifah Suraidah": 2,
-    "Doni Akbar": 9,
-    "Firnando Hadityo Ganinduto": 18,
+    "Doni Akbar": 2,
+    "Firnando Hadityo Ganinduto": 16,
     "Rizki Faisal": 7,
     "Muhammad Sarmuji": 1,
     "Rachmat Gobel": 10,
-    "Asep Wahyuwijaya": 9,
+    "Asep Wahyuwijaya": 7,
     "I Nengah Senantara": 15,
     "Rudi Hartono Bangun": 5,
     "Subardi": 1,
@@ -83,17 +83,108 @@
     "Ismail": 6,
     "Abdul Hakim Bafagih": 6,
     "Iskandar": 4,
-    "Sartono": 8,
+    "Sartono": 9,
     "Herman Khaeron": 20,
     "Faujia Helga": 1
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 56,
+    "Koperasi/UMKM": 53,
     "Hukum/Audit": 7,
-    "Perdagangan": 45,
-    "Kinerja BUMN": 24
+    "Perdagangan": 44,
+    "Kinerja BUMN": 23
   },
   "top_headlines": [
+    {
+      "title": "Aset Kantor BPTN Bekasi Resmi Bersertifikat, Kemendag Dorong Pengawasan Perdagangan Lebih Akuntabel - InvestorTrust",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 01 Jan 2027 10:10:00 GMT",
+      "link": "https://investortrust.id/business/127141/kemendag-perkuat-legalitas-aset-bptn-bekasi-lewat-sertifikasi-atrbpn-guna-optimalkan-pengawasan-sni-dan-konsumen"
+    },
+    {
+      "title": "Kemendag Naikkan HPE dan HR Emas Periode Pertama Januari 2027, Simak Besarannya - KabarBursa.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 01 Jan 2027 10:00:00 GMT",
+      "link": "https://www.kabarbursa.com/makro/kemendag-naikkan-hpe-dan-hr-emas-periode-pertama-januari-2027-simak-besarannya"
+    },
+    {
+      "title": "China Siap Balas Dendam ke Trump usai Mobilnya Dilarang Dijual di AS - law-justice.co",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 01 Jan 2027 09:28:00 GMT",
+      "link": "https://www.law-justice.co/artikel/215911/china-siap-balas-dendam-ke-trump-usai-mobilnya-dilarang-dijual-di-as/"
+    },
+    {
+      "title": "Subsidi BBM 2027 Disorot DPR, Jangan Korbankan Daya Beli Rakyat - Inilah.com",
+      "entity": "Sartono",
+      "kind": "anggota",
+      "published": "Fri, 01 Jan 2027 08:30:00 GMT",
+      "link": "https://www.inilah.com/otak-atik-subsidi-bbm-2027-negara-berhemat-rakyat-melarat"
+    },
+    {
+      "title": "Nasim Khan Minta Pemerintah Awasi Harga Pangan Saat Nataru - Lintas Lampung",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Fri, 01 Jan 2027 07:15:00 GMT",
+      "link": "https://web.lintaslampung.com/nasim-khan-minta-pemerintah-awasi-harga-pangan-saat-nataru/"
+    },
+    {
+      "title": "Nasim Khan Minta Pemerintah Awasi Harga Pangan dan Kesiapan Transportasi Saat Nataru - DPR RI",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Fri, 01 Jan 2027 07:02:40 GMT",
+      "link": "https://www.dpr.go.id/kegiatan-dpr/berita/Nasim-Khan-Minta-Pemerintah-Awasi-Harga-Pangan-dan-Kesiapan-Transportasi-Saat-Nataru-72191"
+    },
+    {
+      "title": "Maraknya Kasus Bullying, Rieke Diah Pitaloka Prihatin hingga Beri Pesan Menohok ke Anaknya - VIVA.co.id",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Fri, 01 Jan 2027 03:54:19 GMT",
+      "link": "https://www.viva.co.id/berita/nasional/1954576-maraknya-kasus-bullying-rieke-diah-pitaloka-prihatin-hingga-beri-pesan-menohok-ke-anaknya"
+    },
+    {
+      "title": "Kemendag Kenakan Bea Masuk Impor Terpal Plastik untuk Lindungi Produsen Lokal - Iconomics",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 01 Jan 2027 03:21:16 GMT",
+      "link": "https://www.theiconomics.com/art-of-execution/kemendag-kenakan-bea-masuk-impor-terpal-plastik-untuk-lindungi-produsen-lokal/"
+    },
+    {
+      "title": "Harga Acuan Emas Awal 2027 Naik, Dua Faktor Ini Pemicunya - Emitennews.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 01 Jan 2027 03:15:00 GMT",
+      "link": "https://www.emitennews.com/news/harga-acuan-emas-awal-2027-naik-dua-faktor-ini-pemicunya"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Minta Remisi Mario Dandy Harus Berdasarkan Asesmen LPSK - Liputan6.com",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Fri, 01 Jan 2027 03:04:54 GMT",
+      "link": "https://www.liputan6.com/showbiz/read/8363045/rieke-diah-pitaloka-minta-remisi-mario-dandy-harus-berdasarkan-asesmen-lpsk"
+    },
+    {
+      "title": "Soal Isu Pertalite Naik Jadi Rp12 Ribu, Gus Rivqy Minta Pemerintah Buka-bukaan - JPNN.com",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Fri, 01 Jan 2027 03:04:22 GMT",
+      "link": "https://www.jpnn.com/news/soal-isu-pertalite-naik-jadi-rp12-ribu-gus-rivqy-minta-pemerintah-buka-bukaan"
+    },
+    {
+      "title": "Pertalite Bakal Naik Rp12 Ribu, Gus Rivqy: Rakyat Jangan Cuma Disuruh Maklum! - FPKB DPR RI",
+      "entity": "Rivqy Abdul Halim",
+      "kind": "anggota",
+      "published": "Fri, 01 Jan 2027 03:04:11 GMT",
+      "link": "https://www.fraksipkb.com/2027/01/01/pertalite-bakal-naik-rp12-ribu-gus-rivqy-rakyat-jangan-cuma-disuruh-maklum/"
+    },
+    {
+      "title": "Mendag Budi Tegaskan: Pemerintah Tak Akan Impor Singkong di 2027 - Kedai Pena",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 01 Jan 2027 02:40:39 GMT",
+      "link": "https://www.kedaipena.com/mendag-budi-tegaskan-pemerintah-tak-akan-impor-singkong-di-2027/"
+    },
     {
       "title": "Sebut Dirinya Janda Kronis, Rieke Diah Pitaloka Ungkap Kriteria Calon Suami Idaman - Grid.ID",
       "entity": "Rieke Diah Pitaloka",
@@ -102,102 +193,11 @@
       "link": "https://www.grid.id/read/044444860/sebut-dirinya-janda-kronis-rieke-diah-pitaloka-ungkap-kriteria-calon-suami-idaman"
     },
     {
-      "title": "Kemenkop Loloskan 104.568 Pelamar CPNS 2026, Sesmenkop Tegaskan Tanpa Titipan - Deliknews.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 01:40:15 GMT",
-      "link": "https://www.deliknews.com/2027/01/01/kemenkop-loloskan-104-568-pelamar-cpns-2026-sesmenkop-tegaskan-tanpa-titipan/"
-    },
-    {
-      "title": "Penipuan Tiket BTS: 48 Laporan, Rugi Rp3,7 Miliar - BULIR.ID",
-      "entity": "BPKN",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 01:08:57 GMT",
-      "link": "https://bulir.id/penipuan-tiket-konser-bts-di-jakarta-polisi-terima-48-laporan-dan-kerugian-rp37-miliar/"
-    },
-    {
-      "title": "Kemendag Tetapkan Harga Patokan Ekspor Emas Naik Periode I Januari 2027 - Bisnis.com - Ekonomi",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Thu, 31 Dec 2026 21:15:00 GMT",
-      "link": "https://ekonomi.bisnis.com/read/20270101/12/2033397/kemendag-tetapkan-harga-patokan-ekspor-emas-naik-periode-i-januari-2027"
-    },
-    {
-      "title": "Kemenhut Amankan 4.183 Satwa Sepanjang 2026, Bongkar Jaringan Perdagangan Ilegal Lintas Negara - Kementerian Kehutanan",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Thu, 31 Dec 2026 15:00:59 GMT",
-      "link": "https://www.kehutanan.go.id/pers/kemenhut-amankan-4-183-satwa-sepanjang-2026-bongkar-jaringan-perdagangan-ilegal-lintas-negara"
-    },
-    {
-      "title": "Rieke Diah Pitaloka Serahkan Permohonan Perlindungan Keluarga Steven ke LPSK | SAPA MALAM - Kompas.tv",
-      "entity": "Rieke Diah Pitaloka",
+      "title": "Lagi-lagi Bantuan dari Andre Rosiade, 1.000 Sembako Dibagikan Hakimin untuk Korban Banjir di Tapan - Integritas Media",
+      "entity": "Andre Rosiade",
       "kind": "anggota",
-      "published": "Thu, 31 Dec 2026 14:35:00 GMT",
-      "link": "https://www.kompas.tv/nasional/710869/rieke-diah-pitaloka-serahkan-permohonan-perlindungan-keluarga-steven-ke-lpsk-sapa-malam"
-    },
-    {
-      "title": "Rieke Serahkan Surat Permohonan Perlindungan Keluarga Bos Showroom Steven ke LPSK - Ipol.id",
-      "entity": "Rieke Diah Pitaloka",
-      "kind": "anggota",
-      "published": "Thu, 31 Dec 2026 14:30:27 GMT",
-      "link": "https://ipol.id/2026/12/rieke-serahkan-surat-permohonan-perlindungan-keluarga-bos-showroom-steven-ke-lpsk/"
-    },
-    {
-      "title": "Tembus USD 118.478 per Kilogram, HPE dan HR Emas Awal Tahun 2027 Menguat - indoposco.id",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Thu, 31 Dec 2026 13:52:16 GMT",
-      "link": "https://indoposco.id/2026/12/31/tembus-usd-118-478-per-kilogram-hpe-dan-hr-emas-awal-tahun-2027-menguat/"
-    },
-    {
-      "title": "Pertalite Bakal Naik Rp12 Ribu, Gus Rivqy: Rakyat Jangan Cuma Disuruh Maklum! - Radarbangsa.com",
-      "entity": "Rivqy Abdul Halim",
-      "kind": "anggota",
-      "published": "Thu, 31 Dec 2026 13:35:00 GMT",
-      "link": "https://www.radarbangsa.com/news/64658/pertalite-bakal-naik-rp12-ribu-gus-rivqy-rakyat-jangan-cuma-disuruh-maklum"
-    },
-    {
-      "title": "Adisatrya Suryo: RUU Kadin Perkuat Kepastian Hukum Dunia Usaha - gesuri.id",
-      "entity": "Adisatrya Suryo Sulisto",
-      "kind": "anggota",
-      "published": "Thu, 31 Dec 2026 13:02:00 GMT",
-      "link": "https://www.gesuri.id/pemerintahan/adisatrya-suryo-ruu-kadin-perkuat-kepastian-hukum-dunia-usaha-b2qguZbk4K"
-    },
-    {
-      "title": "Kawendra perjuangkan akses listrik bagi 10.841 KK di Jember-Lumajang - ANTARA News",
-      "entity": "Kawendra Lukistian",
-      "kind": "anggota",
-      "published": "Thu, 31 Dec 2026 12:44:10 GMT",
-      "link": "https://www.antaranews.com/berita/5945087/kawendra-perjuangkan-akses-listrik-bagi-10841-kk-di-jember-lumajang"
-    },
-    {
-      "title": "119.747 Pelamar Berebut 986 Lowongan CPNS Kementerian Koperasi - BeritaSatu.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Thu, 31 Dec 2026 12:35:56 GMT",
-      "link": "https://www.beritasatu.com/ekonomi/3052963/119747-pelamar-berebut-986-lowongan-cpns-kementerian-koperasi"
-    },
-    {
-      "title": "10.841 KK di Jember dan Lumajang dapat sambungan listrik baru - Elshinta",
-      "entity": "Kawendra Lukistian",
-      "kind": "anggota",
-      "published": "Thu, 31 Dec 2026 12:30:20 GMT",
-      "link": "https://elshinta.com/kategori/1/aktual-dalam-negeri/sambungan-listrik-jember-lumajang-10841-kk-192119"
-    },
-    {
-      "title": "Gde Sumarjaya Linggih Soroti Ketimpangan Investasi Dan Pembangunan Di Bali - Golkarpedia",
-      "entity": "Gde Sumarjaya Linggih",
-      "kind": "anggota",
-      "published": "Thu, 31 Dec 2026 12:07:19 GMT",
-      "link": "https://golkarpedia.com/gde-sumarjaya-linggih-soroti-ketimpangan/"
-    },
-    {
-      "title": "119 Ribu Pelamar Rebutan 986 Formasi CPNS Kementerian Koperasi - Inilah.com",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Thu, 31 Dec 2026 12:07:00 GMT",
-      "link": "https://www.inilah.com/119-ribu-pelamar-rebutan-986-formasi-cpns-kementerian-koperasi"
+      "published": "Fri, 01 Jan 2027 01:43:00 GMT",
+      "link": "https://www.integritasmedia.com/2026/12/lagi-lagi-bantuan-dari-andre-rosiade.html"
     }
   ]
 }
