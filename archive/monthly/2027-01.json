@@ -1,19 +1,19 @@
 {
   "period": "2027-01",
-  "generated_at": "2027-01-02T00:27:24.601887",
+  "generated_at": "2027-01-02T07:28:59.207822",
   "party_counts_7d": {
-    "Gerindra": 24,
-    "PDI-P": 26,
+    "Gerindra": 22,
+    "PDI-P": 28,
     "Golkar": 13,
     "NasDem": 4,
-    "PKB": 32,
-    "PKS": 20,
+    "PKB": 30,
+    "PKS": 19,
     "Demokrat": 1
   },
   "party_counts_30d": {
     "Gerindra": 52,
-    "PDI-P": 77,
-    "Golkar": 73,
+    "PDI-P": 78,
+    "Golkar": 72,
     "NasDem": 37,
     "PKB": 78,
     "PKS": 39,
@@ -33,12 +33,12 @@
     "Badan Pengaturan BUMN": 20
   },
   "topic_counts_30d": {
-    "bumn": 82,
-    "danantara": 27,
+    "bumn": 81,
+    "danantara": 26,
     "koperasi": 37,
     "impor": 11,
-    "perdagangan": 17,
-    "ekspor": 8,
+    "perdagangan": 16,
+    "ekspor": 7,
     "investasi": 36,
     "kartel-monopoli": 11,
     "merger-akuisisi": 8,
@@ -55,7 +55,7 @@
     "Mufti Anam": 2,
     "Darmadi Durianto": 20,
     "Rieke Diah Pitaloka": 20,
-    "I Gusti Ngurah Kesuma Kelakan": 13,
+    "I Gusti Ngurah Kesuma Kelakan": 14,
     "Sadarestuwati": 9,
     "Ida Nurlaela": 4,
     "Budi Sulistyono": 5,
@@ -63,7 +63,7 @@
     "Gde Sumarjaya Linggih": 20,
     "Ahmad Labib": 9,
     "Sarifah Suraidah": 2,
-    "Doni Akbar": 2,
+    "Doni Akbar": 1,
     "Firnando Hadityo Ganinduto": 12,
     "Rizki Faisal": 7,
     "Muhammad Sarmuji": 1,
@@ -90,10 +90,67 @@
   "early_warning_counts": {
     "Koperasi/UMKM": 52,
     "Hukum/Audit": 5,
-    "Perdagangan": 45,
-    "Kinerja BUMN": 22
+    "Perdagangan": 44,
+    "Kinerja BUMN": 22,
+    "Konflik Publik": 1
   },
   "top_headlines": [
+    {
+      "title": "Kuasa Hukum Curvanord Suporter PSPS Siapkan 49 Pengacara Hadapi Laporan Andre Rosiade - HALLORIAU.COM",
+      "entity": "Andre Rosiade",
+      "kind": "anggota",
+      "published": "Sat, 02 Jan 2027 07:26:00 GMT",
+      "link": "https://halloriau.com/read-hukrim-14623363-2027-01-02-kuasa-hukum-curvanord-suporter-psps-siapkan-49-pengacara-hadapi-laporan-andre-rosiade.html"
+    },
+    {
+      "title": "Nasim Khan Siap Kawal Program Prabowo Perkuat Keadilan Ekonomi pada Tahun 2027 - TIMES Indonesia",
+      "entity": "Nasim Khan",
+      "kind": "anggota",
+      "published": "Sat, 02 Jan 2027 07:13:00 GMT",
+      "link": "https://timesindonesia.co.id/politik/625416/nasim-khan-siap-kawal-program-prabowo-perkuat-keadilan-ekonomi-pada-tahun-2027"
+    },
+    {
+      "title": "China Ancam Balas AS atas Larangan Mobil hingga 2042 - Peradaban.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 02 Jan 2027 05:25:21 GMT",
+      "link": "https://peradaban.id/china-ancam-balas-as-larangan-mobil"
+    },
+    {
+      "title": "Awasi Ekspor Batu Bara, Sawit, dan Paduan Besi, NADI Mulai Integrasikan Data Perdagangan Nasional - medialampung.co.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 02 Jan 2027 05:15:10 GMT",
+      "link": "https://medialampung.co.id/read/mlo-4373/awasi-ekspor-batu-bara-sawit-dan-paduan-besi-nadi-mulai-integrasikan-data-perdagangan-nasional"
+    },
+    {
+      "title": "11 Tahun Menjanda, Rieke Diah Pitaloka Harapkan Jodoh Seiman dan Hafal Pancasila - detikHOT",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sat, 02 Jan 2027 05:06:00 GMT",
+      "link": "https://hot.detik.com/celeb/d-8823728/11-tahun-menjanda-rieke-diah-pitaloka-harapkan-jodoh-seiman-dan-hafal-pancasila"
+    },
+    {
+      "title": "Rieke Diah Pitaloka Soroti Maraknya Perundungan Anak, Dorong Penguatan Perlindungan Hukum - gesuri.id",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sat, 02 Jan 2027 04:21:00 GMT",
+      "link": "https://www.gesuri.id/pemerintahan/rieke-diah-pitaloka-soroti-maraknya-perundungan-anak-dorong-penguatan-perlindungan-hukum-b2s3KZbk60"
+    },
+    {
+      "title": "DPR Dorong Perluasan Akses Rumah Subsidi - Sin Po",
+      "entity": "I Gusti Ngurah Kesuma Kelakan",
+      "kind": "anggota",
+      "published": "Sat, 02 Jan 2027 03:33:00 GMT",
+      "link": "https://sinpo.id/news/dpr-dorong-perluasan-akses-rumah-subsidi-135730"
+    },
+    {
+      "title": "Update Kasus Silva: Ibu Korban Tolak Uang Restitusi, Rieke Diah Pitaloka Desak LPSK - Radar Jember",
+      "entity": "Rieke Diah Pitaloka",
+      "kind": "anggota",
+      "published": "Sat, 02 Jan 2027 02:45:13 GMT",
+      "link": "https://radarjember.jawapos.com/nasional/2701020010/update-kasus-silva-ibu-korban-tolak-uang-restitusi-rieke-diah-pitaloka-desak-lpsk"
+    },
     {
       "title": "Harga Patokan Ekspor Emas Naik, Peluang Ekonomi Tambang Gorontalo Terbuka? - Prosesnews.id",
       "entity": "Kementerian Perdagangan",
@@ -142,62 +199,6 @@
       "kind": "anggota",
       "published": "Fri, 01 Jan 2027 14:57:00 GMT",
       "link": "https://klikjatim.com/news-52157-kabar-pertalite-naik-jadi-rp12-ribu-anggota-dpr-soroti-ketergantungan-impor-energi"
-    },
-    {
-      "title": "Hadapi Perundingan 2027, Wamendag Roro Selaraskan Strategi Perdagangan Global Indonesia - SINDOnews Ekbis",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 14:12:54 GMT",
-      "link": "https://ekbis.sindonews.com/read/1789285/34/hadapi-perundingan-2027-wamendag-roro-selaraskan-strategi-perdagangan-global-indonesia-1798812091"
-    },
-    {
-      "title": "HPE dan HR Emas Periode I Januari 2027 Naik - Niaga.Asia",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 14:12:46 GMT",
-      "link": "https://www.niaga.asia/hpe-dan-hr-emas-periode-i-januari-2027-naik/"
-    },
-    {
-      "title": "Kemenkop tuntaskan verifikasi administrasi CPNS 2026, 104.575 pelamar lolos - BITV Online",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 12:19:00 GMT",
-      "link": "https://www.bitvonline.com/nasional/86491/kemenkop-tuntaskan-verifikasi-administrasi-cpns-2026-104575-pelamar-lolos/"
-    },
-    {
-      "title": "Pemerintah Berencana Bikin Koperasi Masjid? - realita.co",
-      "entity": "Kementerian Koperasi",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 11:56:00 GMT",
-      "link": "https://realita.co/baca-53344-pemerintah-berencana-bikin-koperasi-masjid"
-    },
-    {
-      "title": "Sertifikasi Aset BPTN Bekasi Tuntas, Kemendag Perkuat Pengawasan Barang Impor dan SNI - Siaran Indonesia",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 11:29:00 GMT",
-      "link": "https://www.siaranindonesia.com/baca/20270101/sertifikasi-aset-bptn-bekasi-tuntas-kemendag-perkuat-pengawasan-barang-impor-dan-sni.html"
-    },
-    {
-      "title": "Kemendag Perkuat Pengawasan Barang Impor dan SNI, Pastikan Aset BPTN - Inilah.com",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 11:08:00 GMT",
-      "link": "https://www.inilah.com/kemendag-perkuat-pengawasan-barang-impor-dan-sni-pastikan-aset-bptn"
-    },
-    {
-      "title": "Aset Kantor BPTN Bekasi Resmi Bersertifikat, Kemendag Dorong Pengawasan Perdagangan Lebih Akuntabel - InvestorTrust",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 10:10:00 GMT",
-      "link": "https://investortrust.id/business/127141/kemendag-perkuat-legalitas-aset-bptn-bekasi-lewat-sertifikasi-atrbpn-guna-optimalkan-pengawasan-sni-dan-konsumen"
-    },
-    {
-      "title": "Kemendag Naikkan HPE dan HR Emas Periode Pertama Januari 2027, Simak Besarannya - KabarBursa.com",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 10:00:00 GMT",
-      "link": "https://www.kabarbursa.com/makro/kemendag-naikkan-hpe-dan-hr-emas-periode-pertama-januari-2027-simak-besarannya"
     }
   ]
 }
