@@ -1,14 +1,14 @@
 {
   "period": "2027-01",
-  "generated_at": "2027-01-01T18:43:03.794942",
+  "generated_at": "2027-01-02T00:27:24.601887",
   "party_counts_7d": {
     "Gerindra": 24,
-    "PDI-P": 27,
-    "Golkar": 12,
+    "PDI-P": 26,
+    "Golkar": 13,
     "NasDem": 4,
-    "PKB": 33,
+    "PKB": 32,
     "PKS": 20,
-    "Demokrat": 2
+    "Demokrat": 1
   },
   "party_counts_30d": {
     "Gerindra": 52,
@@ -35,11 +35,11 @@
   "topic_counts_30d": {
     "bumn": 82,
     "danantara": 27,
-    "koperasi": 38,
+    "koperasi": 37,
     "impor": 11,
-    "perdagangan": 19,
+    "perdagangan": 17,
+    "ekspor": 8,
     "investasi": 36,
-    "ekspor": 9,
     "kartel-monopoli": 11,
     "merger-akuisisi": 8,
     "umkm": 13,
@@ -88,12 +88,47 @@
     "Faujia Helga": 1
   },
   "early_warning_counts": {
-    "Koperasi/UMKM": 53,
+    "Koperasi/UMKM": 52,
     "Hukum/Audit": 5,
-    "Perdagangan": 46,
+    "Perdagangan": 45,
     "Kinerja BUMN": 22
   },
   "top_headlines": [
+    {
+      "title": "Harga Patokan Ekspor Emas Naik, Peluang Ekonomi Tambang Gorontalo Terbuka? - Prosesnews.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Sat, 02 Jan 2027 00:02:12 GMT",
+      "link": "https://prosesnews.id/harga-patokan-ekspor-emas-naik-peluang-ekonomi-tambang-gorontalo-terbuka/"
+    },
+    {
+      "title": "AS Larang Mobil China dan Picu Ancaman Balasan Beijing - Peradaban.id",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 01 Jan 2027 23:01:00 GMT",
+      "link": "https://peradaban.id/as-larang-mobil-china-balasan-beijing"
+    },
+    {
+      "title": "AS & China Ribut Gara-gara Mobil - detikFinance",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 01 Jan 2027 22:55:00 GMT",
+      "link": "https://finance.detik.com/industri/d-8823601/as-china-ribut-gara-gara-mobil"
+    },
+    {
+      "title": "Penjualan Mobil Dilarang, China Siap Lancarkan Perang Dagang dengan AS - BeritaSatu.com",
+      "entity": "Kementerian Perdagangan",
+      "kind": "lembaga",
+      "published": "Fri, 01 Jan 2027 22:27:00 GMT",
+      "link": "https://www.beritasatu.com/ototekno/3053253/penjualan-mobil-dilarang-china-siap-lancarkan-perang-dagang-dengan-as"
+    },
+    {
+      "title": "Catat Tanggalnya! Hasil Administrasi CPNS Kemenkop 2026 Diumumkan 4 Januari 2027 - Koma.id",
+      "entity": "Kementerian Koperasi",
+      "kind": "lembaga",
+      "published": "Fri, 01 Jan 2027 15:29:57 GMT",
+      "link": "https://koma.id/catat-tanggalnya-hasil-administrasi-cpns-kemenkop-2026-diumumkan-4-januari-2027/"
+    },
     {
       "title": "Rieke Diah Pitaloka Kadang Capek Urusi Banyak Persoalan: Istirahat, Jalan Lagi - detikHOT",
       "entity": "Rieke Diah Pitaloka",
@@ -163,41 +198,6 @@
       "kind": "lembaga",
       "published": "Fri, 01 Jan 2027 10:00:00 GMT",
       "link": "https://www.kabarbursa.com/makro/kemendag-naikkan-hpe-dan-hr-emas-periode-pertama-januari-2027-simak-besarannya"
-    },
-    {
-      "title": "China Siap Balas Dendam ke Trump usai Mobilnya Dilarang Dijual di AS - law-justice.co",
-      "entity": "Kementerian Perdagangan",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 09:28:00 GMT",
-      "link": "https://www.law-justice.co/artikel/215911/china-siap-balas-dendam-ke-trump-usai-mobilnya-dilarang-dijual-di-as/"
-    },
-    {
-      "title": "Subsidi BBM 2027 Disorot DPR, Jangan Korbankan Daya Beli Rakyat - Inilah.com",
-      "entity": "Sartono",
-      "kind": "anggota",
-      "published": "Fri, 01 Jan 2027 08:30:00 GMT",
-      "link": "https://www.inilah.com/otak-atik-subsidi-bbm-2027-negara-berhemat-rakyat-melarat"
-    },
-    {
-      "title": "Nasim Khan Minta Pemerintah Awasi Harga Pangan Saat Nataru - Lintas Lampung",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Fri, 01 Jan 2027 07:15:00 GMT",
-      "link": "https://web.lintaslampung.com/nasim-khan-minta-pemerintah-awasi-harga-pangan-saat-nataru/"
-    },
-    {
-      "title": "Nasim Khan Minta Pemerintah Awasi Harga Pangan dan Kesiapan Transportasi Saat Nataru - DPR RI",
-      "entity": "Nasim Khan",
-      "kind": "anggota",
-      "published": "Fri, 01 Jan 2027 07:02:40 GMT",
-      "link": "https://www.dpr.go.id/kegiatan-dpr/berita/Nasim-Khan-Minta-Pemerintah-Awasi-Harga-Pangan-dan-Kesiapan-Transportasi-Saat-Nataru-72191"
-    },
-    {
-      "title": "Kinerja Kepelabuhanan BP Batam Raih Rekor Baru, PNBP 2026 Tembus Rp567 Miliar - BP Batam",
-      "entity": "BP Batam",
-      "kind": "lembaga",
-      "published": "Fri, 01 Jan 2027 05:39:27 GMT",
-      "link": "https://bpbatam.go.id/kinerja-kepelabuhanan-bp-batam-raih-rekor-baru-pnbp-2026-tembus-rp567-miliar/"
     }
   ]
 }
